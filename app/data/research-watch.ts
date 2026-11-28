@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-11-28'
+export const WATCH_CHECKED_AT = '2026-11-29'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,53 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+{
+  slug: 'rbi-card-atm-directions-november-2026',
+  title: 'RBI’s 2026 card and ATM Directions: card controls, ₹23 ATM cap and PoS cash limits',
+  summary: 'Two RBI Directions issued on 27 November and effective immediately consolidate 25 card-payment and 17 ATM/PoS circulars. They restate card controls and ATM limits, require usage alerts, and set PoS cash-withdrawal caps; no blanket card fee or reward change is announced.',
+  category: 'Banking',
+  checkedAt: '2026-11-29',
+  publishedAt: '2026-11-27',
+  announcementDate: '2026-11-27',
+  eventDate: '2026-11-27',
+  dateLabel: 'Both Directions effective immediately from',
+  source: 'https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13760',
+  sourceLabel: 'RBI Digital Payments – Card-based Transaction Directions, 2026 (RBI/DPSS/2026-27/477), dated 27 November 2026',
+  sourceLocation: 'Card Directions: commencement and applicability; card-network choice; contactless AFA; 24x7 card controls; tokenisation consent, use-case controls and limits; restriction on storing actual card data; customer awareness. ATM/PoS Directions (RBI/DPSS/2026-27/478): commencement; free ATM counts; failed transactions; customer charges and alerts; metro/non-metro identification; PoS cash withdrawal; credit-card/foreign-ATM charge exception; repeal annexure.',
+  audience: 'Credit, debit and prepaid-card holders; savings-bank account holders using ATMs; and customers using cash withdrawal at participating merchant PoS terminals. Issuer-specific card tariffs, cash-advance charges and account exceptions remain separate.',
+  updateNote: '29 November 2026: the earlier version relied on dated RBI FAQs and left the 2026 Directions’ issue and commencement dates unconfirmed. The full RBI texts have now been read. The Card-based Transaction Directions (RBI/DPSS/2026-27/477) and ATM/PoS Directions (RBI/DPSS/2026-27/478) are dated 27 November and state that they take effect immediately. They consolidate earlier circulars; the update does not claim a new universal card fee, reward devaluation or increase in free ATM transactions.',
+  facts: [
+    'RBI issued the Digital Payments – Card-based Transaction Directions, 2026 (RBI/DPSS/2026-27/477) and the Cash Withdrawal Transactions through ATMs and PoS Directions, 2026 (RBI/DPSS/2026-27/478) on 27 November 2026. Both texts state that they take effect immediately from the date of issuance. The card Direction consolidates 25 earlier circulars; the ATM/PoS Direction repeals 17 listed circulars. A separate White Label ATM Operators Direction (RBI/DPSS/2026-27/479) was also issued on 27 November.',
+    'At issue or re-issue, physical and virtual cards are to be enabled only for contact-based use at ATMs and PoS devices within India. Issuers must provide cardholders with facilities to enable card-not-present transactions (domestic and international), international card-present transactions and contactless transactions, and to switch transaction types on or off and set or modify limits within the issuer’s overall card limit. The facility must be available 24x7 through one or more of mobile applications, internet banking, ATMs or IVR, with SMS/email status information when card status changes. The card-control paragraph is not mandatory for prepaid gift cards and cards used at mass-transit systems.',
+    'The Direction restates the contactless AFA relaxation for eligible small-value card-present transactions: an EMV-compliant contactless transaction up to ₹5,000 per transaction may be processed without an additional factor of authentication. Above that limit, the card must be processed as a contact transaction with AFA. A customer may choose contact-with-PIN even below ₹5,000; issuers and acquirers must facilitate that choice. This relaxation does not apply to ATM or card-not-present transactions and is not a newly announced November 2026 reward or fee benefit.',
+    'For tokenised cards, registration on a token requestor’s app requires explicit customer consent authenticated through AFA; pre-selected, default, automatic or forced consent mechanisms are not permitted. Cardholders must be able to register or de-register cards for specific use cases and set or modify per-transaction and daily limits for tokenised transactions. The Direction says no charge may be recovered from the cardholder for tokenisation service.',
+    'For eligible credit-card customers, issuers must provide an option to choose among multiple card networks at issue. For existing cardholders, the option may be provided at the next renewal. This is subject to exceptions: the network-choice requirement does not apply to issuers with 10 lakh or fewer active cards or to issuers using their own authorised card network. It is not an unconditional mid-cycle right to switch networks.',
+    'For savings-bank account holders, the ATM Direction states a minimum of five free monthly transactions at the customer’s own bank ATMs, including financial and non-financial transactions. At other banks’ ATMs, the minimum is three per month at metro centres and five at non-metro centres; if customers use both categories, the combined other-bank free count remains capped at five. The six metro centres are Mumbai, New Delhi, Chennai, Kolkata, Bengaluru and Hyderabad. Other-bank cash withdrawals are subject to a maximum of ₹10,000 per transaction. Banks may offer more free transactions.',
+    'After the mandated free ATM count is exhausted, a bank’s board-approved customer-charge policy is subject to a maximum of ₹23 per transaction plus applicable taxes. Banks must put in place a suitable mechanism to caution, advise or alert customers about the free transactions already used and charges that may apply next. ATMs must identify whether the location is metro or non-metro and display cash limits, free counts and charges in English, Hindi and the local language.',
+    'ATM transactions that fail for technical reasons such as hardware, software, communication or cash-availability problems, and other declines attributable directly or wholly to the bank or service provider, are not to count as valid transactions; the Direction says no charge is to be levied for them. The ATM premises must display the ATM ID and the ATM-owning bank’s helpdesk/contact and toll-free customer-care numbers so customers can quote them when seeking assistance.',
+    'Cash withdrawal at a participating merchant PoS terminal may be offered through debit cards, full-KYC prepaid payment instruments issued by banks or non-bank PPI issuers in India, and UPI. The maximum is ₹2,000 per transaction and ₹10,000 per month across Tier 1–6 centres; any customer charge cannot exceed 1% of the transaction amount. The facility is subject to the bank’s board-approved policy and merchant due diligence, and is available even when the customer does not buy goods or services.',
+    'The ₹23 ATM customer-charge ceiling is not a universal cap for credit-card cash advances or ATM withdrawals abroad: the Direction expressly says banks may determine service charges for credit-card cash withdrawals and for ATMs located abroad. Basic Savings Bank Deposit Accounts also follow the separate provisions applicable to those accounts. Do not apply a normal savings-account debit-card free-count rule to a credit-card cash advance.',
+    'The Card-based Transaction Directions also prohibit entities in the card-payment chain other than card issuers and/or card networks from storing actual card data for card-not-present transactions; only limited data such as the last four digits and issuer name may be stored for tracking/reconciliation under applicable standards. The Direction consolidates existing tokenisation and card-data rules; it does not announce a new card-reward earning rate, redemption value or issuer fee schedule.'
+  ],
+  actions: [
+    'After receiving or renewing a card, review the issuer’s card controls for domestic and international online use, international PoS, ATM and contactless transactions. Enable only the channels you intend to use, set limits within the issuer’s permitted range and keep status alerts enabled. Issuers may provide the 24x7 controls through one or more of the channels listed in the Direction, not necessarily every channel.',
+    'When counting ATM transactions, distinguish your own bank’s ATMs from other banks’ ATMs and check whether an other-bank ATM is in one of the six metro centres. The Direction requires the ATM to identify its metro/non-metro status. Check whether your account is a Basic Savings Bank Deposit Account, because its free-transaction treatment is separate, and check whether your bank offers more than the RBI minimum.',
+    'If an ATM transaction fails, retain the date, time, amount, transaction reference and ATM ID displayed at the premises. If a bank/provider-attributable failure is counted or charged, raise it with the bank linked to the account using its official complaint channel; the Direction references RBI’s existing failed-transaction turnaround/compensation framework but does not promise an outcome for every dispute.',
+    'At a merchant, ask whether PoS cash withdrawal is offered and check the displayed charge before using it. The RBI limit is up to ₹2,000 per transaction and ₹10,000 per month, with any customer charge capped at 1%; the facility is not guaranteed at every merchant.',
+    'For a credit-card cash advance or a withdrawal at an ATM abroad, check the current card MITC and issuer tariff. Do not assume the ₹23 savings-account ATM cap applies to those transactions.',
+    'For card fees, rewards, annual charges and cash-advance interest, continue to use the current issuer-specific MITC and product schedule. These RBI consolidations do not establish a blanket card fee or rewards change.'
+  ],
+  limits: 'Checked 29 November 2026. Announcement/issue date: 27 November 2026. The Card-based Transaction Directions and ATM/PoS Directions state that they are effective immediately from issuance. The ATM free counts stated here apply to savings-bank account holders; Basic Savings Bank Deposit Accounts are governed separately, and banks may provide more free transactions. The ₹23 plus taxes ceiling applies to charges beyond the mandated ATM free count, not to credit-card cash advances or withdrawals at ATMs abroad, for which banks may determine charges. The PoS cash-withdrawal facility depends on the bank’s board-approved policy and participating merchant availability; it is not guaranteed at every outlet. Card-network choice is subject to the stated issuer-size and proprietary-network exceptions. Prepaid gift cards and mass-transit cards are exempt from the card-control paragraph. The 2026 Directions consolidate prior circulars; no blanket new card fee, reward devaluation, increase in free ATM transactions, refund entitlement or customer-specific outcome is inferred. Card/account tariffs and credit-card cash-advance charges remain issuer-specific.',
+  additionalSources: [
+    { url: 'https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13761', label: 'RBI: Cash Withdrawal Transactions through ATMs and PoS Directions, 2026 (RBI/DPSS/2026-27/478)' },
+    { url: 'https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13762', label: 'RBI: White Label ATM Operators Directions, 2026 (RBI/DPSS/2026-27/479)' },
+    { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13760&Mode=0', label: 'RBI notification page: Card-based Transaction Directions, 2026' },
+    { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761&Mode=0', label: 'RBI notification page: ATM and PoS Directions, 2026' },
+    { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13762&Mode=0', label: 'RBI notification page: White Label ATM Operators Directions, 2026' },
+    { url: 'https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=103&fn=9', label: 'RBI: Card Transactions FAQ, updated 11 May 2023 (dated background reference)' },
+    { url: 'https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=75', label: 'RBI: ATM/White Label ATM FAQ, updated 4 July 2025 (dated background reference)' }
+  ]
+},
 {
   slug: "nippon-india-fund-manager-changes-november-2026",
   title: "Nippon India changes fund-management responsibilities in four schemes after commodities manager resigns",
@@ -371,45 +418,7 @@ export const researchWatch: WatchItem[] = [
     { url: 'https://hsif-files.hdfcfund.com/s3fs-public/2026-11/NFO%20Presentation%20-%20H-SIF%20Hybrid%20Long-Short%20Fund%20-%20November%202026.pdf', label: 'HDFC Mutual Fund: November 2026 NFO presentation, strategy features and derivative exposure' }
   ]
 },
-{
-  slug: "rbi-card-atm-directions-november-2026",
-  title: "RBI’s 2026 card and ATM Directions: what consumers can verify and what remains unconfirmed",
-  summary: "RBI’s current Master Directions pages list 2026 documents for card-based payments and ATM/PoS cash withdrawals and show a site last-updated date of 27 November. The accessible listing does not establish a separate issue or commencement date or a new consumer fee/limit. Existing RBI FAQs provide dated context, not a full restatement of the new Directions.",
-  category: "Banking",
-  checkedAt: "2026-11-27",
-  publishedAt: "2026-11-27",
-  eventDate: "Not stated",
-  dateLabel: "RBI pages last updated 27 November; issue and commencement dates not stated",
-  statusLabel: "Implementation date unconfirmed",
-  source: "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13760",
-  sourceLabel: "Reserve Bank of India (Digital Payments – Card-based transaction) Directions, 2026",
-  sourceLocation: "Current RBI Master Directions pages for card-based transactions, ATM/PoS cash withdrawals and White Label ATM Operators. Each page shows website last updated 27 November 2026; the accessible listing does not separately show an issue date or commencement clause. RBI Card Transactions FAQ updated 11 May 2023; ATM/White Label ATM FAQ updated 4 July 2025.",
-  audience: "Cardholders, debit-card users, savings-account customers and people using bank or White Label ATMs. This is a regulatory-reference update, not an issuer-specific fee notice or a card recommendation.",
-  facts: [
-    "RBI's current Master Directions pages list the Digital Payments – Card-based transaction Directions, 2026; the Cash Withdrawal Transactions through Automated Teller Machines and Point of Sale Terminals Directions, 2026; and the White Label ATM Operators Directions, 2026. Each page shows “Website last updated date: Nov 27, 2026”. That is the page-update timestamp, not a separately stated announcement or commencement date.",
-    "The RBI pages confirm the document titles and page-update timestamp. This guide does not interpret the operative clauses or assert a separate commencement date because a full clause-by-clause comparison with the prior directions was not completed. It therefore makes no claim about a new universal card fee, reward devaluation, ATM charge, transaction limit or effective date. Read the full current Directions and your issuer's current schedule before relying on a specific term.",
-    "RBI's Card Transactions FAQ, last updated 11 May 2023, says the card issuer decides cash-withdrawal and purchase limits. Within the issuer's limits, cardholders may set and modify limits for domestic, international, PoS, ATM, online and contactless use. The FAQ is an older reference snapshot, not a clause-by-clause summary of the 27 November 2026 Directions.",
-    "The same RBI FAQ says card-present and card-not-present transactions are generally secured with an Additional Factor of Authentication (AFA). For card-present transactions (excluding ATM transactions) using NFC contactless technology, up to ₹5,000 per transaction may be undertaken without AFA, subject to EMV standards. This is a dated FAQ statement, not a new November 2026 benefit.",
-    "RBI's ATM/White Label ATM FAQ, updated 4 July 2025, lists minimum monthly free transactions for savings-bank accounts: five financial transactions at the customer's own bank's ATMs; three transactions at other banks' ATMs in the six named metro locations; and five at other banks' ATMs elsewhere. Other-bank counts include financial and non-financial transactions; non-cash transactions at the customer's own-bank ATMs are stated to remain free and outside the count. Banks may offer more free transactions.",
-    "The same 2025 ATM FAQ says Basic Savings Bank Deposit Accounts are treated separately from the normal savings-account free-transaction prescription. It also says specified failures attributable to technical issues, non-availability of cash or invalid PIN/validation are not counted as valid ATM transactions and should not attract charges. These are the FAQ's stated rules; check the current 2026 Directions and your account's terms for any later change.",
-    "RBI's 2025 ATM FAQ states that charges beyond the mandated free count cannot exceed ₹23 per transaction plus applicable taxes. It separately says service charges for credit-card cash withdrawals at ATMs are determined by banks. Do not apply a savings-account debit-card free-transaction count to a credit-card cash advance.",
-    "Because the consumer FAQs carry update dates of 2023 (cards) and 2025 (ATM), they should be read as dated RBI reference material alongside the newer 2026 Directions, not as proof that every older clause is unchanged. Where the current Directions or a bank's current product/account schedule differs, verify the applicable current document before relying on a charge or limit."
-  ],
-  actions: [
-    "Open your bank's card-control settings and review domestic/international, online, ATM, PoS and contactless channels. Set limits within the issuer's permitted range and keep transaction alerts enabled; the RBI FAQ says the issuer sets the outer limits.",
-    "Before relying on an ATM free-transaction count, identify whether it is your own bank or another bank, whether the other-bank ATM is in one of the six metro locations, and whether your account is a Basic Savings Bank Deposit Account. Check whether your bank offers more than the RBI minimum.",
-    "Read your bank's current account tariff and card MITC alongside the relevant 2026 RBI Direction. Do not treat the older FAQ's ₹23 cap or ₹5,000 contactless threshold as a newly introduced November 2026 benefit.",
-    "If a statement shows an ATM fee or card charge you do not recognise, compare the transaction type and account/card variant with the bank's current published schedule and raise the query through the bank's official complaint channel. Keep the statement and transaction reference.",
-    "For a credit-card ATM cash advance, check the card issuer's own cash-advance fee and interest terms; the RBI ATM FAQ distinguishes these from savings-account ATM free-transaction counts."
-  ],
-  limits: "Checked 27 November 2026. RBI's current Master Directions pages list the 2026 card-based, ATM/PoS cash-withdrawal and White Label ATM Operator documents and show a website last-updated date of 27 November 2026. The accessible listing does not separately establish the documents' issue or commencement dates; a full clause-by-clause reconciliation of the operative text was not completed. No separate announcement or commencement date, new universal fee, new reward rule or changed customer transaction limit is asserted in this guide. RBI's Card Transactions FAQ is updated 11 May 2023 and its ATM/White Label ATM FAQ is updated 4 July 2025; they are dated reference snapshots and must not be treated as a full restatement of the 2026 Directions. Issuer limits, account type, Basic Savings Bank Deposit Account treatment, credit-card cash-advance charges and bank-specific tariffs remain distinct. No card ranking formula, reward valuation or issuer fee record is changed.",
-  additionalSources: [
-    { url: "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13761", label: "RBI: Cash Withdrawal Transactions through ATMs and PoS Directions, 2026" },
-    { url: "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13762", label: "RBI: White Label ATM Operators Directions, 2026" },
-    { url: "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=103&fn=9", label: "RBI: Card Transactions FAQ, updated 11 May 2023" },
-    { url: "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=75", label: "RBI: ATM/White Label ATM FAQ, updated 4 July 2025" }
-  ]
-},
+
 {
   slug: "hdfc-conservative-retirement-covered-call-exit-december-2026",
   title: "HDFC Conservative Hybrid and Retirement Funds: covered-call strategy from 30 December; exit window closes 29 December",
