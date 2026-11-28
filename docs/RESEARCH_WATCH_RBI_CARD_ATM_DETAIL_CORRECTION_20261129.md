@@ -91,8 +91,51 @@ The two current Directions pages and corresponding RBI notification pages were i
 - Rollback branch created from that exact SHA: `backup/pre-rbi-card-atm-detail-20261129-0026`.
 - Feature branch: `editorial/rbi-card-atm-detail-20261129-0026`.
 - Content commit: `ad14448ed6fc4ac7f5bee9a0a67d93abc6fd3cd6`.
-- Content PR, preview deployment, merge commit, production deployment, test/build results and post-release public checks: pending.
+- Content PR #221 merged as 1e9138395c12e18216d58b42000598fec5ccf5e5. Preview dpl_BiK1SF5tXVf4udquFt7nKobZWDQy and production dpl_DqwXuqtrUTKJ12RJcMHApE6FemJh are READY. Both builds passed 177/177 tests across 29 files, TypeScript, IPO generation (41 records), search-index generation (167 entries) and the Next.js production build. The production deployment commit matches main. Public verification remains stale/incomplete as detailed below.
 
 ## Scope safeguards
 
 No payments, authentication, customer/financial records, infrastructure, secrets, paid resources, card/fund ranking formulas or reward valuations are changed. No external messages or comments are sent. No automation schedule or task status is changed. The saved Research Watch task and daily 10 AM research report remain in their existing states.
+
+## Final release evidence — 29 November 2026
+
+### GitHub
+- Content PR #221: https://github.com/aqdas1820/credonomics-site/pull/221
+- Content PR merged successfully as 1e9138395c12e18216d58b42000598fec5ccf5e5.
+- The post-content main SHA at production release was 1e9138395c12e18216d58b42000598fec5ccf5e5.
+- Exact pre-content rollback branch remains backup/pre-rbi-card-atm-detail-20261129-0026, created from aa853f14c81ff7b3f0326ebdf720c2408e231f05.
+- Documentation-only evidence follow-up uses base SHA 1e9138395c12e18216d58b42000598fec5ccf5e5, rollback branch backup/pre-rbi-card-atm-release-evidence-20261129-0026, and feature branch release-evidence/rbi-card-atm-detail-20261129-0026.
+
+### Preview validation
+- Preview deployment: dpl_BiK1SF5tXVf4udquFt7nKobZWDQy, state READY, feature-head commit 10dd5852c403534fadeec0fe56cc76c15e4741e3.
+- Unit tests: 177 passed across 29 test files.
+- TypeScript: tsc --noEmit --pretty false completed without errors.
+- IPO dashboard generator: 41 records.
+- Search-index generator: 167 entries.
+- Next.js production build completed; the route manifest includes /research/watch/rbi-card-atm-directions-november-2026, /research/watch, /updates/2026-11 and /sitemap.xml.
+- Existing Autoprefixer and React Hook / image-optimization warnings are non-blocking and unrelated to this data-only correction.
+
+### Production deployment
+- Production deployment: dpl_DqwXuqtrUTKJ12RJcMHApE6FemJh, state READY, target production.
+- Deployed commit: 1e9138395c12e18216d58b42000598fec5ccf5e5, matching the post-content main SHA.
+- Vercel reports the production aliases www.credonomics.in and credonomics.in assigned to the deployment.
+- Vercel runtime-error query for the article, Research Watch hub, November bulletin, search and sitemap routes over the preceding 24 hours returned no runtime errors. This does not establish that the current HTML is being served publicly.
+
+### Post-release public verification — unresolved
+Public checks after the production deployment did not confirm the updated content:
+- The canonical article route is reachable, but still serves the previous title, “what consumers can verify and what remains unconfirmed”, the 27 November checked date, the “Implementation date unconfirmed” status and the old FAQ-only summary/facts. The new 29 November correction is not visible in the returned page.
+- The Research Watch hub still shows LATEST CHECK 2026-11-28 and the earlier RBI source-reference card.
+- The November bulletin still shows the 28 November snapshot and does not show the updated RBI correction.
+- The homepage still shows the 28 November Research Watch feed.
+- Public search for RBI returns Internal Error.
+- /sitemap.xml returns Internal Error.
+- The deployment-specific Vercel hostname was not accessible to the external public-page checker.
+- Cache-busted public URL requests also failed or returned Internal Error.
+
+The exact cause of the stale public HTML / endpoint errors is not established. Production READY, matching deployed commit and alias assignment are confirmed, but public rendering is not. No cache purge, DNS edit, alias reassignment, routing/middleware change, Vercel configuration change or infrastructure modification was attempted. Do not describe the updated article as publicly live until the article, hub, homepage, bulletin, search and sitemap reflect the current data.
+
+### Automation and scope
+- No automation schedules or task statuses were changed.
+- The saved Research Watch task and daily 10 AM report were already disabled in their saved records; their prior states were left unchanged.
+- Payments, authentication, customer/financial records, infrastructure, secrets, paid resources, card/fund ranking formulas and reward valuations remain untouched.
+- No external messages or comments were sent.
