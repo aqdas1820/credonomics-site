@@ -64,6 +64,33 @@ The correction changes only the existing `rbi-card-atm-directions-november-2026`
 
 On 29 November 2026, the existing Research Watch hub, November bulletin, homepage and RBI article were opened. The RBI article and the three shared surfaces were accessible and already showed the 29 November correction to the two card/ATM Directions. The article linked the WLA Direction but omitted the consumer-specific paragraphs above. The exact RBI WLA Direction and its notification page were accessible. The public search and sitemap endpoints returned Internal Error in the web reader; this is recorded as a reader-access limitation, not proof that the site endpoints themselves are broken.
 
-## Build and deployment evidence
+## Preview and production evidence
 
-Pending preview and production verification. This document will be updated with the exact reviewed PR head, test/build results, production deployment ID and commit, public page/source-link checks, and any remaining endpoint limitations before the release is described as complete.
+- Content PR: [#223](https://github.com/aqdas1820/credonomics-site/pull/223), merged after reviewing exact head `6dbfc341c209d0d984a574a18ad1e287cd701fff`.
+- Content merge commit: `0f58e1aa15ebc9062abb778cefa566b266ec3019`; the merge commit's parent is the exact pre-edit main SHA `bbcc751923733a4289b2096c90c98167de0a43ad`.
+- Preview deployment: `dpl_HMkjGQq4E68kyunf43XmpBD5k4PG`, state READY, preview commit `6dbfc341c209d0d984a574a18ad1e287cd701fff`.
+- Preview build: 177/177 unit tests passed across 29/29 files; TypeScript passed; search-index generation produced 167 entries; IPO dashboard generation produced 41 records; Next.js production build completed and 373 static pages were generated.
+- Production deployment: `dpl_AKXCahdtNMDUkS6CUgGLctW3exCh`, state READY, target production, deployed commit `0f58e1aa15ebc9062abb778cefa566b266ec3019` matching current main at content-release time. Vercel assigned both `credonomics.in` and `www.credonomics.in`; GitHub Vercel status is success.
+- Build emitted existing non-blocking Autoprefixer mixed-support warnings, React Hook dependency warnings, `<img>` optimisation warnings and the existing edge-runtime/static-generation warning. No warning was promoted to a release blocker.
+
+## Post-deployment public verification
+
+Checked after the production deployment was READY on 29 November 2026:
+
+- The canonical RBI article route returned the previous HTML snapshot: its old two-Direction title/summary and old audience/facts remained visible; the new WLA paragraphs were not present in the fetched public response.
+- The Research Watch hub and November bulletin also returned the earlier two-Direction title/summary.
+- The homepage was accessible, but its public snapshot did not establish that the WLA clarification had propagated.
+- The public search URL and sitemap URL returned Internal Error in the web reader. Cache-busting query variants and Vercel deployment-specific preview URLs were not accessible through that reader.
+- The official RBI WLA Direction link itself was accessible and its full text was checked. The production deployment's Git commit and READY status are verified, but public content propagation is **not** confirmed by the available external page reader.
+
+This is a public-delivery verification limitation, not evidence that the source document or build failed. No DNS, CDN/cache purge, middleware, routing, project configuration or infrastructure change was attempted. Do not describe the WLA correction as publicly live-confirmed until a fresh public response shows the new title, WLA paragraphs and source links.
+
+## Final safeguards
+
+- No card/fund ranking formula, rewards valuation, card fee model or refund rule changed.
+- No payments, authentication, customer/financial records, infrastructure, secrets or paid resources were changed.
+- No automation schedules were changed and no external messages/comments were sent.
+- Exact pre-content rollback branch remains `backup/pre-rbi-wla-customer-protection-20261129-1021`, pointing to `bbcc751923733a4289b2096c90c98167de0a43ad`.
+- Evidence-only branch created from post-content main: `research-watch/rbi-wla-release-evidence-20261129-1050`.
+- Evidence-only rollback branch created at post-content main: `backup/pre-rbi-wla-evidence-20261129-1050`.
+
