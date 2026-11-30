@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-11-29'
+export const WATCH_CHECKED_AT = '2026-11-30'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,128 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    "slug": "ups-jeewan-setu-digital-life-certificate-deadline-november-2026",
+    "title": "UPS pensioners: PFRDA’s Jeewan Setu digital life-certificate facility",
+    "summary": "PFRDA’s 30 October circular operationalises an Aadhaar-based digital life certificate through the NPS, UPS and APY mobile app for Unified Pension Scheme pensioners. The circular says every UPS pensioner must submit the annual certificate by 30 November to support uninterrupted monthly assured payouts.",
+    "category": "Pensions",
+    "checkedAt": "2026-11-30",
+    "eventDate": "2026-11-30",
+    "dateLabel": "Annual UPS digital life-certificate deadline",
+    "source": "https://www.pfrda.org.in/documents/33652/311487/PFRDA%2BCircular%2Bdated%2B30102026%2B%2BOperationalisation%2Bof%2BUPS%2BJeewan%2BSetu%2BDigital%2BLife%2BCertificate%2BDLC%2Bfacility%2Bfor%2Bpensioners%2Bunder%2Bthe%2BUPS.pdf",
+    "sourceLabel": "PFRDA Circular PFRDA/2026/54/SUP-CG-SG/02, dated 30 October 2026",
+    "sourceLocation": "Paragraphs 1–5 and Annexure, pages 1–2: facility scope, annual deadline and app-based generation steps.",
+    "audience": "Pensioners covered by the Unified Pension Scheme (UPS), and family members or office staff helping them submit the annual life certificate. This circular is not a general instruction for all NPS or other pension-scheme pensioners.",
+    "facts": [
+      "PFRDA Circular PFRDA/2026/54/SUP-CG-SG/02 dated 30 October 2026 operationalises the UPS Jeewan Setu Digital Life Certificate facility. The circular describes it as a mobile-application-based facility using Aadhaar-based authentication.",
+      "The circular says all UPS pensioners must submit their Digital Life Certificate annually by 30 November to support uninterrupted continuation of monthly assured payouts. The deadline stated in this circular is 30 November 2026.",
+      "The annexure says to open the NPS, UPS and APY Mobile App, select “UPS Jeewan Setu – Digital Life Certificate”, enter PRAN and date of birth, verify the OTP sent to the registered mobile number, enter Aadhaar details and complete Aadhaar face authentication.",
+      "After successful authentication, the system generates the Life Certificate and displays a confirmation. The annexure says the certificate is validated through Aadhaar.",
+      "The circular is specific to UPS pensioners. It does not state that this app flow replaces the separate life-certificate procedures for NPS, EPFO or other pension schemes."
+    ],
+    "actions": [
+      "If you are a UPS pensioner and have not yet submitted the annual certificate, use the stated app flow today and retain the on-screen success confirmation.",
+      "Keep your PRAN, date of birth, registered mobile access and Aadhaar details available before starting; the annexure includes OTP and face-authentication steps.",
+      "If the app does not generate a certificate or the submission is not reflected, contact your designated pension disbursing or nodal office through its official channel and retain the error or confirmation details.",
+      "If the 30 November deadline has already passed when you act, ask the pension disbursing or nodal office for the current late-submission instructions. Do not assume a penalty, automatic suspension or restoration timeline from this circular."
+    ],
+    "limits": "Checked 30 November 2026. The circular is dated 30 October 2026 and states an annual UPS Digital Life Certificate deadline of 30 November. It applies to UPS pensioners, not automatically to every NPS or other pensioner. The annexure describes the app steps and Aadhaar face authentication. The circular does not specify a late-submission cure, penalty, automatic suspension rule or restoration timeline; none is inferred. It also does not establish that every bank or other pension-disbursing channel uses this same app flow.",
+    "publishedAt": "2026-11-30",
+    "announcementDate": "2026-10-30",
+    "additionalSources": [
+      {
+        "url": "https://www.pfrda.org.in/en/regulatory-framework/circulars/active-circulars",
+        "label": "PFRDA Active Circulars: current listing for PFRDA/2026/54/SUP-CG-SG/02"
+      }
+    ]
+  },
+  {
+    "slug": "nps-december-pop-charges-scheme-display-december-2026",
+    "title": "NPS from 1 December: PoP charges and scheme-display changes",
+    "summary": "PFRDA moved the revised Point of Presence charge schedule to 1 December: ₹200 one-time per PRAN and 0.20% annual AUM for covered PoP-onboarded accounts, with eNPS and 4A-scheme exceptions. A separate 2 November circular also sets category-first, all-fund scheme-display rules for PoP and CRA platforms by the same date.",
+    "category": "Pensions",
+    "checkedAt": "2026-11-30",
+    "eventDate": "2026-12-01",
+    "dateLabel": "Revised PoP charge and scheme-display implementation date",
+    "source": "https://www.pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf/53330251-20e8-846b-3e61-b6a9cbdaece0?download=true&t=1793018545971&version=1.0",
+    "sourceLabel": "PFRDA Circular PFRDA/2026/53/REG-POP/09, dated 26 October 2026",
+    "sourceLocation": "Paragraphs 2–4: implementation date revised to 1 December 2026. Read with the 28 August base charge circular, paragraphs 3–9, and the 2 November scheme-display amendment linked below.",
+    "audience": "NPS and NPS Lite subscribers whose accounts are onboarded through a Point of Presence (PoP), and subscribers choosing schemes through NPS Central, CRA or other PoP platforms. The fee schedule and display rules have different scope exceptions; this is not a universal charge for every NPS subscriber.",
+    "facts": [
+      "On 26 October 2026, PFRDA Circular PFRDA/2026/53/REG-POP/09 moved the implementation date of the revised PoP charge schedule from 1 October to 1 December 2026. Central Recordkeeping Agencies are to implement the deductions from 1 December; the other provisions of the 28 August charge circular remain unchanged.",
+      "For covered PoP-onboarded PRANs, the 28 August schedule lists a one-time onboarding charge of ₹200 per PRAN. It is recovered through unit cancellation in ₹50 quarterly instalments, with payment to the PoP in the month after the quarter in which onboarding is completed.",
+      "The schedule also lists an annual PoP charge of 0.20% of assets under management, adjusted through NAV and payable to the PoP quarterly. This is an AUM-based annual charge, not a flat fee on each contribution.",
+      "PFRDA says subscribers onboarded through eNPS who make subsequent contributions through eNPS or D-Remit are not liable for PoP charges. Subscribers onboarded through a PoP remain liable for the prescribed PoP charges even if later contributions are made through eNPS or D-Remit.",
+      "Dormant accounts are not charged under this schedule. PFRDA defines a dormant account by PAN across CRAs: after a contribution in a quarter, no contribution is made for four consecutive quarters, as assessed at each quarter-end.",
+      "A fully digital, non-face-to-face PoP onboarding may have a reduced one-time charge of ₹100 only where the Authority determines this at the PoP’s registration and thereafter. It is not an automatic discount for every online signup. GST and other applicable taxes are additional.",
+      "Paragraph 7 of the 28 August charge circular says the PoP charge structure for “4A Schemes” is governed by the respective guidelines or circulars. Do not assume this schedule covers every NPS product.",
+      "Separately, PFRDA Circular PFRDA/2026/52/REG-PF/12 dated 2 November 2026 requires intermediaries to implement revised scheme naming and display rules by 1 December. Tier II scheme names must carry the “Tier II” suffix, and the full applicable scheme or growth category must be displayed with the scheme name in public-facing material.",
+      "On NPS Central, CRA and other PoP platforms, schemes from all pension funds within the subscriber-selected category must be displayed. A PoP may place one fund’s schemes first or pre-select one, but it must continue to display all schemes in that category.",
+      "A pension fund’s own website or app may display only that fund’s schemes when the subscriber specifically chooses the fund’s own platform and the fund operates the onboarding journey. This is an express platform exception, not a rule for every PoP."
+    ],
+    "actions": [
+      "If your PRAN was opened through a PoP, ask the PoP or CRA how the one-time ₹200 charge and annual 0.20% AUM charge will appear in unit or NAV deductions from 1 December; keep the charge and applicable tax components separate.",
+      "If you were onboarded through eNPS and contribute through eNPS or D-Remit, retain the onboarding confirmation and ask the CRA to confirm that your account is recorded under the stated eNPS exception. Do not assume the same exception if the PRAN was opened through a PoP.",
+      "When selecting a scheme on NPS Central, a CRA or another PoP platform, select the category first and compare the schemes shown from all pension funds in that category.",
+      "If you deliberately use a pension fund’s own website or app, note that the circular permits that fund-operated onboarding journey to show only that fund’s schemes under the stated conditions.",
+      "For a fully digital PoP onboarding, confirm whether the Authority has specifically determined the reduced ₹100 charge for that PoP; do not assume it applies to all online signups."
+    ],
+    "limits": "Checked 30 November 2026. The fee schedule is PFRDA/2026/46/REG-POP/08 dated 28 August; PFRDA/2026/53/REG-POP/09 dated 26 October postponed its implementation from 1 October to 1 December. The separate scheme-naming and display amendment, PFRDA/2026/52/REG-PF/12, is dated 2 November and also requires implementation by 1 December. This guide describes PoP charges, not the complete NPS/CRA/trustee/custodian cost schedule. The fee circular carves out 4A Schemes, which follow their own guidelines or circulars. The eNPS exception is specific to subscribers onboarded through eNPS who make subsequent contributions through eNPS or D-Remit; PoP-onboarded subscribers remain liable even if later contributions use those channels. Dormant-account treatment, the conditional digital onboarding reduction and additional taxes follow the circular’s exact notes. No claim is made that every NPS subscriber pays these charges, that this is the only NPS cost, or that existing holdings automatically switch.",
+    "publishedAt": "2026-11-30",
+    "announcementDate": "2026-10-26",
+    "additionalSources": [
+      {
+        "url": "https://pfrda.org.in/documents/33652/154928/Charge%2Bstructure%2Bapplicable%2Bto%2BPoPs%2Bfor%2BAll%2BSchemes%2Bunder%2BNPS%2Band%2BNPS%2BLite.pdf",
+        "label": "PFRDA Circular PFRDA/2026/46/REG-POP/08, 28 August 2026: base PoP fee schedule and exceptions"
+      },
+      {
+        "url": "https://www.pfrda.org.in/documents/33652/154008/Amendment%2Bto%2Bthe%2BCircular%2Bon%2Bthe%2BStandardised%2BFramework%2Bfor%2BClassification%2Band%2BPresentation%2Bof%2BSchemes%2Bunder%2Bthe%2BNPS.pdf",
+        "label": "PFRDA Circular PFRDA/2026/52/REG-PF/12, 2 November 2026: scheme naming and platform display rules"
+      },
+      {
+        "url": "https://www.pfrda.org.in/en/regulatory-framework/circulars/active-circulars",
+        "label": "PFRDA Active Circulars: current status of the relevant PoP, scheme-display and KYC circulars"
+      }
+    ]
+  },
+  {
+    "slug": "pfrda-nps-nri-seafarer-kyc-address-proof-november-2026",
+    "title": "NPS Tier I for NRI seafarers: PFRDA accepts two alternate address proofs",
+    "summary": "A 13 November PFRDA circular lets NRI subscribers with a seafarer work profile use a valid employer or shipping-company contract for a fresh contract, or a Continuous Discharge Certificate with a disembarkation record no older than six months, as address proof for NPS Tier I onboarding.",
+    "category": "Pensions",
+    "checkedAt": "2026-11-30",
+    "eventDate": "2026-11-13",
+    "dateLabel": "Circular effective from",
+    "source": "https://www.pfrda.org.in/documents/33652/154928/Amendment%2Bto%2BCircular%2Bdated%2B02.12.2025%2Bregarding%2BKYC%2Brequirements%2Bfor%2BNRI%2Band%2BOCI%2Bsubscribers%2Bto%2BNPS.pdf",
+    "sourceLabel": "PFRDA Circular PFRDA/2026/55/REG-POP/10, dated 13 November 2026",
+    "sourceLocation": "Paragraphs 2–5; inserted paragraph 8.3(a), note (iv), for NRI seafarers opening NPS Tier I accounts.",
+    "audience": "Non-Resident Indian (NRI) subscribers with a seafarer work profile who are applying to open an NPS Tier I account, including eligible applicants currently onboard a ship. This is not a general KYC change for all NRI or OCI applicants.",
+    "facts": [
+      "PFRDA says NRI subscribers with a seafarer work profile were facing difficulty providing overseas address proof during NPS onboarding. Circular PFRDA/2026/55/REG-POP/10 adds a specific Proof of Address provision for this profile.",
+      "For an NRI seafarer proceeding on a fresh contract, a valid employment contract with the employer or shipping company is accepted as Proof of Address.",
+      "A Continuous Discharge Certificate (CDC) is also accepted, provided its disembarkation stamp or record is not more than six months old.",
+      "For a qualifying subscriber currently onboard a ship, the current address may be furnished as either the employer’s overseas address or the subscriber’s Indian address.",
+      "The amendment applies to opening NPS Tier I accounts and took effect on 13 November 2026. All other provisions of the 2 December 2025 circular and the 25 September 2025 KYC/AML/CFT Master Circular remain unchanged."
+    ],
+    "actions": [
+      "If you are an NRI seafarer applying for an NPS Tier I account, ask the regulated entity or PoP to apply PFRDA Circular PFRDA/2026/55/REG-POP/10 and submit either the qualifying employment contract or the eligible CDC as Proof of Address.",
+      "If you are currently onboard a ship, the circular permits the employer’s overseas address or your Indian address to be furnished as the current address.",
+      "Continue to meet the other applicable Proof of Identity, Customer Due Diligence and Enhanced Due Diligence requirements; this amendment adds a specific address-proof route rather than removing the rest of KYC."
+    ],
+    "limits": "Checked 30 November 2026. The circular is dated 13 November 2026 and effective from issuance. Its new documents are limited to an NRI subscriber with a seafarer work profile opening an NPS Tier I account: a valid employer/shipping-company employment contract for a fresh contract, or a CDC with a disembarkation stamp/record no older than six months. It does not create a general address-proof exemption for all NRIs or OCIs, does not state a new route for Tier II accounts, and does not replace the other KYC/AML/CFT requirements. No additional document type, processing time or automatic onboarding approval is inferred.",
+    "publishedAt": "2026-11-30",
+    "announcementDate": "2026-11-13",
+    "additionalSources": [
+      {
+        "url": "https://www.pfrda.org.in/en/web/pfrda/w/amendment-to-circular-dated-02.12.2025-regarding-kyc-requirements-for-nri-and-oci-subscribers-to-nps",
+        "label": "PFRDA official circular page, published 13 November 2026"
+      },
+      {
+        "url": "https://www.pfrda.org.in/en/regulatory-framework/circulars/active-circulars",
+        "label": "PFRDA Active Circulars: current listing for PFRDA/2026/55/REG-POP/10"
+      }
+    ]
+  },
 {
   slug: 'rbi-card-atm-directions-november-2026',
   title: "RBI’s 2026 card, ATM and white-label ATM Directions: ₹23 cap, free counts and PoS limits",
