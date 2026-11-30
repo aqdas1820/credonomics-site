@@ -10,7 +10,7 @@
 - Refreshed the NPS PoP fee and scheme-display guide to show that the PFRDA-specified 1 December implementation date has arrived. The guide expressly does not claim that every CRA has completed operational deductions or platform changes.
 - Refreshed the RBL credit-card guide after checking the current official MITC: the document explicitly states no rent or utility transaction fee from 1 December. Rewards, milestones and third-party platform charges remain separate.
 - Rechecked the SEBI KRA circular; no later amendment was identified. The general 24 December commencement remains upcoming.
-- Rechecked AU Zenith+; the current product page still shows 0.99% while the dated MITC schedules 0% from 1 December. The markup outcome remains on HOLD; international reward points remain advertised.
+- Rechecked AU Zenith+; the current product page still shows 0.99%, while the latest retrieved 2 November MITC in the existing source record schedules 0% from 1 December. The linked 11.9 MB PDF could not be re-read in this run, so the effective markup remains on HOLD; international reward points remain advertised.
 - Re-read the 24 October initial batch against current issuer/fund documents: IDFC IndiGo, Amex November MITC, HDFC Notice 1370, Tata Neu manual-claim instructions and SBM ZET MITC. No new material correction was established; SBM ZET's effective date remains unresolved.
 
 ## Primary sources rechecked
