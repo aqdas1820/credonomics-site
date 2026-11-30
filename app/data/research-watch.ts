@@ -11,6 +11,51 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+{
+  "slug": "rbi-accessible-kyc-forex-authorised-persons-november-2026",
+  "title": "RBI adds accessible-KYC compliance clause to money-changing rules",
+  "summary": "A 30 November RBI circular directs foreign-exchange Authorised Persons to ensure strict compliance with the Supreme Court’s 2025 accessible digital-KYC order and updates the Money Changing Activities Master Direction. The same forex entities were already covered by an August 2025 RBI circular, so this is a specific Master Direction codification—not a new KYC waiver or first-time customer entitlement.",
+  "category": "Banking",
+  "checkedAt": "2026-11-30",
+  "publishedAt": "2026-11-30",
+  "announcementDate": "2026-11-30",
+  "eventDate": "2026-11-30",
+  "dateLabel": "RBI circular issued",
+  "statusLabel": "Clarification checked",
+  "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13770&Mode=0",
+  "sourceLabel": "RBI/2026-27/317, A.P. (DIR Series) Circular No. 29, dated 30 November 2026",
+  "sourceLocation": "Paragraphs 1–4: reference to the Supreme Court order, direction to all Authorised Persons, FEMA legal basis and modification of the Master Direction – Money Changing Activities.",
+  "audience": "Persons with disabilities who use RBI-authorised foreign-exchange dealers or money changers, and the Authorised Persons covered by the Master Direction – Money Changing Activities. This circular specifically updates the foreign-exchange rulebook; the 14 August 2025 RBI circular separately covered banks, NBFCs, All-India Financial Institutions, credit information companies, payment-system providers/system participants and Authorised Persons in Foreign Exchange.",
+  "facts": [
+    "RBI Circular RBI/2026-27/317, A.P. (DIR Series) Circular No. 29, dated 30 November 2026, is addressed to all Authorised Persons. It directs them to undertake appropriate measures to ensure strict compliance with the Supreme Court’s 30 April 2025 order in Pragya Prasun (W.P.(C) 289 of 2024) and Amar Jain (W.P.(C) 49 of 2025).",
+    "The circular is issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, without prejudice to permissions or approvals required under other laws. It says the Master Direction – Money Changing Activities is being modified accordingly.",
+    "The RBI Master Direction page is marked “Updated as on November 30, 2026”. Section IX (Miscellaneous Provisions) now states that Authorised Persons must undertake appropriate measures to ensure strict compliance with the cited Supreme Court order.",
+    "The Master Direction governs foreign-exchange money-changing activity by RBI-authorised entities, including Full Fledged Money Changers and non-bank Authorised Dealer Category-II entities. This 2026 circular is not a new general KYC direction for every financial institution.",
+    "The Supreme Court’s judgment (2025 INSC 599) sets out accessibility directions for persons with disabilities in digital KYC. Examples include alternatives to blink-only liveness checks, video-based KYC/V-CIP without a mandatory blink, acceptance of thumb impressions, continuation of paper-based KYC alternatives, accessible grievance redressal and human review where an accessibility barrier caused a KYC rejection.",
+    "Important chronology: RBI’s 14 August 2025 circular RBI/2025-26/74 had already included “All Authorised Persons in Foreign Exchange” among the entities directed to take appropriate measures to comply with the same Supreme Court order. The 30 November 2026 circular therefore specifically codifies and reinforces the obligation in the Money Changing Activities Master Direction; it should not be described as the first time forex Authorised Persons were covered or as a new standalone customer entitlement.",
+    "The 30 November 2026 circular does not state a separate compliance deadline or a separate effective date. It does not set a new customer fee, compensation amount, penalty or refund process. The updated Master Direction is marked as updated on 30 November 2026."
+  ],
+  "actions": [
+    "If you are a person with a disability and a forex Authorised Person’s digital KYC step blocks you, cite the Supreme Court judgment (2025 INSC 599) and RBI Circular 29 / Section IX of the updated Money Changing Activities Master Direction when requesting an accessible alternative. The order lists options such as alternative liveness methods, V-CIP without a mandatory blink, thumb impression and paper-based KYC; applicable identity checks still remain.",
+    "If an accessibility barrier leads to a KYC rejection, request human review and the Authorised Person’s accessible grievance channel. Keep the application or transaction reference and the provider’s written response. The Court’s order calls for human review and dedicated grievance mechanisms, but this RBI circular does not provide a new contact number or complaint deadline.",
+    "If you operate an RBI-authorised forex business, read paragraph 18 of the Supreme Court judgment together with RBI Circular 29 and the updated Master Direction; map the applicable accessibility requirements to digital and assisted KYC journeys rather than relying on the circular’s short summary alone."
+  ],
+  "limits": "Checked 30 November 2026. The circular is dated 30 November and the Master Direction is marked updated as on that date; the circular does not state a separate commencement date, transition period or compliance deadline. The same forex Authorised Persons were already within the scope of RBI Circular RBI/2025-26/74 dated 14 August 2025, so this update is a specific Master Direction codification/reinforcement, not first-time coverage or a new KYC waiver. It does not exempt customers from applicable identity checks or create a new fee, penalty, compensation amount, refund process or service turnaround time. Its direct addressee is all Authorised Persons under FEMA; it should not be presented as a new blanket direction for every bank, NBFC or payment provider. The Supreme Court judgment and other applicable laws govern the underlying accessibility requirements.",
+  "additionalSources": [
+    {
+      "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=11518",
+      "label": "RBI Master Direction – Money Changing Activities, updated as on 30 November 2026; Section IX"
+    },
+    {
+      "url": "https://api.sci.gov.in/supremecourt/2024/17879/17879_2024_13_1501_61229_Judgement_30-Apr-2025.pdf",
+      "label": "Supreme Court of India, 2025 INSC 599, judgment dated 30 April 2025; paragraph 18 (directives)"
+    },
+    {
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12892&Mode=0",
+      "label": "Earlier RBI Circular RBI/2025-26/74, 14 August 2025, which already included Authorised Persons in Foreign Exchange"
+    }
+  ]
+},
   {
     "slug": "ups-jeewan-setu-digital-life-certificate-deadline-november-2026",
     "title": "UPS pensioners: PFRDA’s Jeewan Setu digital life-certificate facility",
