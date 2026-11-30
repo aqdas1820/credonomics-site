@@ -1684,10 +1684,10 @@ export const researchWatch: WatchItem[] = [
   {
     slug: 'sebi-commodity-derivatives-margin-december-2026',
     title: 'SEBI lowers agricultural commodity-derivative minimum margin floors from 1 December',
-    summary: "SEBI's 1 December effective date has arrived: minimum initial-margin floors for agricultural contracts fall by 2 percentage points and minimum MPOR by one day in each volatility band. Actual contract margins may remain higher.",
-    category: 'Markets', checkedAt: "2026-12-01", publishedAt: '2026-11-18', announcementDate: '2026-11-17',
+    summary: 'From 1 December, the minimum initial-margin floors for agricultural commodities fall by 2 percentage points and minimum MPOR by one day in each volatility band. Non-agri floors are unchanged; actual contract margins may be higher.',
+    category: 'Markets', checkedAt: '2026-11-21', publishedAt: '2026-11-18', announcementDate: '2026-11-17',
     eventDate: '2026-12-01', dateLabel: 'Revised regulatory margin floors take effect',
-    updateNote: "1 December 2026 recheck: SEBI's scheduled effective date has arrived. The change lowers only regulatory minimum floors; contract-level margins may remain higher or include additional components. This is not a guaranteed reduction in a participant's cash collateral.",
+    updateNote: '21 November: added a before/after comparison against the table in SEBI’s 4 August 2023 Commodity Derivatives Master Circular that the 17 November 2026 circular expressly replaces. The comparison is limited to regulatory minimum floors; clearing corporations and exchanges may impose higher or additional margins.',
     source: 'https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1794917100786.PDF',
     sourceLabel: 'SEBI: 17 November 2026 commodity derivatives margin circular (PDF)',
     sourceLocation: 'Paragraphs 2–5 and the table replacing paragraph 9.1.3.I.a(iv) of the commodity derivatives master circular.',
@@ -1710,7 +1710,7 @@ export const researchWatch: WatchItem[] = [
       'Do not assume the cash collateral required for an existing position will fall by 2 percentage points. The actual requirement can remain higher than SEBI’s minimum floor and may include separate risk margins.',
       'Do not interpret the MPOR number as extra time to pay a margin call or settle a trade; it is a clearing-risk model parameter.',
     ],
-    limits: "Checked 1 December 2026. Announcement/circular date: 17 November 2026. Effective date: 1 December 2026; the circular applies for one year unless SEBI extends it. It replaces only the minimum initial-margin and MPOR table in paragraph 9.1.3.I.a(iv) of the 4 August 2023 Commodity Derivatives Master Circular. These are regulatory floors; exchanges and clearing corporations may require higher or additional margins. The circular does not quantify any individual contract's margin or guarantee a reduction in cash collateral. MPOR is a clearing-risk parameter, not a customer grace period.",
+    limits: 'Checked 21 November 2026. Announcement/circular date: 17 November 2026. Effective date: 1 December 2026. The before/after comparison uses the minimum-margin table in the 4 August 2023 Master Circular that the 17 November circular expressly replaces; the official SEBI commodity-derivatives circular index was checked for intervening margin-framework revisions. Only regulatory minimum IM and MPOR floors are compared. Clearing corporations and exchanges may impose higher margins and additional, pre-expiry, delivery-period or concentration margins. The circular does not quantify the cash margin for any individual contract, guarantee a lower broker requirement or establish an individual customer benefit. Volatility categorisation is exchange-determined.',
   },
   {
     slug: 'hdfc-bizblack-tax-rewards-quarterly-voucher-december-2026',
