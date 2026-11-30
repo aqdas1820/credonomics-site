@@ -9,7 +9,6 @@
 
 - Refreshed the NPS PoP fee and scheme-display guide to show that the PFRDA-specified 1 December implementation date has arrived. The guide expressly does not claim that every CRA has completed operational deductions or platform changes.
 - Refreshed the RBL credit-card guide after checking the current official MITC: the document explicitly states no rent or utility transaction fee from 1 December. Rewards, milestones and third-party platform charges remain separate.
-- Refreshed the SEBI commodity-derivatives guide to show the scheduled 1 December effective date, while retaining the distinction between regulatory minimum floors and actual contract-level margins.
 - Rechecked the SEBI KRA circular; no later amendment was identified. The general 24 December commencement remains upcoming.
 - Rechecked AU Zenith+; the current product page still shows 0.99% while the dated MITC schedules 0% from 1 December. The markup outcome remains on HOLD; international reward points remain advertised.
 - Re-read the 24 October initial batch against current issuer/fund documents: IDFC IndiGo, Amex November MITC, HDFC Notice 1370, Tata Neu manual-claim instructions and SBM ZET MITC. No new material correction was established; SBM ZET's effective date remains unresolved.
@@ -19,7 +18,6 @@
 - PFRDA Circular 53: https://pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf
 - PFRDA Circular 52: https://pfrda.org.in/documents/33652/154008/Amendment%2Bto%2Bthe%2BCircular%2Bon%2Bthe%2BStandardised%2BFramework%2Bfor%2BClassification%2Band%2BPresentation%2Bof%2BSchemes%2Bunder%2Bthe%2BNPS.pdf
 - RBL current credit-card MITC: https://webassets.rbl.bank.in/document/Credit%20Cards/RBL-MITC-final.pdf
-- SEBI commodity-derivatives margin circular: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795261090700.pdf
 - SEBI KRA circular: https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795605346389.pdf
 - AU Zenith+ current product page: https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card
 - AU MITC version 2.23: https://www.au.bank.in/as/as/SOC_CC-MITC%28with-Schedule-of-Charges%29.pdf
