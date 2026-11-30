@@ -23,7 +23,7 @@ export default async function WatchArticle({ params }: { params: Promise<{ slug:
       <h2>Your next steps</h2><ol>{item.actions.map(action => <li key={action}>{action}</li>)}</ol><div className={local.limit}><h2>Scope and limitations</h2><p>{item.limits}</p></div>
       <a className={local.source} href={item.source} target="_blank" rel="noreferrer">Read the original notice: {item.sourceLabel} ↗<small>Evidence location: {item.sourceLocation}. Checked {item.checkedAt}. Action steps are CredoNomics editorial guidance based on the linked notice.</small></a>
       {item.additionalSources && <div><h2>Supporting primary sources</h2><ul>{item.additionalSources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a></li>)}</ul></div>}
-      <p><a href="/research/watch">← All Research Watch guides</a> · <a href="/updates/2026-10">October bulletin</a> · <a href="/corrections">Report a correction</a></p>
+      <p><a href="/research/watch">← All Research Watch guides</a> · <a href="/updates/2026-12">December bulletin</a> · <a href="/corrections">Report a correction</a></p>
     </article></div><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(schema)}}/>
   </SiteFrame>
 }
