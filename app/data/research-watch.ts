@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-11-30'
+export const WATCH_CHECKED_AT = '2026-12-01'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -94,9 +94,10 @@ export const researchWatch: WatchItem[] = [
   {
     "slug": "nps-december-pop-charges-scheme-display-december-2026",
     "title": "NPS from 1 December: PoP charges and scheme-display changes",
-    "summary": "PFRDA moved the revised Point of Presence charge schedule to 1 December: ₹200 one-time per PRAN and 0.20% annual AUM for covered PoP-onboarded accounts, with eNPS and 4A-scheme exceptions. A separate 2 November circular also sets category-first, all-fund scheme-display rules for PoP and CRA platforms by the same date.",
+    "summary": "The scheduled 1 December implementation date has arrived. PFRDA's ₹200 one-time and 0.20% annual-AUM PoP charges apply only to covered PoP-onboarded accounts; eNPS, dormant-account and 4A-scheme exceptions remain.",
     "category": "Pensions",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    updateNote: "1 December 2026 recheck: the date specified by PFRDA Circular 53 and the 2 November scheme-display amendment has arrived. The source documents require CRAs to apply the revised deductions from today and intermediaries to implement the display changes by today; this does not independently verify every CRA's first deduction or every platform's completed display update.",
     "eventDate": "2026-12-01",
     "dateLabel": "Revised PoP charge and scheme-display implementation date",
     "source": "https://www.pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf/53330251-20e8-846b-3e61-b6a9cbdaece0?download=true&t=1793018545971&version=1.0",
@@ -122,7 +123,7 @@ export const researchWatch: WatchItem[] = [
       "If you deliberately use a pension fund’s own website or app, note that the circular permits that fund-operated onboarding journey to show only that fund’s schemes under the stated conditions.",
       "For a fully digital PoP onboarding, confirm whether the Authority has specifically determined the reduced ₹100 charge for that PoP; do not assume it applies to all online signups."
     ],
-    "limits": "Checked 30 November 2026. The fee schedule is PFRDA/2026/46/REG-POP/08 dated 28 August; PFRDA/2026/53/REG-POP/09 dated 26 October postponed its implementation from 1 October to 1 December. The separate scheme-naming and display amendment, PFRDA/2026/52/REG-PF/12, is dated 2 November and also requires implementation by 1 December. This guide describes PoP charges, not the complete NPS/CRA/trustee/custodian cost schedule. The fee circular carves out 4A Schemes, which follow their own guidelines or circulars. The eNPS exception is specific to subscribers onboarded through eNPS who make subsequent contributions through eNPS or D-Remit; PoP-onboarded subscribers remain liable even if later contributions use those channels. Dormant-account treatment, the conditional digital onboarding reduction and additional taxes follow the circular’s exact notes. No claim is made that every NPS subscriber pays these charges, that this is the only NPS cost, or that existing holdings automatically switch.",
+    "limits": "Checked 1 December 2026. Announcement date: 26 October 2026 for the PoP fee-date amendment; the scheme-display amendment was issued 2 November 2026. The scheduled implementation date is 1 December 2026. The source circular requires CRAs to implement the revised deductions from this date and intermediaries to implement the display changes by this date. This check confirms the scheduled date has arrived; it does not independently verify the first deduction or every platform's implementation. The fee schedule applies only to covered PoP-onboarded PRANs and retains eNPS, dormant-account, conditional digital-onboarding and 4A-scheme exceptions. No universal NPS fee or subscriber-level deduction is asserted.",
     "publishedAt": "2026-11-30",
     "announcementDate": "2026-10-26",
     "additionalSources": [
@@ -767,9 +768,10 @@ export const researchWatch: WatchItem[] = [
 {
     slug: 'rbl-credit-card-rent-utility-fee-removal-december-2026',
     title: 'RBL credit cards: rent and utility fees end from 1 December 2026',
-    summary: 'RBL’s current MITC says its 1% rent fee and the 1% fee on utility spends above ₹50,000 per month per card will stop from 1 December. Reward eligibility and platform charges are separate.',
+    summary: "RBL's current MITC states that rent and utility transaction fees will not be levied from 1 December. Reward eligibility, milestones and third-party platform charges remain separate.",
     category: 'Credit cards',
-    checkedAt: '2026-11-26',
+    checkedAt: "2026-12-01",
+    updateNote: "1 December 2026 recheck: the current official RBL MITC still explicitly states that no fee will be levied on rental transactions under MCC 6513 and no fee on utility transactions under MCC 4900 from today. This confirms the issuer-fee removal; it does not change card-specific reward eligibility or third-party platform charges.",
     publishedAt: '2026-11-26',
     eventDate: '2026-12-01',
     dateLabel: 'Rent and utility fee removal effective',
@@ -791,7 +793,7 @@ export const researchWatch: WatchItem[] = [
       'Compare any app or payment-platform convenience charge separately; the RBL MITC change addresses the bank’s card fee, not third-party platform pricing.',
       'Do not assume that a fee-free rent or utility transaction earns points or counts toward a milestone. Check the reward terms for your exact RBL card, since those rules are product-specific.'
     ],
-    limits: 'Checked 26 November 2026. RBL’s official Terms and Conditions page and credit-card page link the current MITC. The document states that it applies to all RBL Bank credit cards, but is to be read with the Cardmember Agreement and product terms wherever applicable. The MITC does not separately state an announcement date. It lists the old 1% rent fee (MCC 6513) and 1% utility fee after aggregate monthly utility spends exceed ₹50,000 per card (MCC 4900), then expressly says no fee will be levied on either category from 1 December 2026. The utility wording does not say the old fee was calculated only on the excess above ₹50,000. MCC classification is determined by the payment network. The notice does not change reward eligibility, milestone treatment or third-party platform charges. Fuel/auto, selected third-party education, FASTag/toll and merchant-EMI fees remain listed separately. No card-ranking or reward-valuation formula is changed.',
+    limits: "Checked 1 December 2026. The current 57-page RBL MITC states that no fee will be levied on rental transactions under MCC 6513 and no fee on utility transactions under MCC 4900 from 1 December. The previous utility-fee row applied when aggregate monthly utility spend exceeded ₹50,000 per card; the wording does not say the fee was calculated only on the excess. Merchant-category codes are determined by the payment network. This is an issuer-fee removal; reward eligibility, milestone treatment, GST on other fees and third-party platform charges remain separate. The MITC applies to RBL credit cards read with the relevant cardmember agreement and product terms.",
     additionalSources: [
       {
         url: 'https://www.rbl.bank.in/terms-and-conditions',
@@ -918,7 +920,8 @@ export const researchWatch: WatchItem[] = [
   title: 'SEBI simplifies securities-market KYC from 24 December: what investors should check',
   summary: 'SEBI’s 25 November circular centralises common supplementary KYC details at KRAs and sets conditions for portable validated records. Intermediaries may still request additional information under due diligence.',
   category: 'Markets',
-  checkedAt: '2026-11-26',
+  checkedAt: "2026-12-01",
+  updateNote: "1 December 2026 recheck: no later amendment was identified in SEBI's official circular register. The general 24 December commencement remains upcoming; KRAs must issue their implementation SOP within 30 days of the 25 November circular.",
   publishedAt: '2026-11-26',
   announcementDate: '2026-11-25',
   eventDate: '2026-12-24',
@@ -946,7 +949,7 @@ export const researchWatch: WatchItem[] = [
     'An OCI card holder or foreign national should rely on the overseas-address relaxation only if resident in India under the cited tax-law test and able to provide an Indian address proof that the intermediary verifies.',
     'No immediate re-KYC exercise for every investor is prescribed by this circular. Check the intermediary’s communication and the KRA implementation SOP rather than submitting documents again without a request.'
   ],
-  limits: 'Checked 26 November 2026. Announcement date: 25 November 2026. Effective date: 24 December 2026. This is a securities-market KYC circular amending SEBI’s 12 October 2023 KYC Master Circular; it is not a universal change to bank-account or insurance KYC. CKYC ID and DIGIPIN are uploaded if available. A verified mobile-number check is optional only when the KRA already tags the number as Aadhaar-seeded and verified. Portability requires the prescribed paragraph 96/97 attributes to be source-verified, including either current or permanent address, plus verified PAN–Aadhaar linkage; unvalidated records may still require additional information. The overseas-address relaxation is limited to OCI card holders and foreign nationals resident in India who provide a verified Indian address. The special extension to individual persons resident outside India from FATF-compliant countries covers paragraphs 3.1–3.4, 3.6 and 3.7, not paragraph 3.5. Karnataka/Punjab have additional name-change documents for specified non-marriage cases. KRAs must issue an SOP within 30 days. All other provisions of the KYC Master Circular remain unchanged.',
+  limits: "Checked 1 December 2026. Announcement date: 25 November 2026. General effective date: 24 December 2026 unless specified otherwise. The circular remains the current official notice identified in this check; no later amendment was found. KRAs must issue an implementation SOP within 30 days. The specified provisions also extend to individual PROI clients from FATF-compliant countries, but the resident OCI/foreign-national overseas-address concession does not. This is not a guarantee of instant onboarding or a waiver of additional due diligence; no fee, refund or compensation change is announced.",
   additionalSources: [
     { url: 'https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html', label: 'SEBI official circular landing page, dated 25 November 2026' },
     { url: 'https://www.sebi.gov.in/legal/master-circulars/oct-2023/master-circular-on-know-your-client-kyc-norms-for-the-securities-market_77945.html', label: 'SEBI Master Circular on KYC norms for the securities market, 12 October 2023, as amended' },
@@ -1681,10 +1684,10 @@ export const researchWatch: WatchItem[] = [
   {
     slug: 'sebi-commodity-derivatives-margin-december-2026',
     title: 'SEBI lowers agricultural commodity-derivative minimum margin floors from 1 December',
-    summary: 'From 1 December, the minimum initial-margin floors for agricultural commodities fall by 2 percentage points and minimum MPOR by one day in each volatility band. Non-agri floors are unchanged; actual contract margins may be higher.',
-    category: 'Markets', checkedAt: '2026-11-21', publishedAt: '2026-11-18', announcementDate: '2026-11-17',
+    summary: "SEBI's 1 December effective date has arrived: minimum initial-margin floors for agricultural contracts fall by 2 percentage points and minimum MPOR by one day in each volatility band. Actual contract margins may remain higher.",
+    category: 'Markets', checkedAt: "2026-12-01", publishedAt: '2026-11-18', announcementDate: '2026-11-17',
     eventDate: '2026-12-01', dateLabel: 'Revised regulatory margin floors take effect',
-    updateNote: '21 November: added a before/after comparison against the table in SEBI’s 4 August 2023 Commodity Derivatives Master Circular that the 17 November 2026 circular expressly replaces. The comparison is limited to regulatory minimum floors; clearing corporations and exchanges may impose higher or additional margins.',
+    updateNote: "1 December 2026 recheck: SEBI's scheduled effective date has arrived. The change lowers only regulatory minimum floors; contract-level margins may remain higher or include additional components. This is not a guaranteed reduction in a participant's cash collateral.",
     source: 'https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1794917100786.PDF',
     sourceLabel: 'SEBI: 17 November 2026 commodity derivatives margin circular (PDF)',
     sourceLocation: 'Paragraphs 2–5 and the table replacing paragraph 9.1.3.I.a(iv) of the commodity derivatives master circular.',
@@ -1707,7 +1710,7 @@ export const researchWatch: WatchItem[] = [
       'Do not assume the cash collateral required for an existing position will fall by 2 percentage points. The actual requirement can remain higher than SEBI’s minimum floor and may include separate risk margins.',
       'Do not interpret the MPOR number as extra time to pay a margin call or settle a trade; it is a clearing-risk model parameter.',
     ],
-    limits: 'Checked 21 November 2026. Announcement/circular date: 17 November 2026. Effective date: 1 December 2026. The before/after comparison uses the minimum-margin table in the 4 August 2023 Master Circular that the 17 November circular expressly replaces; the official SEBI commodity-derivatives circular index was checked for intervening margin-framework revisions. Only regulatory minimum IM and MPOR floors are compared. Clearing corporations and exchanges may impose higher margins and additional, pre-expiry, delivery-period or concentration margins. The circular does not quantify the cash margin for any individual contract, guarantee a lower broker requirement or establish an individual customer benefit. Volatility categorisation is exchange-determined.',
+    limits: "Checked 1 December 2026. Announcement/circular date: 17 November 2026. Effective date: 1 December 2026; the circular applies for one year unless SEBI extends it. It replaces only the minimum initial-margin and MPOR table in paragraph 9.1.3.I.a(iv) of the 4 August 2023 Commodity Derivatives Master Circular. These are regulatory floors; exchanges and clearing corporations may require higher or additional margins. The circular does not quantify any individual contract's margin or guarantee a reduction in cash collateral. MPOR is a clearing-risk parameter, not a customer grace period.",
   },
   {
     slug: 'hdfc-bizblack-tax-rewards-quarterly-voucher-december-2026',
@@ -2035,10 +2038,11 @@ export const researchWatch: WatchItem[] = [
   },
   {
     slug: 'au-zenith-plus-currency-markup-taj-december-2026',
-    title: 'AU Zenith+: 0% forex markup and Taj Preferred milestone from 1 December; reward change unverified',
-    summary: 'AU’s 2 November MITC sets 0% issuer currency markup from 1 December. Its current product page still advertises up to 2 points per ₹100 on international spends, so a reward removal is not verified.',
-    category: 'Credit cards', checkedAt: '2026-11-20', publishedAt: '2026-11-15', eventDate: '2026-12-01', dateLabel: 'Zenith+ markup and milestone changes effective',
-    updateNote: '20 November correction: the current AU product page still advertises up to 2 Reward Points per ₹100 on dining, travel and international spends. The earlier claim that international spends stop earning points from 1 December is not supported by the current official product page or the 2 November MITC and is removed. No reward devaluation is claimed.',
+    title: "AU Zenith+: 1 December 0% forex-markup date remains unresolved",
+    summary: "AU's 2 November MITC schedules 0% issuer markup from 1 December, but the current product page still shows 0.99%. The effective customer charge remains unconfirmed; the product page continues to advertise up to 2 Reward Points per ₹100 on international spends.",
+    category: 'Credit cards', checkedAt: "2026-12-01", publishedAt: '2026-11-15', eventDate: '2026-12-01', dateLabel: "Scheduled 0% markup date; issuer confirmation unresolved",
+    statusLabel: "Implementation date unconfirmed",
+    updateNote: "1 December 2026 recheck: AU's current product page still displays 0.99% forex markup, while the dated 2 November MITC schedules 0% from today. The issuer documents remain contradictory, so the effective customer charge stays on HOLD. The product page still advertises up to 2 Reward Points per ₹100 on international spends; no reward removal is verified. Taj Preferred milestone wording is a separate product-page benefit.",
     source: 'https://www.au.bank.in/as/as/SOC_CC-MITC%28with-Schedule-of-Charges%29.pdf',
     sourceLabel: 'AU Small Finance Bank: Most Important Terms and Conditions, version 2.23 dated 2 November 2026',
     sourceLocation: 'Foreign-currency transaction and dynamic/static conversion markup table; Zenith+ is listed at 0% effective 1 December 2026',
@@ -2052,13 +2056,8 @@ export const researchWatch: WatchItem[] = [
       'The product page says customers who become eligible for the yearly milestone from 1 December by spending at least ₹12 lakh in their card-anniversary year become eligible for Taj Preferred membership, which includes a complimentary night at selected hotels.',
       'The product page does not explain how existing Taj memberships or customers who crossed the yearly milestone before 1 December will be treated.',
     ],
-    actions: [
-      'Check that the card is Zenith+. From 1 December, compare the merchant’s displayed currency and any conversion option as well as the issuer markup; 0% issuer markup does not remove merchant conversion costs.',
-      'Do not assume international reward points stop on 1 December. Check the current reward terms for the exact card variant and transaction category before relying on a points estimate.',
-      'If a transaction or milestone falls close to 1 December, ask AU which date controls and how it treats customers who already qualified; the current product page does not specify the transition rule.',
-      'If approaching ₹12 lakh, check the card-anniversary year and eligible net retail spend with AU before relying on the Taj Preferred benefit.',
-    ],
-    limits: 'Checked 20 November 2026. MITC version 2.23 is dated 2 November and lists the Zenith+ 0% issuer markup effective 1 December; a separate announcement date is not stated. The current product page still advertises up to 2 points per ₹100 on dining, travel and international spends, and no dated removal of international rewards was found in the official sources checked. The current product page still shows a 0.99% forex-markup headline while the dated MITC sets 0% from 1 December; the dated MITC is used for the future effective date. The issuer markup is not the same as merchant currency conversion. Existing Taj membership and pre-cutoff milestone transition treatment remain unverified. No reward valuation or card-ranking formula is changed.',
+    actions: ["Until AU reconciles the two official documents, check the current card-specific markup in the bank's latest written confirmation or statement before relying on 0% for an international transaction; merchant dynamic currency conversion remains separate.","Do not assume international reward points stop: AU's current product page still advertises up to 2 points per ₹100 on dining, travel and international spends, but exact eligibility remains subject to the card's reward terms.","If approaching ₹12 lakh, check the card-anniversary year and eligible net retail spend with AU before relying on the Taj Preferred benefit; the current page does not explain treatment of customers who qualified before 1 December."],
+    limits: "Checked 1 December 2026. The dated MITC version 2.23 (2 November 2026) schedules 0% issuer currency markup from 1 December, but AU's current official product page still displays 0.99%. The official sources therefore remain contradictory; the effective customer charge is not confirmed and the 0% change stays on HOLD pending issuer reconciliation. The product page continues to advertise up to 2 Reward Points per ₹100 on dining, travel and international spends; no reward removal is verified. The Taj Preferred milestone wording is a separate product-page benefit and does not resolve the markup conflict.",
   },
   {
     slug: 'bobcard-onecard-late-payment-slabs-october-2026',
