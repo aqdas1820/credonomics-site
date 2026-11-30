@@ -66,8 +66,38 @@ The September 2026 draft's ₹1,000 suspected-transaction threshold, 20-day expl
 
 ## GitHub and Vercel release
 
-**Pending:** PR number, reviewed head, merge commit, preview deployment, production deployment ID, final main SHA and public-route/source-link checks will be recorded after the existing GitHub/Vercel workflow completes.
+- Content PR: [#230](https://github.com/aqdas1820/credonomics-site/pull/230), merged after reviewing head `1063ac2ef31cbba09de7f526f0a12e7680720bd9`.
+- Content merge commit: `dcaf0be2092d024cf43c507c9d433950a660d1bd`.
+- Preview deployment: `dpl_3cat99PQfWdoukf5gdFf6w8u3SDM`, READY for the reviewed PR head.
+- Production deployment: `dpl_GuNfniXJmGD9qdu5jM9HcL8vzGRf`, READY.
+- Production deployment's Git commit matches main at the content-release commit: `dcaf0be2092d024cf43c507c9d433950a660d1bd`.
+- Production aliases assigned: `www.credonomics.in` and `credonomics.in`.
+- Exact pre-release main SHA preserved at `backup/pre-rbi-money-mule-six-bank-20261201-0253`: `cc2b6eaed1d0366e1223835f7a50ca5753301cee`.
+- Feature branch: `research-watch/rbi-money-mule-six-bank-20261201-0253`.
+
+## Public verification
+
+All checks below were fetched from the production custom domain through the deployed Vercel project; each returned HTTP 200:
+
+- [Updated article](https://www.credonomics.in/research/watch/rbi-final-money-mule-debit-hold-sop-july-2027)
+- [Research Watch hub](https://www.credonomics.in/research/watch)
+- [December 2026 bulletin](https://www.credonomics.in/updates/2026-12)
+- [November 2026 bulletin](https://www.credonomics.in/updates/2026-11)
+- [Homepage](https://www.credonomics.in/)
+- [Search results for “money mule”](https://www.credonomics.in/search?q=money%20mule)
+- [Sitemap](https://www.credonomics.in/sitemap.xml)
+
+The updated title, six-bank scope, 1 December check date and corrected seven-day/day-31 summary are visible in the article and Research Watch hub. The December bulletin contains the rechecked item; the November archive retains the original publication. Search results return the revised title and `Updated 2026-12-01`. The sitemap contains the existing canonical article URL. The article HTML contains the exact RBI press-release, amendment-index and all six final notification URLs listed above.
 
 ## Validation
 
-**Pending:** Existing unit tests, TypeScript, search-index generation, static-page generation and production build will be verified through the existing build workflow. No payment, authentication, customer/financial record, infrastructure, secret or paid-resource changes are included.
+The existing Vercel `npm run build` lifecycle completed successfully for both preview and production:
+
+- Unit tests: 29 test files, 177 tests passed.
+- TypeScript: `npm run typecheck` / `tsc --noEmit --pretty false` passed.
+- IPO dashboard generator: 41 records generated.
+- Search index generator: 168 entries generated; the live search result shows the revised article title and 1 December check date.
+- Next.js production build: compiled successfully and generated 377/377 static pages, including the existing Research Watch article, hub, December bulletin and sitemap.
+- Existing non-blocking Autoprefixer, ESLint and webpack cache warnings remain; no build errors occurred.
+
+No payment, authentication, customer/financial record, infrastructure, secret, paid-resource or automation-schedule changes are included.
