@@ -4,45 +4,16 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-11-27T12:06:17.420Z",
-  "recordCount": 3,
-  "nseCount": 3,
+  "generatedAt": "2026-11-30T13:26:14.902Z",
+  "recordCount": 2,
+  "nseCount": 2,
   "bseCount": 0,
-  "activeCount": 3,
+  "activeCount": 2,
   "upcomingCount": 0,
-  "sourceStatus": "NSE API 3 · BSE SME unavailable · BSE mainboard 0"
+  "sourceStatus": "NSE API 2 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "shree-siddhivinayak-greentech-industries-ltd-e1cceac",
-    "companyName": "Shree Siddhivinayak Greentech Industries Limited",
-    "symbol": "SHREESIDHI",
-    "marketSegment": "sme",
-    "status": "open",
-    "securityType": "SME",
-    "issue": {
-      "priceBandLow": 130,
-      "priceBandHigh": 142,
-      "openDate": "2026-11-25",
-      "closeDate": "2026-11-27",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 1.65,
-      "updatedAt": "2026-11-27T12:06:17.420Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SHREESIDHI&type=Active"
-    },
-    "sharesOffered": 6596000,
-    "sharesBid": 10907000,
-    "estimatedIssueValueCr": 93.66,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SHREESIDHI&type=Active",
-    "fetchedAt": "2026-11-27T12:06:17.420Z"
-  },
   {
     "slug": "foodlink-f-and-b-holdings-india-ltd-58fd723",
     "companyName": "Foodlink F&B Holdings (India) Limited",
@@ -60,17 +31,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 1.1099868933195647,
-      "updatedAt": "2026-11-27T12:06:17.420Z",
+      "total": 2.0061263801731672,
+      "updatedAt": "2026-11-30T13:26:14.902Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FOODLINK&type=Active"
     },
     "sharesOffered": 10474048,
-    "sharesBid": 11626056,
+    "sharesBid": 21012264,
     "estimatedIssueValueCr": 200.05,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FOODLINK&type=Active",
-    "fetchedAt": "2026-11-27T12:06:17.420Z"
+    "fetchedAt": "2026-11-30T13:26:14.902Z"
   },
   {
     "slug": "airpro-technology-india-ltd-12cd1b0",
@@ -89,16 +60,16 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.75,
-      "updatedAt": "2026-11-27T12:06:17.420Z",
+      "total": 1.03,
+      "updatedAt": "2026-11-30T13:26:14.902Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AIRPRO&type=Active"
     },
     "sharesOffered": 3600000,
-    "sharesBid": 2709600,
+    "sharesBid": 3697200,
     "estimatedIssueValueCr": 35.64,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AIRPRO&type=Active",
-    "fetchedAt": "2026-11-27T12:06:17.420Z"
+    "fetchedAt": "2026-11-30T13:26:14.902Z"
   }
 ]
