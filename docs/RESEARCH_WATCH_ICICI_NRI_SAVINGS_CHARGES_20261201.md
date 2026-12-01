@@ -60,7 +60,7 @@ The current records and official issuer/fund documents were re-read. No material
 - **American Express November changes:** current 15 November MITC rechecked. The linked credit-balance FAQ retrieval returned HTTP 400; no new refund eligibility or process was inferred.
   - https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Lending_MITC_English.pdf
   - https://www.americanexpress.com/in/customer-service/faq.payments-statements-and-balance.claim-a-refund-of-the-credit-balance.html
-- **HDFC Mutual Fund optional exit window:** Notice 1370 and the 9 November Balanced Advantage KIM re-read; the optional exit window had closed on 6 November and no extension was found.
+- **HDFC Mutual Fund optional exit window:** Notice 1370 covers HDFC Balanced Advantage Fund and HDFC Children’s Fund. The 9 November Balanced Advantage KIM was re-read; the optional exit window for eligible unitholders had closed at 3 pm IST on 6 November and no extension was found.
   - https://files.hdfcfund.com/s3fs-public/2026-10/1370%20-%20Notice%20cum%20Addendum%20-%20Change%20in%20Fundamental%20attributes%20of%20Schemes%20-%20w.e.f.%20-%20November%2009,%202026.pdf
   - https://files.hdfcfund.com/s3fs-public/KIM/2026-11/KIM%20-%20HDFC%20Balanced%20Advantage%20Fund%20dated%20November%2009%2C%202026.pdf?VersionId=Yz8lz0_R_QJ4Ym_DtoHQd6bRlvc34wXb
 - **Tata Neu HDFC manual claims:** current HDFC claim PDF and Tata Neu card page re-read; no new correction supported.
@@ -78,6 +78,7 @@ Additional effective-date rechecks on 1 December:
   - https://www.pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf/53330251-20e8-846b-3e61-b6a9cbdaece0?download=true&t=1793018545971&version=1.0
   - https://pfrda.org.in/documents/33652/154928/Charge%2Bstructure%2Bapplicable%2Bto%2BPoPs%2Bfor%2BAll%2BSchemes%2Bunder%2BNPS%2Band%2BNPS%2BLite.pdf
   - https://www.pfrda.org.in/documents/33652/154008/Amendment%2Bto%2Bthe%2BCircular%2Bon%2Bthe%2BStandardised%2BFramework%2Bfor%2BClassification%2Band%2BPresentation%2Bof%2BSchemes%2Bunder%2Bthe%2BNPS.pdf
+- **ICICI credit-card December notice:** the current issuer notice linked from the Notice Board was re-read; its 11 December/15 December card-specific changes remain covered by the existing ICICI card guide, so no duplicate article was added. The separate debit-card Notice Board entry still links to a document that does not establish the stated 15 December debit-card changes, so that item remains on HOLD.
 - **AU Zenith+:** the current official product page still displays 0.99% forex markup and continues to advertise up to 2 Reward Points per ₹100 on dining, travel and international spends. The linked MITC remains too large for the retrieval route (11.9 MB); the conflict between the dated 2 November MITC's 1 December 0% row and the current product-page headline remains unresolved. HOLD; no 0% charge or reward-removal claim was added.
   - https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card
   - https://www.au.bank.in/as/as/SOC_CC-MITC%28with-Schedule-of-Charges%29.pdf
