@@ -4,72 +4,130 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-11-30T13:26:14.902Z",
-  "recordCount": 2,
-  "nseCount": 2,
+  "generatedAt": "2026-12-01T20:54:38.409Z",
+  "recordCount": 4,
+  "nseCount": 4,
   "bseCount": 0,
   "activeCount": 2,
-  "upcomingCount": 0,
-  "sourceStatus": "NSE API 2 · BSE SME unavailable · BSE mainboard 0"
+  "upcomingCount": 2,
+  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
   {
-    "slug": "foodlink-f-and-b-holdings-india-ltd-58fd723",
-    "companyName": "Foodlink F&B Holdings (India) Limited",
-    "symbol": "FOODLINK",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 181,
-      "priceBandHigh": 191,
-      "openDate": "2026-11-26",
-      "closeDate": "2026-11-30",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 2.0061263801731672,
-      "updatedAt": "2026-11-30T13:26:14.902Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FOODLINK&type=Active"
-    },
-    "sharesOffered": 10474048,
-    "sharesBid": 21012264,
-    "estimatedIssueValueCr": 200.05,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FOODLINK&type=Active",
-    "fetchedAt": "2026-11-30T13:26:14.902Z"
-  },
-  {
-    "slug": "airpro-technology-india-ltd-12cd1b0",
-    "companyName": "Airpro Technology India Limited",
-    "symbol": "AIRPRO",
+    "slug": "a-j-packaging-ltd-73312e8",
+    "companyName": "A J Packaging Limited",
+    "symbol": "AJPACK",
     "marketSegment": "sme",
     "status": "open",
     "securityType": "SME",
     "issue": {
-      "priceBandLow": 99,
-      "priceBandHigh": 99,
-      "openDate": "2026-11-27",
-      "closeDate": "2026-12-01",
+      "priceBandLow": 175,
+      "priceBandHigh": 180,
+      "openDate": "2026-12-01",
+      "closeDate": "2026-12-03",
       "exchange": [
         "NSE"
       ]
     },
     "subscription": {
-      "total": 1.03,
-      "updatedAt": "2026-11-30T13:26:14.902Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AIRPRO&type=Active"
+      "total": 4.65,
+      "updatedAt": "2026-12-01T20:54:38.409Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active"
     },
-    "sharesOffered": 3600000,
-    "sharesBid": 3697200,
-    "estimatedIssueValueCr": 35.64,
+    "sharesOffered": 2160000,
+    "sharesBid": 10043200,
+    "estimatedIssueValueCr": 38.88,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AIRPRO&type=Active",
-    "fetchedAt": "2026-11-30T13:26:14.902Z"
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active",
+    "fetchedAt": "2026-12-01T20:54:38.409Z"
+  },
+  {
+    "slug": "matangi-rubber-ltd-eefe124",
+    "companyName": "Matangi Rubber Limited",
+    "symbol": "MATANGI",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 163,
+      "priceBandHigh": 172,
+      "openDate": "2026-12-01",
+      "closeDate": "2026-12-03",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 4.945886749441635,
+      "updatedAt": "2026-12-01T20:54:38.409Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active"
+    },
+    "sharesOffered": 5093891,
+    "sharesBid": 25193808,
+    "estimatedIssueValueCr": 87.61,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active",
+    "fetchedAt": "2026-12-01T20:54:38.409Z"
+  },
+  {
+    "slug": "monomark-engineering-india-ltd-6d3a819",
+    "companyName": "Monomark Engineering (India) Limited",
+    "symbol": "MONOMARK",
+    "marketSegment": "mainboard",
+    "status": "upcoming",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 60,
+      "priceBandHigh": 65,
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0,
+      "updatedAt": "2026-12-01T20:54:38.409Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active"
+    },
+    "sharesOffered": 0,
+    "sharesBid": 0,
+    "estimatedIssueValueCr": 0,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active",
+    "fetchedAt": "2026-12-01T20:54:38.409Z"
+  },
+  {
+    "slug": "swara-baby-products-ltd-552afc1",
+    "companyName": "Swara Baby Products Limited",
+    "symbol": "SWARA",
+    "marketSegment": "mainboard",
+    "status": "upcoming",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 105,
+      "priceBandHigh": 111,
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0,
+      "updatedAt": "2026-12-01T20:54:38.409Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active"
+    },
+    "sharesOffered": 0,
+    "sharesBid": 0,
+    "estimatedIssueValueCr": 0,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active",
+    "fetchedAt": "2026-12-01T20:54:38.409Z"
   }
 ]
