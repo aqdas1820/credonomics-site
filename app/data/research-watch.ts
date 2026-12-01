@@ -13,6 +13,38 @@ export type WatchItem = {
 export const researchWatch: WatchItem[] = [
 
 {
+    slug: 'rbi-revises-emirates-nbd-india-branch-amalgamation-april-2027',
+    title: 'RBI shifts Emirates NBD India-branch amalgamation with RBL Bank to 1 April 2027',
+    summary: 'RBI has replaced the earlier 1 December 2026 date with 1 April 2027 for the amalgamation of Emirates NBD Bank (P.J.S.C.)’s Indian branches into RBL Bank. The revised notice does not specify customer-level account, IFSC, card or digital-banking changes.',
+    category: 'Banking',
+    checkedAt: '2026-12-01',
+    publishedAt: '2026-12-01',
+    announcementDate: '2026-11-30',
+    eventDate: '2027-04-01',
+    dateLabel: 'Revised branch-amalgamation effective date',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64085',
+    sourceLabel: 'RBI Press Release 2026-2027/1607: Revision of Effective date of amalgamation of Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited',
+    sourceLocation: 'RBI press release dated 30 November 2026: confirms the revised effective date and states that all Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited from 1 April 2027.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63820', label: 'RBI Press Release 2026-2027/1342 dated 16 October 2026: original approval with the now-superseded 1 December 2026 effective date' },
+      { url: 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/Schemeofamalgamation16102026.pdf', label: 'RBI-sanctioned Scheme of Amalgamation for the Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited' },
+    ],
+    audience: 'Customers of Emirates NBD Bank (P.J.S.C.)’s Indian branches. This notice is not a change announcement for all RBL Bank customers or for Emirates NBD customers outside India.',
+    facts: [
+      'On 30 November 2026, the Reserve Bank of India announced that, following a request received from the banks, it had revised the effective date of amalgamation of Emirates NBD Bank (P.J.S.C.)’s Indian branches with RBL Bank Limited from 1 December 2026 to 1 April 2027.',
+      'RBI’s 16 October 2026 approval had originally set 1 December 2026 as the effective date. The 30 November revision supersedes that earlier date. RBI now states that all Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited with effect from 1 April 2027.',
+      'The revised RBI press release does not explain why the banks requested the date change. It does not specify customer-level changes to account numbers, IFSCs, cheque books, cards, digital-banking access, standing instructions, deposit or loan contracts, fees or service channels. None of those changes should be inferred from the revised branch-amalgamation date alone.',
+      'The announcement concerns the Indian branches of Emirates NBD Bank (P.J.S.C.) and their amalgamation with RBL Bank Limited. It does not say that Emirates NBD’s overseas operations are merging into RBL Bank, or that existing RBL Bank customers are subject to a new migration.'
+    ],
+    actions: [
+      'If you are a customer of an Emirates NBD Indian branch, note 1 April 2027 as the revised effective date; the earlier 1 December 2026 date no longer applies.',
+      'Do not change beneficiary details, standing instructions or payment arrangements solely because the earlier date has passed. Wait for specific instructions issued directly by the bank through its official channels.',
+      'Before 1 April 2027, check official Emirates NBD and RBL Bank communications for any separately notified changes to account details, IFSC, cheques, cards, digital access or service arrangements. The RBI date revision itself does not specify those operational details.'
+    ],
+    limits: 'Checked 1 December 2026. RBI announcement date: 30 November 2026. The original effective date announced on 16 October was 1 December 2026; RBI revised it on 30 November to 1 April 2027. The current RBI press release confirms that all Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited from the revised date. It does not state the reason for the banks’ request or give customer-specific migration instructions, account-number/IFSC changes, card or digital-channel changes, fee changes, or revised terms for deposits and loans. This guide does not infer any such changes or apply the notice to RBL Bank’s existing customers or Emirates NBD’s overseas operations.'
+  },
+
+{
     slug: 'rbi-ucb-on-tap-licensing-rules-credit-societies-november-2026',
     title: 'RBI’s new UCB licensing rules: what credit co-operative society members should know',
     summary: 'RBI’s 30 November 2026 framework lets eligible credit co-operative societies apply on-tap for an urban co-operative bank licence, but the entry bar is high: at least 10 years in existence, ₹10,000 crore in deposits, ₹300 crore net worth, CRAR of 12% and net NPA no higher than 3%. Unlike the August draft, the final rules permit registration under either the Multi-State or relevant State Co-operative Societies Act. A licence and DICGC cover are not automatic.',
