@@ -45,6 +45,38 @@ export const researchWatch: WatchItem[] = [
   },
 
 {
+    slug: 'sgb-2021-22-series-ii-premature-redemption-price-december-2026',
+    title: 'SGB 2021–22 Series II: RBI sets ₹12,469 per unit for 1 December premature redemption',
+    summary: 'RBI set ₹12,469 per unit for SGB 2021–22 Series II due on 1 December 2026. The investor request window closed on 21 November; the price notice does not reopen it.',
+    category: 'Markets',
+    checkedAt: '2026-12-01',
+    publishedAt: '2026-12-01',
+    announcementDate: '2026-11-30',
+    eventDate: '2026-11-21',
+    dateLabel: 'Investor request window closed',
+    updateNote: 'Checked 1 December: the RBI price for the 1 December premature-redemption date is ₹12,469 per unit for this tranche only. The 31 October–21 November request window is closed; the price announcement does not reopen it.',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64084',
+    sourceLabel: 'RBI Press Release 2026-2027/1606: SGB 2021–22 Series II premature-redemption price notice',
+    sourceLocation: 'RBI press release dated 30 November 2026, paragraphs 1–2: tranche, 1 December 2026 premature-redemption date, ₹12,469 per-unit price and three-business-day IBJA 999-purity gold-price basis.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416', label: 'RBI SGB premature-redemption calendar for October 2026–March 2027, row 24: issue date, 1 December due date and 31 October–21 November investor request window' },
+    ],
+    audience: 'Holders of SGB 2021–22 Series II, issued on 1 June 2021, who submitted a premature-redemption request for 1 December 2026 through a receiving office, NSDL, CDSL or RBI Retail Direct.',
+    facts: [
+      'RBI’s press release dated 30 November 2026 sets the premature-redemption price for SGB 2021–22 Series II due on 1 December 2026 at ₹12,469 per unit.',
+      'The price is based on the simple average of IBJA-published closing prices for 999-purity gold on the three preceding business days: 26, 27 and 30 November 2026. It applies to this tranche and redemption date only.',
+      'RBI’s 21 August 2026 calendar identifies SGB 2021–22 Series II as issued on 1 June 2021, with premature redemption due on 1 December 2026 and an investor request window from 31 October to 21 November 2026. That request window has closed.',
+      'The price notice states that premature redemption may be permitted after the fifth year from issue on an interest-payment date. It does not announce a fresh request window or reopen the calendar window that closed on 21 November.',
+      'The announced price does not confirm whether an individual request was accepted, the number of units accepted, the date funds will be credited or the tax treatment of a particular holding.'
+    ],
+    actions: [
+      'If you submitted a request within 31 October–21 November, match the series and 1 June 2021 issue date on your holding record, retain the request acknowledgement and check the accepted unit count and redemption entry with the receiving office, NSDL, CDSL or RBI Retail Direct through which you hold the bond.',
+      'If no request was submitted by 21 November, do not treat the 30 November price announcement as reopening the request window.',
+      'Do not use ₹12,469 as a current market quote or as the redemption price for another SGB tranche; RBI’s figure is specific to SGB 2021–22 Series II for the 1 December 2026 date.'
+    ],
+    limits: 'Checked 1 December 2026. Announcement date: 30 November 2026. Premature-redemption date: 1 December 2026. RBI’s calendar request window was 31 October–21 November 2026 and is closed. ₹12,469 per unit applies only to SGB 2021–22 Series II for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote.'
+  },
+{
     slug: 'rbi-ucb-on-tap-licensing-rules-credit-societies-november-2026',
     title: 'RBI’s new UCB licensing rules: what credit co-operative society members should know',
     summary: 'RBI’s 30 November 2026 framework lets eligible credit co-operative societies apply on-tap for an urban co-operative bank licence, but the entry bar is high: at least 10 years in existence, ₹10,000 crore in deposits, ₹300 crore net worth, CRAR of 12% and net NPA no higher than 3%. Unlike the August draft, the final rules permit registration under either the Multi-State or relevant State Co-operative Societies Act. A licence and DICGC cover are not automatic.',
