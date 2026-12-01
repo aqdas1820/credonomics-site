@@ -9,6 +9,14 @@
 **Rollback branch:** backup/pre-rbl-emirates-date-20261201-2250  
 **Feature branch:** research-watch/rbl-emirates-date-20261201-2250
 
+## Additional verified finding — SGB 2021–22 Series II
+
+RBI's 30 November 2026 press release sets the 1 December 2026 premature-redemption price for SGB 2021–22 Series II at ₹12,469 per unit. RBI's 21 August 2026 calendar lists the tranche as issued on 1 June 2021, with a request window from 31 October to 21 November 2026. That request window is closed. The price announcement does not reopen it and does not confirm an individual request, accepted units, payment-credit date or tax outcome.
+
+Exact official sources:
+1. RBI price notice (2026-2027/1606): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64084
+2. RBI SGB premature-redemption calendar, October 2026–March 2027, row 24: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416
+
 ## Editorial finding
 
 RBI's 30 November 2026 press release states that, following a request received from the banks, the effective date of amalgamation of the Indian branches of Emirates NBD Bank (P.J.S.C.) with RBL Bank Limited has been revised from 1 December 2026 to 1 April 2027. RBI says all Indian branches of Emirates NBD Bank (P.J.S.C.) will function as branches of RBL Bank Limited from 1 April 2027.
