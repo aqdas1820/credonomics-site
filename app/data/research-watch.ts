@@ -952,7 +952,7 @@ export const researchWatch: WatchItem[] = [
         label: 'RBL Bank: official credit-card page linking the Most Important Terms and Conditions'
       }
     ]
-  }
+  },
 {
   "slug": "sbi-card-hp-emi-instant-discount-december-2026",
   "title": "SBI Card HP EMI offer: model-specific ₹7,000–₹15,000 instant discount through 15 December",
