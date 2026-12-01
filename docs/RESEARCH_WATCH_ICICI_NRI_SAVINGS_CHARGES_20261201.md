@@ -71,6 +71,20 @@ The current records and official issuer/fund documents were re-read. No material
   - https://www.sbm.bank.in/pdf/terms-conditions/SBM-Secured-Credit-Card-T&C.pdf
   - https://www.sbm.bank.in/pdf/notice-board/SBM-ZET-Credit-Card-MITC.pdf
 
+Additional effective-date rechecks on 1 December:
+
+- **RBL rent and utility fees:** the current 57-page RBL MITC explicitly says that from 1 December 2026 no fee is levied on rental transactions (MCC 6513) or utility transactions (MCC 4900). The existing guide already covers this; no duplicate or broader waiver claim was added. https://webassets.rbl.bank.in/document/Credit%20Cards/RBL-MITC-final.pdf
+- **NPS PoP charges and scheme display:** PFRDA Circular 53 confirms CRAs must implement the revised charge deductions from 1 December; the 28 August base circular and 2 November scheme-display amendment were re-opened and confirm the stated ₹200/0.20% schedule, eNPS and dormant-account exceptions, 4A-scheme carve-out, and the pension-fund-owned-platform display exception. This verifies the dates in the existing guide, not that every CRA has posted its first deduction or every platform has completed its display update.
+  - https://www.pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf/53330251-20e8-846b-3e61-b6a9cbdaece0?download=true&t=1793018545971&version=1.0
+  - https://pfrda.org.in/documents/33652/154928/Charge%2Bstructure%2Bapplicable%2Bto%2BPoPs%2Bfor%2BAll%2BSchemes%2Bunder%2BNPS%2Band%2BNPS%2BLite.pdf
+  - https://www.pfrda.org.in/documents/33652/154008/Amendment%2Bto%2Bthe%2BCircular%2Bon%2Bthe%2BStandardised%2BFramework%2Bfor%2BClassification%2Band%2BPresentation%2Bof%2BSchemes%2Bunder%2Bthe%2BNPS.pdf
+- **AU Zenith+:** the current official product page still displays 0.99% forex markup and continues to advertise up to 2 Reward Points per ₹100 on dining, travel and international spends. The linked MITC remains too large for the retrieval route (11.9 MB); the conflict between the dated 2 November MITC's 1 December 0% row and the current product-page headline remains unresolved. HOLD; no 0% charge or reward-removal claim was added.
+  - https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card
+  - https://www.au.bank.in/as/as/SOC_CC-MITC%28with-Schedule-of-Charges%29.pdf
+- **Nippon India IDCW restrictions:** the 25 November addendum PDF could not be fetched by the retrieval route and the official Notice/Addendum register did not expose that specific 25 November item in the accessible text. The previously published 2 December restriction was not broadened or revised in this run.
+  - https://mf.nipponindiaim.com/InvestorServices/Addenda/suspension-of-subscription-in-IDCW-final.pdf
+  - https://mf.nipponindiaim.com/investor-service/quick-links/notice-addendum/
+
 Additional unresolved items remain on HOLD: Kotak Cashback+ still has a 500-point product-page threshold versus a 100-point linked PDF; ICICI's December debit-card notice-board entry did not resolve to a document establishing the stated 15 December changes. No speculative correction was published.
 
 ## GitHub and Vercel release provenance
