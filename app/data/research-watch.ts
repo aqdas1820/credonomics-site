@@ -13,7 +13,7 @@ export type WatchItem = {
 export const researchWatch: WatchItem[] = [
 
 {
-    slug: 'icici-nri-savings-account-cash-nach-charges-december-2026',
+    slug: 'icici-nri-savings-account-cash-ecs-charges-december-2026',
     title: 'ICICI Bank NRI savings accounts: cash and ECS return charges change from 1 December',
     summary: 'The NRI schedule raises eligible branch-cash value charges from ₹3.50 to ₹4 per ₹1,000 and sets second and third financial ECS returns at ₹550. Private/Premium programme allowances and legacy account variants have separate eligibility rules.',
     category: 'Banking',
@@ -41,7 +41,7 @@ export const researchWatch: WatchItem[] = [
       'Identify the exact NRI account name and whether it is one of the legacy variants marked in the notice as opened before 4 August 2025. Use that product’s own row rather than assuming every NRI account has identical programme benefits.',
       'For cash activity, track branch deposits, Cash Recycler deposits and branch cash withdrawals separately by monthly count and value. The notice describes these channels; do not apply these cash-transaction rates to ATM withdrawals or electronic transfers.',
       'If you hold an NRI Private Banking or NRI Premium programme account, ask ICICI to confirm whether the ₹1 crore relationship-value or ₹25 lakh deposits-and-balances test is met for any of the last three months, including the transaction month, before relying on the 15-transaction/₹15-lakh allowance.',
-      'Keep sufficient funds available for ECS/NACH mandate debits. From 1 December, the second and third financially caused returns under the same mandate are ₹550 each, subject to the three-instance monthly cap.',
+      'Keep sufficient funds available for ECS mandate debits. From 1 December, the second and third financially caused returns under the same mandate are ₹550 each, subject to the three-instance monthly cap.',
       'Add applicable GST or other government taxes when checking the final charge. For any account variant not expressly listed in this notice, consult its current account-specific schedule rather than extrapolating.'
     ],
     limits: 'Checked 1 December 2026. The ICICI Bank Notice Board lists the NRI notice with a date of updation of 1 December 2026; the linked issuer PDF states an effective date of 1 December 2026 but does not print a separate announcement date. The cash-charge scope is branch deposits, branch withdrawals and Cash Recycler deposits—not a general ATM, UPI, online-transfer or international-remittance fee. Standard limits are three free deposits and three free withdrawals per month and ₹1 lakh monthly value for each category; the value-based rate rises from ₹3.50 to ₹4 per ₹1,000 or ₹150, whichever is higher. The higher 15-transaction and ₹15-lakh limits apply only to eligible NRI Private Banking and NRI Premium programme accounts meeting the stated relationship test; the notice permits qualification in any one of the last three months including the transaction month. Tilde-marked legacy product variants are defined as accounts opened before 4 August 2025. Third-party cash transactions are capped at ₹25,000 per instance for non-programme customers. ECS debit-return fees apply for financial reasons and are capped at three instances per month for the same mandate. GST and applicable taxes are additional. The notice does not establish fees for products or channels it does not list, and no broader NRI fee or remittance change is inferred.'
