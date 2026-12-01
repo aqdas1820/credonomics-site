@@ -909,27 +909,27 @@ export const researchWatch: WatchItem[] = [
 {
     slug: 'rbl-credit-card-rent-utility-fee-removal-december-2026',
     title: 'RBL credit cards: rent/utility fee removed; rewards and milestones eligible',
-    summary: 'From 1 December 2026, RBL removed the 1% fee on MCC 6513 rental and MCC 4900 utility purchases and made these categories eligible for card-specific rewards/cashback and spend-based benefits. The network-assigned MCC and each card’s terms control eligibility.',
+    summary: 'RBL’s official FAQ says that from 1 December 2026, qualifying rental (MCC 6513) and utility (MCC 4900) purchases no longer attract the existing 1% transaction fee and become eligible for card-specific rewards/cashback and spend-based benefits.',
     category: 'Credit cards',
     checkedAt: '2026-12-02',
-    updateNote: '2 December 2026: re-opened the current RBL 57-page MITC and the official four-page “Utility and Rental Benefits” FAQ. The FAQ is marked effective 1 December 2026; it does not state a separate announcement/publication date. It adds a material clarification beyond the MITC fee rows: eligible MCC 4900 utility and MCC 6513 rental purchases also qualify for card-specific rewards/cashback, applicable milestone benefits, spend-based lounge access and membership-fee-waiver eligibility. The FAQ specifies that earn rates, limits, exclusions and thresholds vary by card; primary cards are assessed separately, while add-on spends combine with the linked primary card. MCC classification comes from the acquiring bank/payment network, and reversals/refunds may adjust rewards or spend-based progress under the card terms. The earlier statement that rewards/milestones were not established by the MITC alone is superseded by this FAQ. No universal earn rate, third-party platform fee removal or card-ranking change is inferred.',
+    updateNote: '2 December 2026: the official RBL four-page “Utility and Rental Benefits” FAQ is the explicit current issuer document for this change. It is marked effective 1 December 2026 and does not state a separate announcement/publication date. It confirms the 1% fee discontinuation and eligibility for card-specific rewards/cashback, applicable milestones, spend-based lounge access and membership-fee-waiver benefits. The current linked general MITC and the Schedule of Charges dated 28 November 2026 do not reproduce the rent/utility-specific rows; the FAQ is therefore cited as the specific issuer clarification. The earlier article’s ₹50,000 utility-fee threshold is not carried forward because the current FAQ, MITC and Schedule of Charges do not restate it. Rates, limits, exclusions and thresholds remain card-specific; MCC classification, add-on aggregation, reversals and third-party charges are explained below.',
     publishedAt: '2026-11-26',
     eventDate: '2026-12-01',
     dateLabel: 'Rent/utility fee and benefit rules effective',
-    source: 'https://webassets.rbl.bank.in/document/Credit%20Cards/RBL-MITC-final.pdf',
-    sourceLabel: 'RBL Bank: current Most Important Terms and Conditions for Credit Cards',
-    sourceLocation: 'Current 57-page MITC, table rows “Fee on Rental Transactions” (MCC 6513) and “Fee on Utility Spends” (MCC 4900), PDF page 15: the old 1% fee rows and explicit no-fee wording effective 1 December 2026. Cross-check the four-page RBL Utility and Rental Benefits FAQ, pages 1–3, for rewards/cashback, milestone, lounge and membership-fee-waiver eligibility, MCC assignment, card-specific limits, add-on aggregation and reversal treatment.',
-    audience: 'RBL Bank credit-card holders whose rent or utility purchases are processed under MCC 6513 or MCC 4900, especially cardholders tracking rewards/cashback, milestones, spend-based lounge access or membership-fee waivers.',
+    source: 'https://webassets.rbl.bank.in/document/credit-cards/faqs-rewards-reinstatement-1126.pdf',
+    sourceLabel: 'RBL Bank: Utility and Rental Benefits FAQ, effective 1 December 2026',
+    sourceLocation: 'Four-page issuer FAQ: page 1 benefit summary and effective date; pages 1–3 questions on eligible MCCs, rewards/cashback, milestones, lounge access, membership-fee waivers, card-specific limits, primary/add-on aggregation, reversals and Bills2Pay; page 4 note on acquiring-bank MCC assignment. The current general MITC and Schedule of Charges were also rechecked; neither reproduces the rent/utility-specific rows.',
+    audience: 'RBL Bank credit-card holders whose rent or utility purchases are reported under MCC 6513 or MCC 4900, especially cardholders tracking rewards/cashback, milestones, spend-based lounge access or membership-fee waivers.',
     facts: [
-      'RBL’s current 57-page MITC lists a 1% fee on applicable rental transactions under Merchant Category Code (MCC) 6513. It also lists a 1% fee when aggregate utility spending exceeds ₹50,000 per month per card under MCC 4900. The old utility wording does not say that the fee was charged only on the amount above ₹50,000.',
-      'The MITC explicitly states that, effective 1 December 2026, no fee will be levied on rental transactions and no fee will be levied on utility transactions. This is the issuer’s card fee only; it does not remove a separate charge set by a landlord, biller or payment platform.',
-      'RBL’s official four-page “Utility and Rental Benefits” FAQ is marked “Effective December 1, 2026”. It says MCC 4900 utility and MCC 6513 rental purchases become eligible for Reward Points/Cashback, applicable milestone benefits, spend-based lounge access eligibility and membership-fee-waiver eligibility. The FAQ does not state a separate announcement/publication date.',
+      'RBL’s official four-page “Utility and Rental Benefits” FAQ is marked “Effective December 1, 2026”. It says qualifying Utility (MCC 4900) and Rental (MCC 6513) purchases become eligible for Reward Points/Cashback, applicable milestone benefits, spend-based lounge-access eligibility and membership-fee-waiver eligibility. The FAQ does not state a separate announcement/publication date.',
+      'The FAQ also says the existing 1% transaction fee on Utility (MCC 4900) and Rental (MCC 6513) purchases is discontinued from 1 December 2026. This is the issuer’s card fee; it does not remove a separate charge set by a landlord, biller or payment platform.',
       'Reward Points/Cashback are earned only at the rate, limits and exclusions in the specific RBL card’s terms. Milestone, lounge-access and membership-fee-waiver thresholds also vary by card; the FAQ does not establish one universal earn rate or threshold.',
       'A utility purchase is classified under MCC 4900 only when that code is reported to RBL. The FAQ says this may include a direct utility merchant or a utility bill paid through RBL Bills2Pay. A rental purchase must be reported under MCC 6513.',
-      'The acquiring bank assigns the MCC at merchant onboarding and the payment network passes the classification through. RBL says it processes the purchase using the MCC received; it does not assign or control that classification. A merchant or platform reporting a different MCC does not qualify under these utility/rental rules.',
+      'The acquiring bank assigns the MCC at merchant onboarding and the payment network passes the classification through. RBL processes the purchase using the MCC received and does not assign or control that classification. A merchant or platform reporting a different MCC does not qualify under these utility/rental rules.',
       'Each primary RBL card is assessed separately: spends across two different primary cards cannot be combined for lounge-access or membership-fee-waiver eligibility. Add-on-card spends are combined with the linked primary card.',
       'If a qualifying purchase is reversed or refunded, related Reward Points/Cashback or spend-based benefit progress may be adjusted under the card’s terms and conditions. No individual refund eligibility or process is inferred.',
-      'Other MITC fee rows remain separate, including fuel/auto, selected third-party-app education, FASTag/toll and merchant-EMI charges. The rent/utility change does not remove third-party platform convenience fees.'
+      'The current linked general MITC and the Schedule of Charges dated 28 November 2026 do not reproduce the rent/utility-specific fee rows. The specific FAQ is the current issuer source for the 1% fee discontinuation and benefit eligibility; the earlier ₹50,000 utility-fee threshold is not repeated because it is not stated in these current documents.',
+      'Other fee rows in the current Schedule of Charges remain separate, including fuel/auto, selected third-party-app education, FASTag/toll and merchant-EMI charges. The rent/utility change does not remove third-party platform convenience fees.'
     ],
     actions: [
       'For rent or utility purchases on or after 1 December, check the transaction category/MCC on the statement or with RBL. The benefit rules require MCC 6513 for rental or MCC 4900 for utility; a payment description alone does not establish the MCC.',
@@ -937,11 +937,15 @@ export const researchWatch: WatchItem[] = [
       'Keep spend on separate primary RBL cards separate when checking lounge or membership-fee-waiver thresholds. Add-on-card spend is combined with its linked primary card.',
       'Compare any landlord, biller or payment-platform convenience charge separately from the discontinued RBL 1% transaction fee. Check the card terms for any adjustment after a transaction reversal/refund.'
     ],
-    limits: 'Checked 2 December 2026. RBL’s FAQ states an effective date of 1 December 2026 but does not state a separate announcement/publication date. The current MITC explicitly removes the issuer’s 1% fee on MCC 6513 rental and MCC 4900 utility purchases from that date; before the change it listed a 1% rental fee and a 1% utility fee when aggregate monthly utility spends exceeded ₹50,000 per card, without saying the fee applied only to the excess. Rewards/cashback and spend-based benefits are conditional on the network-reported MCC and the exact card’s terms. Earn rates, caps, exclusions and thresholds vary; spends across separate primary cards cannot be combined, while add-on spends combine with the linked primary. Reversals/refunds may adjust rewards or benefit progress under card terms. Third-party platform/merchant fees remain separate. No universal reward valuation, card ranking or ranking formula is changed.',
+    limits: 'Checked 2 December 2026. RBL’s FAQ states an effective date of 1 December 2026 but does not state a separate announcement/publication date. The FAQ explicitly discontinues the existing 1% fee on MCC 6513 rental and MCC 4900 utility purchases and adds card-specific rewards/cashback and spend-based benefit eligibility. The current linked general MITC and Schedule of Charges dated 28 November 2026 do not reproduce the rent/utility-specific rows; the FAQ is treated as the specific issuer clarification. The earlier ₹50,000 utility-fee threshold is not carried forward because it is not restated in the current documents. Eligibility requires the network-reported MCC and the exact card’s terms. Earn rates, limits, exclusions and thresholds vary; spends across separate primary cards cannot be combined, while add-on spends combine with the linked primary. Reversals/refunds may adjust rewards or benefit progress under card terms. Third-party platform/merchant fees remain separate. No universal reward valuation, card ranking or ranking formula is changed.',
     additionalSources: [
       {
-        url: 'https://webassets.rbl.bank.in/document/credit-cards/faqs-rewards-reinstatement-1126.pdf',
-        label: 'RBL Bank: Utility and Rental Benefits FAQ, effective 1 December 2026; separate announcement date not stated'
+        url: 'https://webassets.rbl.bank.in/document/Credit%20Cards/RBL-MITC-final.pdf',
+        label: 'RBL Bank: current general Most Important Terms and Conditions for Credit Cards; rechecked but does not reproduce the rent/utility-specific rows'
+      },
+      {
+        url: 'https://webassets.rbl.bank.in/document/Credit%20Cards/CardsScheduleCharges.pdf',
+        label: 'RBL Bank: current Schedule of Charges, document code RBL-CC-SOC-V2-28-11-2026; rechecked but does not reproduce the rent/utility-specific rows'
       },
       {
         url: 'https://www.rbl.bank.in/terms-and-conditions',
@@ -949,7 +953,7 @@ export const researchWatch: WatchItem[] = [
       },
       {
         url: 'https://www.rbl.bank.in/personal-banking/cards/credit-cards',
-        label: 'RBL Bank: official credit-card page linking the Most Important Terms and Conditions'
+        label: 'RBL Bank: official credit-card page linking the Most Important Terms and Conditions and Schedule of Charges'
       }
     ]
   },
