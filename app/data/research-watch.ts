@@ -11,6 +11,41 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-extends-nasik-jilha-mahila-vikas-bank-directions-march-2027',
+    title: 'RBI extends Nasik Jilha Mahila Vikas Sahakari Bank directions to 9 March 2027',
+    summary: 'RBI has extended its existing directions on this Nashik co-operative bank through 9 March 2027, subject to review. The original ₹35,000 total-depositor withdrawal cap and other terms continue; the extension is not a declaration that the bank’s financial position is satisfactory.',
+    category: 'Bank deposits',
+    checkedAt: '2026-12-02',
+    publishedAt: '2026-12-02',
+    announcementDate: '2026-12-02',
+    eventDate: '2027-03-09',
+    dateLabel: 'Extended directions end · close of business',
+    statusLabel: 'Directions extended',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64101',
+    sourceLabel: 'RBI Press Release 2026-2027/1623: extension of directions on Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik',
+    sourceLocation: 'RBI press release dated 2 December 2026, paragraphs 1–4: further three-month extension from close of business on 9 December 2026 to close of business on 9 March 2027, subject to review; other terms remain unchanged; extension is not an indication that RBI is satisfied with the bank’s financial position.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61785', label: 'RBI Press Release 2025-2026/1669 dated 9 December 2025: original directions, ₹35,000 total-depositor withdrawal cap, operating restrictions and DICGC statement' },
+      { url: 'https://www.dicgc.org.in/sites/default/files/2025-02/dicgc-information-booklet.pdf', label: 'DICGC Information Booklet: ₹5 lakh ceiling, same-right/same-capacity aggregation across branches, loan set-off and willingness guidance for banks under All Inclusive Directions' }
+    ],
+    audience: 'Depositors and account holders of Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik. This is a bank-specific RBI direction and does not apply to other co-operative banks or ordinary RBL Bank customers.',
+    facts: [
+      'RBI announced on 2 December 2026 that it has extended the existing Section 35A read with Section 56 directions on Nasik Jilha Mahila Vikas Sahakari Bank Ltd., Nasik, for a further three months: from the close of business on 9 December 2026 through the close of business on 9 March 2027, subject to review. The original directive was dated 8 December 2025 and took effect from the close of business on 9 December 2025.',
+      'The 2 December extension says all other terms and conditions of the existing directive remain unchanged. Under RBI’s original 9 December 2025 public notice, the bank was directed to permit withdrawals not exceeding ₹35,000 of a depositor’s total balance across savings, current or any other account. This is a total-depositor limit, not ₹35,000 for each separate account.',
+      'The original directions also restrict the bank, without prior written RBI approval, from granting or renewing loans and advances, making investments, incurring liabilities including accepting fresh deposits, disbursing payments and disposing of assets, except as permitted in the directive. The extension does not announce a general relaxation of those terms.',
+      'RBI says the latest extension or modification should not by itself be construed as meaning that it is satisfied with the bank’s financial position. The original RBI notice also clarified that the directions should not be construed as cancellation of the bank’s banking licence; the bank continues banking business subject to the restrictions.',
+      'The original RBI notice says eligible depositors would be entitled to a DICGC deposit-insurance claim up to ₹5 lakh in the same capacity and same right, subject to the DICGC Act, submission of willingness and due verification. DICGC’s booklet explains that accounts in the same right and capacity across all branches of the same bank are clubbed for the ceiling, and loans with interest are set off before claim settlement.',
+      'For banks placed under All Inclusive Directions with withdrawal restrictions, DICGC advises depositors to contact the bank, submit the applicable willingness form with alternate bank details and required documents, and follow the cut-off date communicated to the bank. The 2 December RBI extension itself does not announce a new DICGC claim deadline, individual claim acceptance, payment date or reopening of any claim window.'
+    ],
+    actions: [
+      'If you hold an account at this bank, read the bank’s latest displayed RBI directions and contact bank officials before planning withdrawals or relying on the account for a payment. Do not assume the ₹35,000 limit applies separately to each account.',
+      'If you are seeking information about DICGC cover, ask the bank for the current willingness-declaration instructions and any cut-off date communicated by DICGC. Keep relevant passbooks, deposit receipts, statements and loan records for reconciliation; do not assume the extension itself creates a new claim window or guarantees an immediate payment.',
+      'Do not treat this extension as a clean bill of health, a licence cancellation or a relaxation of the restrictions. Check for a later RBI notice before relying on 9 March 2027 as an unconditional end date, because the extension is subject to review.'
+    ],
+    limits: 'Checked 2 December 2026. Announcement date: 2 December 2026. The existing directions were originally issued on 8 December 2025 and took effect at close of business on 9 December 2025. The latest three-month extension runs from close of business on 9 December 2026 to close of business on 9 March 2027, subject to review. The latest notice says all other terms remain unchanged; the ₹35,000 total-depositor withdrawal cap and operating restrictions are stated in the original RBI notice, not repeated in the extension. The original RBI notice describes DICGC cover only for eligible depositors, up to ₹5 lakh in the same capacity and same right, subject to willingness and verification. DICGC aggregates accounts in the same right/capacity across branches and applies loan set-off. The 2 December extension does not specify a new DICGC cut-off, individual claim status or payment date. The RBI’s financial-position caveat remains explicit; no cause beyond the RBI’s stated supervisory concerns is inferred.'
+  },
+
 
 {
     slug: 'rbi-revises-emirates-nbd-india-branch-amalgamation-april-2027',
