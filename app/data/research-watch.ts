@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-02'
+export const WATCH_CHECKED_AT = '2026-12-03'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,47 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-proposes-nbfc-hfc-deposit-maturity-and-premature-repayment-changes-april-2027',
+    title: 'RBI proposes new NBFC deposit maturity instructions and revised premature-repayment interest',
+    summary: 'RBI’s 2 December drafts propose clearer maturity instructions and revised early-repayment interest for public deposits at deposit-taking NBFCs, with related HFC alignment. The drafts are not final; comments close 24 December 2026 and proposed commencement is 1 April 2027.',
+    category: 'Bank deposits',
+    checkedAt: '2026-12-03',
+    publishedAt: '2026-12-03',
+    announcementDate: '2026-12-02',
+    eventDate: '2027-04-01',
+    dateLabel: 'Proposed commencement if finalised',
+    statusLabel: 'Implementation date unconfirmed',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64105',
+    sourceLabel: 'RBI Press Release 2026-2027/1627: draft amendments to NBFC and HFC public-deposit directions',
+    sourceLocation: 'RBI press release dated 2 December 2026, paragraphs 1–3; linked draft NBFC amendment paragraphs 4–5 and draft HFC amendment paragraphs 4–5.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5237', label: 'RBI Draft NBFC Public Deposits Amendment Directions, 2026: maturity instructions, designated bank account and proposed premature-repayment interest table' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5236', label: 'RBI Draft HFC Fourth Amendment Directions, 2026: proposed alignment of HFC premature-repayment provisions' },
+      { url: 'https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12958', label: 'Current RBI NBFC Acceptance of Public Deposits Directions, 2025, updated 15 April 2026: applicability, three-month lock-in, emergency and death exceptions, current interest table and uninsured-deposit disclosure' },
+      { url: 'https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12939', label: 'Current RBI Housing Finance Companies Directions, 2025: existing HFC premature-repayment table and maturity-instruction provisions' },
+      { url: 'https://www.rbi.org.in/scripts/Bs_Connect2Regulate.aspx', label: 'RBI Connect 2 Regulate: official channel for consultation feedback' }
+    ],
+    audience: 'Existing and prospective depositors in RBI-authorised deposit-taking NBFCs (NBFC-D) and deposit-taking housing finance companies (HFCs). These proposals do not apply to every NBFC, and they do not turn an ordinary loan or bond into an insured bank deposit.',
+    facts: [
+      'RBI announced both draft amendments on 2 December 2026 and invited comments from NBFCs, HFCs, members of the public and other stakeholders until 24 December 2026. The drafts propose commencement from 1 April 2027, but they are consultations, not final operative directions. Existing rules continue unless and until RBI issues final directions.',
+      'The NBFC draft applies to deposit-taking NBFCs registered with RBI and the deposit-taking HFC category covered by the 2025 directions. The HFC draft separately amends the Housing Finance Companies Directions. Non-deposit-taking NBFCs are not thereby authorised to accept public deposits.',
+      'For NBFC deposits, the current rule already requires an intimation of maturity at least 14 days before maturity. The draft would additionally require maturity instructions to be obtained when a deposit is accepted or renewed, permit the depositor to change those instructions during the deposit term, and remit the maturity amount to the depositor’s designated bank account where there is no specific instruction or the instruction is repayment. The NBFC draft also asks firms to obtain designated bank-account details for existing deposits where those details are missing, within six months of issuance; the draft leaves the exact calendar date blank.',
+      'For an NBFC public deposit repaid at the depositor’s request after three months but before six months, the draft proposes a maximum interest rate of 4% per annum for an individual depositor and no interest for other depositors. Under the current NBFC directions, the corresponding three-to-six-month band pays no interest. The proposed 4% is a ceiling, not a guaranteed rate or an unconditional right to withdraw.',
+      'For an NBFC deposit repaid after six months but before maturity, the draft proposes interest one percentage point below the rate applicable to a public deposit for the period it ran; if no rate is specified for that period, the fallback would be two percentage points below the NBFC’s minimum public-deposit rate. The current NBFC directions use a two-percentage-point reduction, with a three-percentage-point fallback. The final amount would still depend on the deposit contract and applicable final directions.',
+      'The NBFC draft also proposes adding wording to the death-related exception in the three-month lock-in provision so that repayment in that circumstance carries interest at the contracted rate up to the repayment date. The existing three-month lock-in, death documentation requirement and separate emergent-expense provisions remain relevant; the draft does not create a general right to break every deposit during the lock-in.',
+      'For HFCs, the current directions already contain a three-to-six-month maximum of 4% per annum for individuals and no interest for other depositors, and a one-percentage-point reduction after six months with a two-percentage-point fallback. The HFC draft proposes replacing its separate paragraph with a reference to the NBFC premature-repayment paragraph. On the published draft wording, this appears primarily to align the text rather than introduce the same numerical change proposed for NBFCs. The existing HFC note already provides for maturity payment to the designated account when no specific maturity instruction exists.',
+      'RBI’s current NBFC deposit directions require deposit advertisements to state that the deposits solicited are not insured and say RBI does not guarantee the company’s financial soundness or repayment. These draft changes do not create DICGC cover. A depositor should distinguish an RBI-regulated deposit-taking NBFC/HFC from a bank deposit protected under the DICGC framework.'
+    ],
+    actions: [
+      'If you hold a public deposit with a deposit-taking NBFC or HFC, keep the signed deposit receipt, current maturity instruction and designated bank-account details together. Check that the account is in the depositor’s name and ask the company to confirm the recorded maturity instruction; the proposed changes are not yet in force.',
+      'Before requesting premature repayment, check the deposit contract, lock-in date, depositor category, emergency/death provisions and whether the company is a problem NBFC. Do not assume the draft 4% ceiling or proposed one-percentage-point reduction is already payable.',
+      'If you are comparing a new company deposit, verify that the company is specifically authorised to accept public deposits, review its current credit rating and read the advertisement/application disclosures. Do not treat RBI regulation as a repayment guarantee or assume DICGC insurance.',
+      'Public comments on both drafts are invited until 24 December 2026 through RBI Connect 2 Regulate or the contact route stated in the RBI release. Any final direction and its actual commencement wording should be checked before relying on the proposed 1 April 2027 date.'
+    ],
+    limits: 'Checked 3 December 2026. RBI announcement date: 2 December 2026. Public-comment deadline: 24 December 2026. Proposed commencement: 1 April 2027, subject to finalisation. The NBFC draft changes the three-to-six-month premature-repayment interest band from the current no-interest rule to a proposed maximum 4% p.a. for individuals (no interest for other depositors), and reduces the post-six-month rate deduction from 2% to 1% (fallback 3% to 2%). It also adds maturity-instruction and designated-account requirements and proposed contracted-rate interest for the death exception. The HFC draft largely aligns its wording with the NBFC paragraph; the existing HFC rate table already contains the same proposed numerical rates. Existing three-month lock-in, death and emergent-expense exceptions, problem-NBFC limits, contract conditions and deposit-taking authorisation remain material. The draft’s six-month deadline for obtaining missing bank details is left as a blank calendar date. NBFC/HFC company deposits are not DICGC-insured by these proposals; no repayment guarantee, automatic premature-withdrawal entitlement or customer-specific payout is inferred.'
+  },
+
   {
     slug: 'rbi-extends-nasik-jilha-mahila-vikas-bank-directions-march-2027',
     title: 'RBI extends Nasik Jilha Mahila Vikas Sahakari Bank directions to 9 March 2027',
