@@ -51,4 +51,25 @@ Only the Research Watch editorial dataset and this release-evidence note are cha
 
 ## Validation and deployment evidence
 
-Pending PR review, preview build, unit tests, TypeScript, production build, merge, production READY verification, deployed-commit match, public article/hub/homepage/bulletin/search/sitemap checks and official source-link verification. Final PR, merge commit and deployment identifiers will be appended to the release record after successful production verification.
+- **PR:** [#237 — Research Watch: RBI extends Nasik Jilha Mahila Vikas Bank directions](https://github.com/aqdas1820/credonomics-site/pull/237), merged by squash.
+- **Merge / production commit:** `fba522b0995caf77d7a40d0a10d270769ce7671c`.
+- **Preview deployment:** `dpl_7qkKYA6fkynVEYMiFW2qBDbD4bdT` — READY for reviewed head `7a0a492424a035b6e585a6821916799d51447179`.
+- **Production deployment:** `dpl_6Z888Je7m47PCgNboYnYamjSwGAf` — READY; Vercel reports deployed commit `fba522b0995caf77d7a40d0a10d270769ce7671c`.
+- **Production aliases:** Vercel confirms `www.credonomics.in` and `credonomics.in` are assigned to the production deployment; the apex redirects to `www` with HTTP 308.
+- **Tests:** 29 test files and 177 tests passed.
+- **TypeScript:** `npm run typecheck` completed successfully; the build continued to both generators.
+- **Data generation:** 41 automated IPO dashboard records and 173 CredoNomics search entries generated.
+- **Production build:** Next.js build completed; 384 static pages generated, including `/research/watch/rbi-extends-nasik-jilha-mahila-vikas-bank-directions-march-2027`, the Research Watch hub and December bulletin.
+- **Build warnings:** Existing Autoprefixer mixed-support, Next.js `<img>` optimization and React Hook dependency warnings remain non-blocking; no build error was reported.
+- **Official-source checks:** Current RBI extension notice, original RBI directions and DICGC current FAQ/guide were independently opened and checked on 2 December 2026.
+
+### Public-page verification limitation
+
+The public web-fetch layer returned an internal error for the new article route, search endpoint and sitemap. Its fetches of the homepage, Research Watch hub and December bulletin returned a stale 1 December snapshot without the new Nasik entry, despite Vercel confirming the custom aliases are assigned to the READY production deployment and the production build containing the new static route. The public fetch layer did not expose origin request logs for these page fetches. Therefore, page-level public rendering and search/sitemap discovery are **not independently confirmed** in this run. No DNS, cache, infrastructure or protection settings were changed. Do not describe the page as independently public-verified until a fresh origin-level fetch confirms it.
+
+- **Pre-release main SHA:** `fba522b0995caf77d7a40d0a10d270769ce7671c`.
+- **Rollback branch for content release:** `backup/pre-rbi-nasik-bank-extension-20261202-1834`.
+- **Rollback branch for this evidence-only follow-up:** `backup/pre-rbi-nasik-release-evidence-20261202-1849`.
+- **Evidence follow-up branch:** `docs/research-watch-nasik-release-evidence-20261202-1849`.
+
+The release is recorded as a READY Vercel production deployment, with public-page verification caveat retained above.
