@@ -17,7 +17,7 @@ The article explains the existing ₹35,000 total-depositor withdrawal cap from 
 
 ## DICGC scope and limitations
 
-The original RBI notice says eligible depositors are entitled to a DICGC claim up to ₹5 lakh in the same capacity and same right, based on willingness and due verification. DICGC's Information Booklet explains that accounts in the same right/capacity across all branches of the same bank are clubbed, loans with interest are set off, and depositors under All Inclusive Directions should contact bank officials for the current willingness form, alternate bank details, required documents and bank-specific cut-off date.
+The original RBI notice says eligible depositors are entitled to a DICGC claim up to ₹5 lakh in the same capacity and same right, based on willingness and due verification. DICGC's current FAQ confirms the ₹5 lakh maximum includes principal and interest, accounts in the same right/capacity across all branches are clubbed, and loans/dues are set off. The Information Booklet additionally advises depositors of banks under All Inclusive Directions to contact bank officials for the current willingness form, alternate bank details, required documents and bank-specific cut-off date.
 
 The 2 December extension does not announce a new DICGC deadline, individual claim acceptance, payment date or reopened claim window. No such outcome is inferred.
 
@@ -27,7 +27,11 @@ The 2 December extension does not announce a new DICGC deadline, individual clai
    https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64101
 2. RBI Press Release 2025-2026/1669, 9 December 2025 — original directions, ₹35,000 total-depositor withdrawal cap, operating restrictions, DICGC statement and licence clarification:  
    https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61785
-3. DICGC Information Booklet — deposit-insurance ceiling, same-right/same-capacity aggregation, loan set-off and willingness guidance for banks under All Inclusive Directions:  
+3. DICGC current FAQs — ₹5 lakh maximum including principal and interest, same-right/same-capacity aggregation across branches and loan set-off:  
+   https://www.dicgc.org.in/FAQs
+4. DICGC current Guide to Deposit Insurance — covered deposit types, exclusions and aggregation examples:  
+   https://www.dicgc.org.in/guide-to-deposit-insurance
+5. DICGC Information Booklet — willingness guidance for banks under All Inclusive Directions:  
    https://www.dicgc.org.in/sites/default/files/2025-02/dicgc-information-booklet.pdf
 
 ## Website integration
