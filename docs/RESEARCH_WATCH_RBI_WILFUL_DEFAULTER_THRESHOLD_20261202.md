@@ -55,3 +55,49 @@ Only the Research Watch editorial dataset and this release-evidence note are cha
 ## Validation and deployment evidence
 
 Pending PR review, preview build, unit tests, TypeScript, production build, merge, production READY verification, deployed-commit match, public article/hub/homepage/bulletin/search/sitemap checks and official source-link verification. Final PR, merge commit and deployment identifiers will be appended after successful production verification.
+
+
+## Final release evidence — 2 December 2026
+
+**PR #239:** https://github.com/aqdas1820/credonomics-site/pull/239  
+**PR merge:** successful squash merge  
+**Merge / production commit:** `e8ca74e8f5d1dbcf1b284e77d73e5bd8d900f703`  
+**Pre-release main SHA:** `8e99a9e5d8bfe345967b68571d54b4d3fea2ef81`  
+**Rollback branch:** `backup/pre-wilful-defaulter-draft-20261202-2326` (created from the exact pre-release SHA above)
+
+### Build and deployment
+
+- Preview deployment for final reviewed PR head `fddbd4cade0dd8252f5d0e6b38aa53705d806fc0`: READY.
+- Production deployment: `dpl_FoKTL7Z5f3Gg8w6Pb8VCcT2kFrNL`.
+- Production state: READY; Vercel reports both `www.credonomics.in` and `credonomics.in` aliases on the deployment.
+- Deployed commit matches PR #239 merge commit `e8ca74e8f5d1dbcf1b284e77d73e5bd8d900f703`.
+- Repository prebuild completed: 29/29 test files and 177/177 unit tests passed; `tsc --noEmit --pretty false` completed without errors; automated IPO dashboard generated 41 records; search index generated 174 entries.
+- Next.js 15.5.28 production build completed and generated 385 static pages. Build output contains the new `/research/watch/rbi-proposes-wilful-defaulter-threshold-50-lakh-april-2027` route, `/updates/2026-12`, `/search` and `/sitemap.xml`.
+- Non-blocking existing warnings: Autoprefixer mixed flex alignment, ESLint React Hook dependencies, `<img>` optimisation notices, and edge-runtime static-generation notice.
+
+### Public verification limitation
+
+Vercel reports the production deployment READY and the custom-domain aliases assigned, but independent public fetches did not confirm the new content:
+
+- The homepage, Research Watch hub and December bulletin were accessible but returned the pre-release snapshot; the new wilful-defaulter item was absent from the fetched text and the hub still showed 1 December as its latest publication date.
+- The direct article URL returned an internal fetch error.
+- Public search and sitemap fetches returned internal errors.
+- Direct Vercel deployment-host fetches were inaccessible to the web verification service.
+
+Therefore this release is **deployed READY but not independently public-page verified**. Do not claim the article is confirmed live until a fresh public response shows it. This may be stale edge/indexed content or a propagation/fetch issue; no cache, DNS, domain, infrastructure or deployment settings were changed.
+
+The official RBI press release and current 2025 Directions were independently accessible and support the published summary. The linked RBI draft landing page was identified, but its full 469 KB document was not extractable in this verification run. The article is limited to the proposal details explicitly stated in the RBI press release and current Directions; it does not infer unreported clauses or exceptions.
+
+### Other findings held
+
+- RBI's 2 December draft amendments for NBFC/HFC public-deposit directions: official consultation listings found, but the linked draft PDFs could not be independently retrieved; HOLD.
+- RBI Ombudsman Annual Report 2025–26: official release/listing found, but report contents and statistics not independently retrieved; HOLD.
+- SEBI foreign-securities caution: no matching primary SEBI notice retrieved; HOLD.
+- SBM ZET late-fee effective date remains unverified; HOLD.
+- IDFC FIRST IndiGo, Amex November MITC, HDFC two-scheme exit window and Tata Neu HDFC manual-claim documents were re-read; no material superseding correction found. The HDFC exit window is closed; Amex refund eligibility/process is not inferred.
+
+### Scope and safeguards confirmed
+
+Only the Research Watch data item and this release-evidence note were changed. The shared dataset drives the article route, Research Watch hub, homepage brief, December bulletin, search-index generation and sitemap generation. No separate navigation, card/fund page, card-ranking formula, reward valuation or financial calculation changed.
+
+Payments, authentication, customer/financial records, infrastructure, secrets and paid resources were untouched. Automation schedules/statuses were not changed. Research Watch task `6adc4a968f4881919162894e39d400bc` remains disabled (last recorded run 29 October 2026). The daily 10 AM report remains in its previously recorded disabled state (last recorded run 8 November 2026); no schedule change was made. No external messages or comments were sent.
