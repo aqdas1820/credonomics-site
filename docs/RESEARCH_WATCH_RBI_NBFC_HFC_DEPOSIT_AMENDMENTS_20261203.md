@@ -22,7 +22,7 @@ RBI Press Release 2026-2027/1627 dated 2 December 2026 invites public comments u
 - Current paragraph 40: after 3 months but before 6 months, no interest; after 6 months, 2 percentage points below the rate for the period (or 3 points below the minimum rate if no rate is specified).
 - Proposed paragraph 40: after 3 months but before 6 months, maximum 4% p.a. for individual depositors and no interest for other depositors; after 6 months, 1 percentage point below the rate for the period (or 2 points below the minimum rate if no rate is specified).
 - Proposed addition to the death-related paragraph 35 exception: contracted interest up to the date of repayment.
-- The existing three-month lock-in, death-proof requirements, emergency-expense provisions and problem-NBFC restrictions remain relevant. No general early-withdrawal right is inferred.
+- The existing three-month lock-in, death-proof requirements, emergency-expense provisions and problem-NBFC restrictions remain relevant. Current paragraph 36 permits a non-problem NBFC to allow premature repayment at its discretion and, where the deposit terms allow it, requires repayment on request after the three-month lock-in. No general early-withdrawal right is inferred.
 
 ### Housing Finance Companies
 
