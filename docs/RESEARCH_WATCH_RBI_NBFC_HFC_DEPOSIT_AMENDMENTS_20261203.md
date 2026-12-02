@@ -57,7 +57,17 @@ The new entry is added to `app/data/research-watch.ts`, which feeds the existing
 
 **Pre-release main SHA:** bcf6a77017e38b7c6cd9331aa1ab785a46011ba3
 
-Tests, TypeScript, production build, PR merge, Vercel READY, deployed commit, and public route/source-link verification must be recorded here after the release. No deployment is considered successful until the deployed commit matches main and the public article, hub, bulletin, search and sitemap are independently checked.
+## Release results — 3 December 2026
+
+- PR #241 merged by squash; content merge SHA: `7c77ab280fca0d996435b41700d63ea302e2b325`.
+- Pre-release main SHA preserved on `backup/pre-rbi-nbfc-hfc-deposit-draft-20261203-0421`: `bcf6a77017e38b7c6cd9331aa1ab785a46011ba3`.
+- Preview deployment `dpl_5j7KKzKMWgPMi8zatZWTcbpznTC6` reached READY on the final feature-branch head `53c7cf41a0f8c4c80e2cda1d0591c95fd4ef6be6`.
+- Production deployment `dpl_rpXGcZ6foZg1fbQVQBFSR9i7KEfB` reached READY; Vercel reports both `www.credonomics.in` and `credonomics.in` assigned. Deployed commit matches the PR #241 merge SHA.
+- Production build prebuild: 29/29 test files and 177/177 tests passed; TypeScript check completed; IPO dashboard generator produced 41 records; search-index generator produced 175 entries; Next.js production build generated 386 static pages and the new `/research/watch/` route. Existing Autoprefixer, webpack-cache and ESLint warnings were non-blocking.
+- Public fetch verification on 3 December is not fully successful: `/research/watch` and `/updates/2026-12` still returned the 2 December snapshot; homepage likewise returned the previous Research Watch date; the direct new article route returned Internal Error; `/search` and `/sitemap.xml` fetches also returned Internal Error. The Vercel deployment is READY, but these responses do not establish that the new article is publicly visible. No DNS, cache or infrastructure setting was changed. Treat public visibility as pending independent confirmation.
+- Primary source URLs in this record were reachable during the independent check; the new item is generated in the preview build and its slug appears in the Next.js route manifest.
+
+No deployment is considered publicly verified until the article, hub, bulletin, search and sitemap are independently checked against the new production content.
 
 ## Safeguards
 
