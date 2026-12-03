@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-01T20:54:38.409Z",
-    "recordCount": 4,
-    "nseCount": 4,
+    "generatedAt": "2026-12-03T02:02:49.292Z",
+    "recordCount": 5,
+    "nseCount": 5,
     "bseCount": 0,
-    "activeCount": 2,
-    "upcomingCount": 2,
-    "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
+    "activeCount": 5,
+    "upcomingCount": 0,
+    "sourceStatus": "NSE API 5 · BSE SME unavailable · BSE mainboard 0"
   },
   "records": [
     {
@@ -26,17 +26,17 @@
         ]
       },
       "subscription": {
-        "total": 4.65,
-        "updatedAt": "2026-12-01T20:54:38.409Z",
+        "total": 7.79,
+        "updatedAt": "2026-12-03T02:02:49.292Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active"
       },
       "sharesOffered": 2160000,
-      "sharesBid": 10043200,
+      "sharesBid": 16819200,
       "estimatedIssueValueCr": 38.88,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active",
-      "fetchedAt": "2026-12-01T20:54:38.409Z"
+      "fetchedAt": "2026-12-03T02:02:49.292Z"
     },
     {
       "slug": "matangi-rubber-ltd-eefe124",
@@ -55,24 +55,24 @@
         ]
       },
       "subscription": {
-        "total": 4.945886749441635,
-        "updatedAt": "2026-12-01T20:54:38.409Z",
+        "total": 17.965064623487233,
+        "updatedAt": "2026-12-03T02:02:49.292Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active"
       },
       "sharesOffered": 5093891,
-      "sharesBid": 25193808,
+      "sharesBid": 91512081,
       "estimatedIssueValueCr": 87.61,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active",
-      "fetchedAt": "2026-12-01T20:54:38.409Z"
+      "fetchedAt": "2026-12-03T02:02:49.292Z"
     },
     {
       "slug": "monomark-engineering-india-ltd-6d3a819",
       "companyName": "Monomark Engineering (India) Limited",
       "symbol": "MONOMARK",
       "marketSegment": "mainboard",
-      "status": "upcoming",
+      "status": "open",
       "securityType": "EQ",
       "issue": {
         "priceBandLow": 60,
@@ -84,24 +84,24 @@
         ]
       },
       "subscription": {
-        "total": 0,
-        "updatedAt": "2026-12-01T20:54:38.409Z",
+        "total": 4.585645614202084,
+        "updatedAt": "2026-12-03T02:02:49.292Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active"
       },
-      "sharesOffered": 0,
-      "sharesBid": 0,
-      "estimatedIssueValueCr": 0,
+      "sharesOffered": 18909900,
+      "sharesBid": 86714100,
+      "estimatedIssueValueCr": 122.91,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active",
-      "fetchedAt": "2026-12-01T20:54:38.409Z"
+      "fetchedAt": "2026-12-03T02:02:49.292Z"
     },
     {
       "slug": "swara-baby-products-ltd-552afc1",
       "companyName": "Swara Baby Products Limited",
       "symbol": "SWARA",
       "marketSegment": "mainboard",
-      "status": "upcoming",
+      "status": "open",
       "securityType": "EQ",
       "issue": {
         "priceBandLow": 105,
@@ -113,17 +113,46 @@
         ]
       },
       "subscription": {
-        "total": 0,
-        "updatedAt": "2026-12-01T20:54:38.409Z",
+        "total": 0.1504277374490503,
+        "updatedAt": "2026-12-03T02:02:49.292Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active"
+      },
+      "sharesOffered": 53381578,
+      "sharesBid": 8030070,
+      "estimatedIssueValueCr": 592.54,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active",
+      "fetchedAt": "2026-12-03T02:02:49.292Z"
+    },
+    {
+      "slug": "encube-ethicals-ltd-6788944",
+      "companyName": "Encube Ethicals Limited",
+      "symbol": "ENCUBE",
+      "marketSegment": "mainboard",
+      "status": "open",
+      "securityType": "EQ",
+      "issue": {
+        "priceBandLow": 625,
+        "priceBandHigh": 657,
+        "openDate": "2026-12-03",
+        "closeDate": "2026-12-07",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 0,
+        "updatedAt": "2026-12-03T02:02:49.292Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active"
       },
       "sharesOffered": 0,
       "sharesBid": 0,
       "estimatedIssueValueCr": 0,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active",
-      "fetchedAt": "2026-12-01T20:54:38.409Z"
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active",
+      "fetchedAt": "2026-12-03T02:02:49.292Z"
     }
   ]
 }
