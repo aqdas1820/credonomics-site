@@ -3425,7 +3425,7 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 19 November 2026. Checked and published: 25 November 2026. The PIB release records the CBT decision but does not state an effective date for the 10% minimum-balance or 2-month final-withdrawal provisions. It describes the SWP as a proposal and says the necessary EPF Scheme amendments will be notified after Ministry approval. No implementing Gazette notification or EPFO launch instruction was identified in this check. Eligibility, application steps, payout calculations, tax treatment, treatment of pending claims and the exact commencement date remain unverified. Until formal implementation, members should use the rules and claim instructions currently in force; no new withdrawal entitlement or guaranteed payout is asserted.'
   },
-,
+
 
   {
     slug: 'sebi-advisory-unregulated-products-foreign-securities-december-2026',
