@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-03'
+export const WATCH_CHECKED_AT = '2026-12-04'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,42 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-cross-border-fx-service-disclosures-december-2026',
+    title: 'RBI makes bank-wise cross-border and forex service requirements easier to compare',
+    summary: 'RBI says Authorised Dealer Category-I banks now publish standardised service details on their homepages, including required documents, charges, processing time, approval authority and an appeal contact for rejection or delay. FEDAI also hosts bank-specific links.',
+    category: 'Banking',
+    checkedAt: '2026-12-04',
+    publishedAt: '2026-12-04',
+    announcementDate: '2026-12-03',
+    eventDate: '2026-12-03',
+    dateLabel: 'RBI disclosure update announced',
+    statusLabel: 'Clarification checked',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64111',
+    sourceLabel: 'RBI Press Release 2026-2027/1633: Transparency in Cross-border and FX Transactions — Disclosure by ADs',
+    sourceLocation: 'RBI press release dated 3 December 2026, paragraphs 1–4: scope of AD Category-I banks, standardised disclosure fields, prominent homepage link, FEDAI directory and continuing update responsibility.',
+    additionalSources: [
+      { url: 'https://www.fedai.org.in/InnerPageContent.aspx?Cid=19&SCid=0&SSCid=0', label: 'FEDAI FX Policies & Charges of Banks: bank-specific links for daily FX card rates, FX/trade charges, documentation, processes and turnaround timelines; information maintained by member banks' },
+      { url: 'https://www.fedai.org.in/UploadPopupPageFiles/NewsletterNov2026.pdf', label: 'FEDAI November 2026 Newsletter: description of the enhanced FX Policies & Charges of Banks information hub' }
+    ],
+    audience: 'Retail customers and small businesses using an RBI-authorised AD Category-I bank for personal remittances, overseas investments, exports, imports, foreign direct investment or external commercial borrowings. This is not a blanket statement about every bank, money changer, forex app or unauthorised platform.',
+    facts: [
+      'RBI announced the disclosure update on 3 December 2026. It says Authorised Dealer Category-I banks (AD I banks), which it authorises under FEMA to facilitate specified cross-border and foreign-exchange transactions, have been advised to publish a prominent link on their website homepages to standardised service information. RBI says the information is now available on the homepages of all AD I bank websites.',
+      'For each covered service, the standardised table is to show five practical items: documents required; charges levied; time taken for approval or processing; the authority that approves the transaction; and the authority to which a customer may appeal if the transaction is rejected or delayed.',
+      'The RBI release identifies exports, imports, foreign direct investment, overseas investments, personal remittances and external commercial borrowings among the relevant service areas. The exact service list, documents, charges, processing time and approval route can differ by transaction and bank; the customer should open the relevant service row rather than assume one schedule applies to every transfer.',
+      'RBI also points customers to the Foreign Exchange Dealers’ Association of India (FEDAI) homepage, under “FX Policies & Charges of Banks”, where bank-specific links are listed. FEDAI says the linked information is published and maintained directly by the respective member banks and is subject to periodic updates.',
+      'This is a transparency and access-to-information update. The RBI press release does not announce a cap on forex charges, a common processing-time guarantee, a new remittance allowance, a change to FEMA eligibility, or a universal approval right. The appeal authority shown in a bank’s table is not a promise that every rejected transaction must be approved.',
+      'The RBI release is dated 3 December 2026 and says the disclosures are now available; it does not specify a separate future commencement date. Banks have been advised to keep the information complete and updated at all times.'
+    ],
+    actions: [
+      'Before initiating a covered cross-border or FX service, open your AD Category-I bank’s official homepage and locate its “FX Policies & Charges”, “Cross-border transactions” or equivalent disclosure link. If you cannot find it, use FEDAI’s bank-specific directory and confirm the destination is the bank’s own website.',
+      'For the exact service you need, compare the required documents, bank charges, stated processing/approval time, approving authority and appeal contact. Save or download the relevant bank page on the date you make the request so you can refer to the version shown then.',
+      'Ask the bank to identify any additional transaction-specific documents, intermediary or correspondent-bank charges, exchange-rate margin and dependencies that are not clear from the table. Do not assume the listed bank charge is necessarily the entire cost of a cross-border transaction.',
+      'If a request is rejected or delayed, first use the authority/contact stated in the bank’s disclosure and retain the application reference and correspondence. Check the applicable RBI complaint route separately if the issue remains unresolved; the table itself does not create an automatic approval or compensation entitlement.'
+    ],
+    limits: 'Announcement date: 3 December 2026. Independently checked: 4 December 2026. RBI says standardised disclosures are now available on AD Category-I bank homepages; it does not specify a separate effective date. Scope is AD I banks and their covered cross-border/FX services, including exports, imports, FDI, overseas investments, personal remittances and ECBs. The five disclosure fields are documents, charges, processing/approval time, approving authority and appeal authority for rejection/delay. FEDAI provides bank-specific links, while member banks maintain their own information and may update it. This is not a fee cap, exchange-rate guarantee, processing-time SLA, new FEMA permission, remittance limit change or guaranteed approval. Service-specific terms, correspondent/intermediary costs and exchange-rate margins may require separate confirmation.'
+  },
+
   {
     slug: 'rbi-proposes-nbfc-hfc-deposit-maturity-and-premature-repayment-changes-april-2027',
     title: 'RBI proposes new NBFC deposit maturity instructions and revised premature-repayment interest',
