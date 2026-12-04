@@ -1,0 +1,24 @@
+# Research Watch publication evidence — RBI policy repo rate increase
+
+- Research checked: 4 December 2026.
+- RBI announcement: 4 December 2026.
+- Effective: immediately on 4 December 2026.
+- Audience: bank borrowers with floating-rate facilities, especially repo-benchmark-linked retail loans.
+- Official decision: policy repo rate increased by 50 basis points from 5.50% to 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; calibrated-tightening stance retained.
+- Consumer scope: no universal 50-basis-point loan or EMI increase asserted. Contractual benchmark, spread and reset date govern individual transmission. MCLR/Base Rate/BPLR loans are not automatically switched to repo.
+- Primary sources:
+  - https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13776&Mode=0
+  - https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13149
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677
+  - https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12529
+  - https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742
+- Pre-release main SHA: 1a6e21eb0459d50c7e0042f510802bc85aacf6ac.
+- Rollback branch: backup/pre-rbi-repo-rate-hike-20261204-1521.
+- Feature branch: research-watch/rbi-repo-rate-hike-20261204.
+- Data-source correction: the live Next.js app, homepage Research Watch component, search-index generator and sitemap consume app/data/research-watch.ts. The parallel root data/research-watch.ts already held the 3 December FX-disclosure item and 3 December SEBI advisory, but the app copy lacked both. This release syncs those two previously recorded items plus the new repo-rate item into the actual app data source, preserving the app's newer Amex issuer-document correction.
+- Resulting content surfaces: Research Watch hub, homepage brief, December bulletin, dynamic article routes, generated search index and sitemap all derive from the app data array. No card-ranking formula changed.
+- Initial preview failure: first synchronization attempt malformed three slug strings; TypeScript identified the exact lines. The app data was rebuilt from the unmodified main file and the three source records were reinserted with validated top-level object boundaries. The failed preview was not merged or deployed to production.
+- Verification: 177 unit tests passed on the corrected branch. Final TypeScript and Next.js production build pending on the latest preview; public routes and source links to be checked before merge.
+- No payment, authentication, customer/financial record, infrastructure, secret or paid resource changed.
+- No automation schedule changed; the separate daily 10 AM report was not modified.
