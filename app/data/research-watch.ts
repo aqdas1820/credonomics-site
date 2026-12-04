@@ -12,7 +12,7 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
-    slug: '
+    slug: 'rbi-policy-repo-rate-increased-6-percent-december-2026',
     title: 'RBI raises policy repo rate by 50 bps to 6.00%: what floating-rate borrowers should check',
     summary: 'The MPC raised the policy repo rate from 5.50% to 6.00% with immediate effect on 4 December 2026. The change can affect repo-linked floating-rate bank loans at their contractual reset; it does not automatically raise every loan rate or EMI by 50 bps.',
     category: 'Banking',
@@ -50,7 +50,7 @@ export const researchWatch: WatchItem[] = [
     limits: 'Announcement and independent source-check date: 4 December 2026. The new RBI policy repo rate is 6.00% from 4 December 2026, up 50 basis points from 5.50%; RBI confirms immediate effect. This is not an automatic 50-basis-point increase for every loan or an immediate EMI change for every borrower. Direct transmission depends on the benchmark and reset clause in the loan contract. New floating-rate bank retail/personal loans may use permitted external benchmarks including repo, specified Treasury-bill yields or other FBIL market benchmarks; existing MCLR/Base Rate/BPLR loans continue under their existing benchmark until repayment or renewal, subject to RBI transition provisions. Fixed-rate loans are governed by their fixed-rate terms. For EMI-based floating-rate personal loans, RBI’s reset framework requires communication and specified borrower options; fixed-rate conversion is only where the lender offers it under its Board-approved policy. No individual rate, EMI, savings or total-interest impact is calculated or guaranteed. The next MPC minutes are scheduled for 18 December 2026; future policy moves are uncertain.'
   },
   {
-    slug: '
+    slug: 'rbi-cross-border-fx-service-disclosures-december-2026',
     title: 'RBI makes bank-wise cross-border and forex service requirements easier to compare',
     summary: 'RBI says Authorised Dealer Category-I banks now publish standardised service details on their homepages, including required documents, charges, processing time, approval authority and an appeal contact for rejection or delay. FEDAI also hosts bank-specific links.',
     category: 'Banking',
@@ -85,7 +85,7 @@ export const researchWatch: WatchItem[] = [
     limits: 'Announcement date: 3 December 2026. Independently checked: 4 December 2026. RBI says standardised disclosures are now available on AD Category-I bank homepages; it does not specify a separate effective date. Scope is AD I banks and their covered cross-border/FX services, including exports, imports, FDI, overseas investments, personal remittances and ECBs. The five disclosure fields are documents, charges, processing/approval time, approving authority and appeal authority for rejection/delay. FEDAI provides bank-specific links, while member banks maintain their own information and may update it. This is not a fee cap, exchange-rate guarantee, processing-time SLA, new FEMA permission, remittance limit change or guaranteed approval. Service-specific terms, correspondent/intermediary costs and exchange-rate margins may require separate confirmation.'
   },
   {
-    slug: '
+    slug: 'sebi-advisory-unregulated-products-foreign-securities-december-2026',
     title: 'SEBI warns about unregulated investments and overseas trading-account risks',
     summary: 'A 2 December advisory reiterates that disputes involving unregulated products and trades executed on overseas platforms may fall outside SEBI and Indian exchange investor-protection and grievance channels. Investors are urged to secure accounts and review statements and data-sharing consents.',
     category: 'Markets',
