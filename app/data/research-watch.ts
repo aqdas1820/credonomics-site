@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-04'
+export const WATCH_CHECKED_AT = '2026-12-05'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -12,41 +12,50 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
-    slug: 'rbi-expands-nri-oci-access-corporate-debt-december-2026',
-    title: 'RBI announces wider access for NRIs and OCIs to eligible Indian corporate debt securities',
-    summary: 'RBI announced that NRIs and OCIs will be able to invest without investment limits in corporate debt securities eligible for FPIs. Other individual persons resident outside India will be permitted to invest in FPI-eligible debt instruments without FPI registration. Detailed instructions are still to follow; no operational start date has been announced.',
-    category: 'Markets',
-    checkedAt: '2026-12-04',
-    publishedAt: '2026-12-04',
-    announcementDate: '2026-12-04',
-    eventDate: '2026-12-04',
-    dateLabel: 'RBI policy decision announced; detailed instructions pending',
-    statusLabel: 'Implementation date unconfirmed',
-    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118',
-    sourceLabel: 'RBI Statement on Developmental and Regulatory Policies, 4 December 2026, Press Release 2026-2027/1640',
-    sourceLocation: 'RBI statement dated 4 December 2026, Financial Markets paragraph 3, sub-paragraphs (1)–(3): Single Access Route for fresh FPI investment in eligible corporate debt; NRI/OCI access to FPI-eligible corporate debt; and access for individual PROIs to FPI-eligible debt instruments without FPI registration. The statement says detailed instructions are being issued separately.',
-    additionalSources: [
-      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117', label: 'RBI Governor’s Statement, 4 December 2026: paragraphs 24–26 summarise the four foreign-investment measures' },
-      { url: 'https://www.rbi.org.in/Scripts/PublicationsView.aspx?Id=23794', label: 'RBI background publication on foreign investment, FPI debt routes and FEMA residential status; background only, not an implementing direction for the new announcement' }
+    "slug": "rbi-expands-nri-oci-access-corporate-debt-december-2026",
+    "title": "RBI makes wider non-resident debt-investment access effective immediately: what changed",
+    "summary": "RBI Circular 31 dated 4 December makes the new non-resident debt-investment directions effective immediately. NRIs/OCIs may invest on a repatriation basis in FPI-eligible corporate debt without FPI registration or investment limits; other individual PROIs receive access to FPI-eligible debt instruments on the same basis. Fresh FPI corporate-debt investment moves to a Single Access Route; money-market instruments are excluded and existing VRR commitments continue under their terms.",
+    "category": "Markets",
+    "checkedAt": "2026-12-05",
+    "publishedAt": "2026-12-05",
+    "announcementDate": "2026-12-04",
+    "eventDate": "2026-12-04",
+    "dateLabel": "RBI Directions effective immediately from 4 December 2026",
+    "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13778&Mode=0",
+    "sourceLabel": "RBI/2026-27/325, A.P. (DIR Series) Circular No. 31, 4 December 2026: Non-resident Investment in Debt Instruments Directions, 2026",
+    "sourceLocation": "RBI Circular 31 dated 4 December 2026, paragraphs 2–8: withdraws the 15% outstanding-stock limit, issue-wise limit and minimum residual maturity requirement for eligible fresh FPI corporate-debt investment under the Single Access Route; withdraws VRR for fresh investment while preserving existing commitments through their retention periods; grants individual PROIs specified repatriation-basis access; repeals the 2025 Master Direction; effective immediately.",
+    "additionalSources": [
+      {
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118",
+        "label": "RBI Statement on Developmental and Regulatory Policies, 4 December 2026: policy announcement preceding the final directions"
+      },
+      {
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13779",
+        "label": "RBI Non-resident Investment in Debt Instruments Directions, 2026: official consolidated Directions issued with Circular 31"
+      },
+      {
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12765&Mode=0",
+        "label": "Superseded RBI Non-resident Investment in Debt Instruments Directions, 2025: prior framework repealed by the 2026 Directions"
+      }
     ],
-    audience: 'NRIs, OCIs and other individual persons resident outside India who are interested in eligible Indian government or corporate debt securities, plus families and advisers checking whether a future route may apply to a non-resident investor. The announcement does not create a new facility for persons resident in India.',
-    facts: [
-      'RBI announced the policy decision on 4 December 2026 in its Statement on Developmental and Regulatory Policies. The statement says detailed instructions are being issued separately; it does not specify an operational commencement date or an application process.',
-      'For NRIs and OCIs, RBI says they will be enabled to invest in all corporate debt securities eligible for FPIs, in addition to government securities, without investment limits. The announcement does not say that every corporate bond is eligible: the instrument must fall within the category eligible for FPI investment and remain subject to the detailed regulatory instructions.',
-      'For other individual Persons Resident Outside India (PROIs), RBI says they will be permitted to invest in all debt instruments eligible for investment by FPIs without having to register as an FPI, and without investment limits. The statement does not define every instrument or transaction-level condition in this announcement; those details are to follow.',
-      'Separately, RBI announced a Single Access Route for fresh FPI investments in corporate debt securities, excluding money-market instruments. It is intended to replace the existing General Route and Voluntary Retention Route (VRR) for fresh investments. RBI says the new route will remove investment ceilings, issue-wise limits and minimum residual-maturity requirements for eligible fresh corporate-debt investments.',
-      'Existing investments made under VRR are not automatically moved to the new route. RBI expressly says they continue under their applicable conditions until completion of the committed retention period.',
-      'The NRI/OCI and individual-PROI measures are distinct from the Single Access Route for registered FPIs. Do not assume that a non-resident individual must register as an FPI under the new individual-PROI provision, or that every debt instrument is covered.',
-      'The announcement does not provide the final onboarding, custody, settlement, repatriation, tax, account, reporting or transaction procedures. Those matters should be checked against the detailed RBI instructions and the investor’s applicable residential status and product documentation once issued.'
+    "audience": "NRIs, OCIs and other individual persons resident outside India who are interested in eligible Indian government or corporate debt securities, plus families and advisers checking whether the new route may apply to a non-resident investor. This does not create a facility for persons resident in India.",
+    "facts": [
+      "RBI issued Circular RBI/2026-27/325, A.P. (DIR Series) Circular No. 31 on 4 December 2026. Paragraph 6 says the new Directions come into effect immediately. This is the operative instruction; it supersedes the earlier policy-statement-only position that detailed instructions were still awaited.",
+      "For NRIs and OCIs, paragraph 4 permits investment on a repatriation basis, without FPI registration and without investment limits, in all corporate debt securities eligible for investment by FPIs. This is an eligibility-based category, not permission to buy every corporate bond or every debt product.",
+      "For individual Persons Resident Outside India other than NRIs and OCIs, paragraph 4 permits investment on a repatriation basis, without FPI registration, in debt instruments eligible for investment by FPIs, without investment limits or constraints. FEMA residential status and the eligible-instrument category still matter.",
+      "For registered FPIs, paragraph 3 creates a Single Access Route for investment in all eligible corporate debt securities except money-market instruments. The 15% limit of outstanding corporate-bond stock, issue-wise limit and minimum residual-maturity requirement under the previous General Route are withdrawn for the new route.",
+      "The Voluntary Retention Route is withdrawn for fresh investments. Existing VRR commitments continue under the previous provisions until the applicable retention period is completed; they are not automatically converted into the Single Access Route.",
+      "The 2026 Directions repeal the 7 January 2025 Master Direction and the circulars, directions and guidelines consolidated in it. Users and intermediaries should use the 2026 Directions rather than relying on the superseded 2025 document for current route rules.",
+      "The circular is issued to all Authorised Persons and says AD Category-I banks may bring it to their constituents’ notice. The circular does not remove requirements under other laws or permissions/approvals that may separately apply."
     ],
-    actions: [
-      'If you are an NRI or OCI, treat this as an announced policy change rather than an immediately usable investment route. Wait for RBI’s detailed instructions and confirm the eligible security list, onboarding, custody and settlement process with an authorised intermediary before attempting a transaction.',
-      'If you are another individual person resident outside India, verify your FEMA residential status and wait for the detailed instructions defining eligible debt instruments and the process that will allow investment without FPI registration.',
-      'Do not assume the phrase “without investment limits” removes issuer, instrument, account, KYC, tax, settlement or other legal requirements. Check the final directions and the specific security documents when available.',
-      'If you already hold an investment under the VRR as an FPI, retain the original commitment and route records. RBI says existing VRR investments remain governed by their applicable conditions until the committed retention period ends.',
-      'Do not use this announcement as evidence that a broker, bank or platform has already enabled the route. Ask for the applicable RBI instruction and written product/process confirmation before relying on availability.'
+    "actions": [
+      "If you are an NRI or OCI, note that the RBI Directions are now effective, but confirm the specific security is eligible for FPI investment and obtain the authorised intermediary’s current onboarding, custody, settlement, tax and repatriation requirements before relying on availability.",
+      "If you are another individual person resident outside India, first confirm your FEMA residential status and whether the specific debt instrument is FPI-eligible. The no-FPI-registration provision does not make every debt instrument eligible.",
+      "Ask the AD Category-I bank or authorised intermediary to identify the applicable paragraph of the 2026 Directions and its operational process. The circular does not itself guarantee that every platform has completed system changes.",
+      "If you already have an FPI investment under VRR, retain the original commitment and retention-period records. Existing VRR positions continue under their previous terms until the applicable retention period ends; fresh VRR investment is no longer permitted.",
+      "Do not rely on the superseded 2025 Master Direction as the current consolidated rule. Use the 2026 Directions and check any other applicable FEMA, tax, custody, settlement and security-specific requirements."
     ],
-    limits: 'Announcement and independent source check: 4 December 2026. RBI has announced the policy measures but says detailed instructions are being issued separately; no separate effective date, onboarding process or first-transaction date is stated. NRI/OCI coverage is limited to corporate debt securities eligible for FPI investment, in addition to government securities. Other individual PROIs are described as eligible for debt instruments eligible for FPI investment without FPI registration. The separate Single Access Route concerns fresh FPI investment in corporate debt securities and excludes money-market instruments; the removal of ceilings, issue-wise limits and minimum residual maturity is described for that route. Existing VRR investments continue under their committed conditions until the retention period ends. No blanket access to every bond, guarantee of platform availability, tax treatment, repatriation outcome or exemption from KYC, custody, settlement or other applicable requirements is inferred. Final scope and procedures must be checked against RBI’s detailed instructions when issued.'
+    "limits": "Announcement and operative circular date: 4 December 2026. Independent recheck: 5 December 2026. Circular RBI/2026-27/325 says the 2026 Directions take effect immediately on 4 December; this corrects the 4 December announcement-only article status. NRIs/OCIs: repatriation-basis access without FPI registration or investment limits is limited to corporate debt securities eligible for FPI investment. Other individual PROIs: repatriation-basis access without FPI registration or investment limits is limited to debt instruments eligible for FPI investment. Registered FPIs: the Single Access Route covers eligible corporate debt securities but excludes money-market instruments; the prior 15% outstanding-stock cap, issue-wise limit and minimum residual maturity requirement are withdrawn for this route. VRR is withdrawn for fresh investment; existing commitments remain under prior terms until their retention period ends. The 2025 Master Direction and consolidated circulars are repealed. The circular does not disapply other laws or separate permissions/approvals, and does not establish a universal platform onboarding process, tax outcome, custody/settlement arrangement or guarantee of transaction acceptance."
   },
   {
     slug: 'rbi-fx-customer-support-and-historic-fdi-records-january-2027',
