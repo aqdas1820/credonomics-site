@@ -4,74 +4,16 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-04T04:08:16.373Z",
-  "recordCount": 5,
-  "nseCount": 5,
+  "generatedAt": "2026-12-04T17:54:12.834Z",
+  "recordCount": 7,
+  "nseCount": 7,
   "bseCount": 0,
-  "activeCount": 5,
+  "activeCount": 7,
   "upcomingCount": 0,
-  "sourceStatus": "NSE unavailable · BSE SME unavailable · BSE mainboard 0 · preserved previous"
+  "sourceStatus": "NSE API 7 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "a-j-packaging-ltd-73312e8",
-    "companyName": "A J Packaging Limited",
-    "symbol": "AJPACK",
-    "marketSegment": "sme",
-    "status": "open",
-    "securityType": "SME",
-    "issue": {
-      "priceBandLow": 175,
-      "priceBandHigh": 180,
-      "openDate": "2026-12-01",
-      "closeDate": "2026-12-03",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 7.79,
-      "updatedAt": "2026-12-03T02:02:49.292Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active"
-    },
-    "sharesOffered": 2160000,
-    "sharesBid": 16819200,
-    "estimatedIssueValueCr": 38.88,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=AJPACK&type=Active",
-    "fetchedAt": "2026-12-03T02:02:49.292Z"
-  },
-  {
-    "slug": "matangi-rubber-ltd-eefe124",
-    "companyName": "Matangi Rubber Limited",
-    "symbol": "MATANGI",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 163,
-      "priceBandHigh": 172,
-      "openDate": "2026-12-01",
-      "closeDate": "2026-12-03",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 17.965064623487233,
-      "updatedAt": "2026-12-03T02:02:49.292Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active"
-    },
-    "sharesOffered": 5093891,
-    "sharesBid": 91512081,
-    "estimatedIssueValueCr": 87.61,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MATANGI&type=Active",
-    "fetchedAt": "2026-12-03T02:02:49.292Z"
-  },
   {
     "slug": "monomark-engineering-india-ltd-6d3a819",
     "companyName": "Monomark Engineering (India) Limited",
@@ -89,17 +31,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 4.585645614202084,
-      "updatedAt": "2026-12-03T02:02:49.292Z",
+      "total": 84.17413497691685,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active"
     },
     "sharesOffered": 18909900,
-    "sharesBid": 86714100,
+    "sharesBid": 1591724475,
     "estimatedIssueValueCr": 122.91,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active",
-    "fetchedAt": "2026-12-03T02:02:49.292Z"
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
   },
   {
     "slug": "swara-baby-products-ltd-552afc1",
@@ -118,17 +60,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.1504277374490503,
-      "updatedAt": "2026-12-03T02:02:49.292Z",
+      "total": 0.3849991096179285,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active"
     },
     "sharesOffered": 53381578,
-    "sharesBid": 8030070,
+    "sharesBid": 20551860,
     "estimatedIssueValueCr": 592.54,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active",
-    "fetchedAt": "2026-12-03T02:02:49.292Z"
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
   },
   {
     "slug": "encube-ethicals-ltd-6788944",
@@ -147,16 +89,132 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0,
-      "updatedAt": "2026-12-03T02:02:49.292Z",
+      "total": 1.6198099379792112,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active"
     },
-    "sharesOffered": 0,
-    "sharesBid": 0,
-    "estimatedIssueValueCr": 0,
+    "sharesOffered": 31747742,
+    "sharesBid": 51425308,
+    "estimatedIssueValueCr": 2085.83,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active",
-    "fetchedAt": "2026-12-03T02:02:49.292Z"
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
+  },
+  {
+    "slug": "integris-medtech-ltd-121a5d3",
+    "companyName": "Integris Medtech Limited",
+    "symbol": "INTEGRIS",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 450,
+      "priceBandHigh": 473,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.05467300881930047,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active"
+    },
+    "sharesOffered": 13044572,
+    "sharesBid": 713186,
+    "estimatedIssueValueCr": 617.01,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active",
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
+  },
+  {
+    "slug": "shree-balajee-tapes-and-packaging-ltd-d5816f4",
+    "companyName": "Shree Balajee Tapes and Packaging Limited",
+    "symbol": "SBTAPES",
+    "marketSegment": "sme",
+    "status": "open",
+    "securityType": "SME",
+    "issue": {
+      "priceBandLow": 114,
+      "priceBandHigh": 114,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.24,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active"
+    },
+    "sharesOffered": 1450800,
+    "sharesBid": 350400,
+    "estimatedIssueValueCr": 16.54,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active",
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
+  },
+  {
+    "slug": "tmc-transformers-india-ltd-5f72eee",
+    "companyName": "TMC Transformers (India) Limited",
+    "symbol": "TMCINDIA",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 611,
+      "priceBandHigh": 642,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.08407593246315648,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active"
+    },
+    "sharesOffered": 4969258,
+    "sharesBid": 417795,
+    "estimatedIssueValueCr": 319.03,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active",
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
+  },
+  {
+    "slug": "travelstack-tech-ltd-880c605",
+    "companyName": "Travelstack Tech Limited",
+    "symbol": "TRAVELPLUS",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 166,
+      "priceBandHigh": 175,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.011370776628701337,
+      "updatedAt": "2026-12-04T17:54:12.834Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active"
+    },
+    "sharesOffered": 20826194,
+    "sharesBid": 236810,
+    "estimatedIssueValueCr": 364.46,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active",
+    "fetchedAt": "2026-12-04T17:54:12.834Z"
   }
 ]
