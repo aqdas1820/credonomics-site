@@ -1,0 +1,22 @@
+# Research Watch publication evidence — RBI policy repo rate increase
+
+- Research checked: 4 December 2026.
+- RBI announcement: 4 December 2026.
+- Effective: immediately on 4 December 2026.
+- Audience: bank borrowers with floating-rate facilities, particularly repo-benchmark-linked loans.
+- Official decision: policy repo rate increased by 50 basis points from 5.50% to 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; calibrated-tightening stance retained.
+- Consumer scope: no universal 50-basis-point loan or EMI increase asserted. Contractual benchmark, spread and reset date govern individual transmission. MCLR/Base Rate/BPLR loans are not automatically switched to repo.
+- Primary sources:
+  - https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13776&Mode=0
+  - https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13149
+  - https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677
+  - https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12529
+  - https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742
+- Pre-release main SHA: 1a6e21eb0459d50c7e0042f510802bc85aacf6ac.
+- Rollback branch: backup/pre-rbi-repo-rate-hike-20261204-1521.
+- Feature branch: research-watch/rbi-repo-rate-hike-20261204.
+- No ranking formula, payment, authentication, customer record, financial record, infrastructure, secret or paid resource changed.
+- No automation schedule changed; daily 10 AM report preserved.
+- Public route: https://www.credonomics.in/research/watch/rbi-policy-repo-rate-increased-6-percent-december-2026
+- Verification: pending PR preview, tests, TypeScript, production build, production deployment and public-page/source-link checks.
