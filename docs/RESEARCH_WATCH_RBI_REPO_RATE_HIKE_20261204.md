@@ -3,7 +3,7 @@
 - Research checked: 4 December 2026.
 - RBI announcement: 4 December 2026.
 - Effective: immediately on 4 December 2026.
-- Audience: bank borrowers with floating-rate facilities, particularly repo-benchmark-linked loans.
+- Audience: bank borrowers with floating-rate facilities, especially repo-benchmark-linked retail loans.
 - Official decision: policy repo rate increased by 50 basis points from 5.50% to 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; calibrated-tightening stance retained.
 - Consumer scope: no universal 50-basis-point loan or EMI increase asserted. Contractual benchmark, spread and reset date govern individual transmission. MCLR/Base Rate/BPLR loans are not automatically switched to repo.
 - Primary sources:
@@ -16,7 +16,8 @@
 - Pre-release main SHA: 1a6e21eb0459d50c7e0042f510802bc85aacf6ac.
 - Rollback branch: backup/pre-rbi-repo-rate-hike-20261204-1521.
 - Feature branch: research-watch/rbi-repo-rate-hike-20261204.
-- No ranking formula, payment, authentication, customer record, financial record, infrastructure, secret or paid resource changed.
-- No automation schedule changed; daily 10 AM report preserved.
-- Public route: https://www.credonomics.in/research/watch/rbi-policy-repo-rate-increased-6-percent-december-2026
-- Verification: pending PR preview, tests, TypeScript, production build, production deployment and public-page/source-link checks.
+- Data-source correction: the live Next.js app, homepage Research Watch component, search-index generator and sitemap consume app/data/research-watch.ts. The parallel root data/research-watch.ts already held the 3 December FX-disclosure item and 3 December SEBI advisory, but the app copy lacked both. This release syncs those two previously recorded items plus the new repo-rate item into the actual app data source, preserving the app's newer Amex issuer-document correction.
+- Resulting content surfaces: Research Watch hub, homepage brief, December bulletin, dynamic article routes, generated search index and sitemap all derive from the app data array. No card-ranking formula changed.
+- No payment, authentication, customer/financial record, infrastructure, secret or paid resource changed.
+- No automation schedule changed; the separate daily 10 AM report was not modified.
+- Verification: 177 unit tests passed; TypeScript and Next.js production build are in progress in the Vercel preview at the time of this record. Final status, route rendering and source-link checks to be appended before merge/release.
