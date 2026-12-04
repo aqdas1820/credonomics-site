@@ -18,6 +18,7 @@
 - Feature branch: research-watch/rbi-repo-rate-hike-20261204.
 - Data-source correction: the live Next.js app, homepage Research Watch component, search-index generator and sitemap consume app/data/research-watch.ts. The parallel root data/research-watch.ts already held the 3 December FX-disclosure item and 3 December SEBI advisory, but the app copy lacked both. This release syncs those two previously recorded items plus the new repo-rate item into the actual app data source, preserving the app's newer Amex issuer-document correction.
 - Resulting content surfaces: Research Watch hub, homepage brief, December bulletin, dynamic article routes, generated search index and sitemap all derive from the app data array. No card-ranking formula changed.
+- Initial preview failure: first synchronization attempt malformed three slug strings; TypeScript identified the exact lines. The app data was rebuilt from the unmodified main file and the three source records were reinserted with validated top-level object boundaries. The failed preview was not merged or deployed to production.
+- Verification: 177 unit tests passed on the corrected branch. Final TypeScript and Next.js production build pending on the latest preview; public routes and source links to be checked before merge.
 - No payment, authentication, customer/financial record, infrastructure, secret or paid resource changed.
 - No automation schedule changed; the separate daily 10 AM report was not modified.
-- Verification: 177 unit tests passed; TypeScript and Next.js production build are in progress in the Vercel preview at the time of this record. Final status, route rendering and source-link checks to be appended before merge/release.
