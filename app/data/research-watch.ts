@@ -12,6 +12,44 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-fx-customer-support-and-historic-fdi-records-january-2027',
+    title: 'RBI adds new forex customer-support channels from 1 January 2027 and digitises older FDI records',
+    summary: 'From 1 January 2027, RBI will add walk-in, email and virtual customer-interface channels for foreign-exchange and cross-border queries. Companies can also request digitised FC-GPR records filed from June 2000 through August 2018 via their AD bank on FIRMS.',
+    category: 'Banking',
+    checkedAt: '2026-12-04',
+    publishedAt: '2026-12-04',
+    announcementDate: '2026-12-04',
+    eventDate: '2027-01-01',
+    dateLabel: 'RBI customer-service and historic-record facilities start 1 January 2027',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118',
+    sourceLabel: 'RBI Statement on Developmental and Regulatory Policies, 4 December 2026, Press Release 2026-2027/1640',
+    sourceLocation: 'RBI statement dated 4 December 2026, paragraphs 4–5: new Foreign Exchange Department customer-interface channels effective 1 January 2027; digitised FC-GPR records from 1 June 2000 to 31 August 2018 retrievable from 1 January 2027 through an online request to the AD bank on FIRMS; separate Account Aggregator expansion remains subject to draft amendments.',
+    additionalSources: [
+      { url: 'https://firms.rbi.org.in/', label: 'RBI Foreign Investment Reporting and Management System (FIRMS): official portal; AD bank is the first point of contact for filings and related requests' },
+      { url: 'https://www.rbi.org.in/scripts/ReportingPlaform.aspx', label: 'RBI list of official reporting portals, including FIRMS' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118', label: 'RBI primary announcement with the precise service hours, channels, commencement date and historic FC-GPR date range' }
+    ],
+    audience: 'Indian residents and businesses handling foreign-exchange or cross-border transactions with RBI, and Indian companies that received FDI and may need historical FC-GPR acknowledgements for compliance, dividend or sale-proceeds/repatriation records.',
+    facts: [
+      'RBI announced these measures on 4 December 2026 in its Statement on Developmental and Regulatory Policies. The new customer-interface arrangements for cross-border and foreign-exchange matters are scheduled to take effect on 1 January 2027; they are not available under the new format on the announcement date.',
+      'From 1 January 2027, RBI says its Foreign Exchange Department (FED) will provide a walk-in help desk for one hour, 3:30 pm to 4:30 pm, on all working days at the RBI Central Office and all FED Regional Offices. This is a short daily interface window, not a 24-hour helpline or a promise that every query will be resolved during the visit.',
+      'RBI also says it will hold quarterly engagement sessions with trade bodies and associations, assign dedicated email IDs for the various FED offices, and offer a one-hour virtual interface with the FED Central Office once a month. RBI says details of the virtual meetings and email contacts will be published on its website. Those specific email addresses and meeting schedules were not included in the 4 December announcement and should be checked on RBI’s website before use.',
+      'The new FED interface channels are additional to existing channels for queries, approvals, complaints and grievances, including PRAVAAH and RBI’s Complaint Management System (CMS). The announcement does not say that existing portals are being replaced or that a customer obtains an automatic approval, compensation or favourable outcome by contacting the FED.',
+      'RBI separately says physical FC-GPR filings made between 1 June 2000 and 31 August 2018 have been digitised. FC-GPR is a reporting form used by Indian companies receiving foreign direct investment. From 1 January 2027, users can access those past records and receive an electronic Foreign Investment Acknowledgement (e-FIA) by submitting an online request to their Authorised Dealer (AD) bank on the FIRMS portal.',
+      'The RBI FIRMS portal identifies the AD bank as the first point of contact for filings; the new announcement likewise routes the historic-record request through the AD bank on FIRMS. Companies should therefore start with the AD bank associated with their reporting rather than assume that a walk-in FED help desk can retrieve or certify a specific company record.',
+      'A separate measure announced on 4 December proposes expanding the Account Aggregator framework to include jointly held deposit accounts and accounts of legal entities. RBI says draft amendment directions will be issued for stakeholder consultation in due course. No commencement date or currently available joint-account sharing facility was announced; this proposal is not yet an operational change.'
+    ],
+    actions: [
+      'For a foreign-exchange or cross-border query, use the existing RBI channels and your AD bank now. From 1 January 2027, check RBI’s official website for the dedicated FED email IDs and virtual-meeting schedule before relying on a new contact.',
+      'If visiting an RBI FED office from 1 January, plan around the stated 3:30 pm–4:30 pm working-day help-desk window and verify the relevant office address and public-entry arrangements on RBI’s website first.',
+      'If your Indian company received FDI and needs an FC-GPR acknowledgement filed from 1 June 2000 through 31 August 2018, contact the relevant AD bank and prepare the company/FIRMS details needed for an online request from 1 January 2027.',
+      'Retain the original FC-GPR filing references, AD-bank correspondence and supporting transaction records. The announcement establishes digitisation and an access route, but does not guarantee that every historical filing will be found without correct identifying details.',
+      'Do not treat the separate Account Aggregator joint-account proposal as live. Wait for RBI’s draft amendment, final instructions and implementation details before expecting a joint deposit account to appear in an AA consent flow.'
+    ],
+    limits: 'Announcement and independent check date: 4 December 2026. Effective date for the new FED customer-interface arrangements: 1 January 2027. The walk-in desk is stated to operate for one hour, 3:30 pm–4:30 pm, on working days at the RBI Central Office and FED Regional Offices; dedicated email IDs and monthly virtual-meeting details are to be published later by RBI. The quarterly sessions are for trade bodies/associations. These channels supplement rather than replace PRAVAAH, CMS or the customer’s AD bank. Digitised historic FC-GPR records cover filings from 1 June 2000 through 31 August 2018; access/e-FIA requests begin 1 January 2027 and must be submitted online to the AD bank on FIRMS. This does not establish that every record will be immediately retrievable or that a missing record, repatriation, dividend or sale-proceeds claim is automatically approved. The Account Aggregator expansion to joint deposit accounts and legal-entity accounts is only a proposal pending draft amendments; no effective date or current availability is stated. No FEMA entitlement, transaction approval, compensation or grievance outcome is changed or guaranteed by this announcement.'
+  },
+
+  {
     slug: 'rbi-policy-repo-rate-increased-6-percent-december-2026',
     title: 'RBI raises policy repo rate by 50 bps to 6.00%: what floating-rate borrowers should check',
     summary: 'The MPC raised the policy repo rate from 5.50% to 6.00% with immediate effect on 4 December 2026. The change can affect repo-linked floating-rate bank loans at their contractual reset; it does not automatically raise every loan rate or EMI by 50 bps.',
@@ -3538,43 +3576,7 @@ export const researchWatch: WatchItem[] = [
     limits: 'Announcement date: 19 November 2026. Checked and published: 25 November 2026. The PIB release records the CBT decision but does not state an effective date for the 10% minimum-balance or 2-month final-withdrawal provisions. It describes the SWP as a proposal and says the necessary EPF Scheme amendments will be notified after Ministry approval. No implementing Gazette notification or EPFO launch instruction was identified in this check. Eligibility, application steps, payout calculations, tax treatment, treatment of pending claims and the exact commencement date remain unverified. Until formal implementation, members should use the rules and claim instructions currently in force; no new withdrawal entitlement or guaranteed payout is asserted.'
   },
 
-  {
-    slug: 'rbi-fx-customer-support-and-historic-fdi-records-january-2027',
-    title: 'RBI adds new forex customer-support channels from 1 January 2027 and digitises older FDI records',
-    summary: 'From 1 January 2027, RBI will add walk-in, email and virtual customer-interface channels for foreign-exchange and cross-border queries. Companies can also request digitised FC-GPR records filed from June 2000 through August 2018 via their AD bank on FIRMS.',
-    category: 'Banking',
-    checkedAt: '2026-12-04',
-    publishedAt: '2026-12-04',
-    announcementDate: '2026-12-04',
-    eventDate: '2027-01-01',
-    dateLabel: 'RBI customer-service and historic-record facilities start 1 January 2027',
-    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118',
-    sourceLabel: 'RBI Statement on Developmental and Regulatory Policies, 4 December 2026, Press Release 2026-2027/1640',
-    sourceLocation: 'RBI statement dated 4 December 2026, paragraphs 4–5: new Foreign Exchange Department customer-interface channels effective 1 January 2027; digitised FC-GPR records from 1 June 2000 to 31 August 2018 retrievable from 1 January 2027 through an online request to the AD bank on FIRMS; separate Account Aggregator expansion remains subject to draft amendments.',
-    additionalSources: [
-      { url: 'https://firms.rbi.org.in/', label: 'RBI Foreign Investment Reporting and Management System (FIRMS): official portal; AD bank is the first point of contact for filings and related requests' },
-      { url: 'https://www.rbi.org.in/scripts/ReportingPlaform.aspx', label: 'RBI list of official reporting portals, including FIRMS' },
-      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64118', label: 'RBI primary announcement with the precise service hours, channels, commencement date and historic FC-GPR date range' }
-    ],
-    audience: 'Indian residents and businesses handling foreign-exchange or cross-border transactions with RBI, and Indian companies that received FDI and may need historical FC-GPR acknowledgements for compliance, dividend or sale-proceeds/repatriation records.',
-    facts: [
-      'RBI announced these measures on 4 December 2026 in its Statement on Developmental and Regulatory Policies. The new customer-interface arrangements for cross-border and foreign-exchange matters are scheduled to take effect on 1 January 2027; they are not available under the new format on the announcement date.',
-      'From 1 January 2027, RBI says its Foreign Exchange Department (FED) will provide a walk-in help desk for one hour, 3:30 pm to 4:30 pm, on all working days at the RBI Central Office and all FED Regional Offices. This is a short daily interface window, not a 24-hour helpline or a promise that every query will be resolved during the visit.',
-      'RBI also says it will hold quarterly engagement sessions with trade bodies and associations, assign dedicated email IDs for the various FED offices, and offer a one-hour virtual interface with the FED Central Office once a month. RBI says details of the virtual meetings and email contacts will be published on its website. Those specific email addresses and meeting schedules were not included in the 4 December announcement and should be checked on RBI’s website before use.',
-      'The new FED interface channels are additional to existing channels for queries, approvals, complaints and grievances, including PRAVAAH and RBI’s Complaint Management System (CMS). The announcement does not say that existing portals are being replaced or that a customer obtains an automatic approval, compensation or favourable outcome by contacting the FED.',
-      'RBI separately says physical FC-GPR filings made between 1 June 2000 and 31 August 2018 have been digitised. FC-GPR is a reporting form used by Indian companies receiving foreign direct investment. From 1 January 2027, users can access those past records and receive an electronic Foreign Investment Acknowledgement (e-FIA) by submitting an online request to their Authorised Dealer (AD) bank on the FIRMS portal.',
-      'The RBI FIRMS portal identifies the AD bank as the first point of contact for filings; the new announcement likewise routes the historic-record request through the AD bank on FIRMS. Companies should therefore start with the AD bank associated with their reporting rather than assume that a walk-in FED help desk can retrieve or certify a specific company record.',
-      'A separate measure announced on 4 December proposes expanding the Account Aggregator framework to include jointly held deposit accounts and accounts of legal entities. RBI says draft amendment directions will be issued for stakeholder consultation in due course. No commencement date or currently available joint-account sharing facility was announced; this proposal is not yet an operational change.'
-    ],
-    actions: [
-      'For a foreign-exchange or cross-border query, use the existing RBI channels and your AD bank now. From 1 January 2027, check RBI’s official website for the dedicated FED email IDs and virtual-meeting schedule before relying on a new contact.',
-      'If visiting an RBI FED office from 1 January, plan around the stated 3:30 pm–4:30 pm working-day help-desk window and verify the relevant office address and public-entry arrangements on RBI’s website first.',
-      'If your Indian company received FDI and needs an FC-GPR acknowledgement filed from 1 June 2000 through 31 August 2018, contact the relevant AD bank and prepare the company/FIRMS details needed for an online request from 1 January 2027.',
-      'Retain the original FC-GPR filing references, AD-bank correspondence and supporting transaction records. The announcement establishes digitisation and an access route, but does not guarantee that every historical filing will be found without correct identifying details.',
-      'Do not treat the separate Account Aggregator joint-account proposal as live. Wait for RBI’s draft amendment, final instructions and implementation details before expecting a joint deposit account to appear in an AA consent flow.'
-    ],
-    limits: 'Announcement and independent check date: 4 December 2026. Effective date for the new FED customer-interface arrangements: 1 January 2027. The walk-in desk is stated to operate for one hour, 3:30 pm–4:30 pm, on working days at the RBI Central Office and FED Regional Offices; dedicated email IDs and monthly virtual-meeting details are to be published later by RBI. The quarterly sessions are for trade bodies/associations. These channels supplement rather than replace PRAVAAH, CMS or the customer’s AD bank. Digitised historic FC-GPR records cover filings from 1 June 2000 through 31 August 2018; access/e-FIA requests begin 1 January 2027 and must be submitted online to the AD bank on FIRMS. This does not establish that every record will be immediately retrievable or that a missing record, repatriation, dividend or sale-proceeds claim is automatically approved. The Account Aggregator expansion to joint deposit accounts and legal-entity accounts is only a proposal pending draft amendments; no effective date or current availability is stated. No FEMA entitlement, transaction approval, compensation or grievance outcome is changed or guaranteed by this announcement.'
-  },
+
 
 ]
 
