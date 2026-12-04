@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-03'
+export const WATCH_CHECKED_AT = '2026-12-04'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,117 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: '
+    title: 'RBI raises policy repo rate by 50 bps to 6.00%: what floating-rate borrowers should check',
+    summary: 'The MPC raised the policy repo rate from 5.50% to 6.00% with immediate effect on 4 December 2026. The change can affect repo-linked floating-rate bank loans at their contractual reset; it does not automatically raise every loan rate or EMI by 50 bps.',
+    category: 'Banking',
+    checkedAt: '2026-12-04',
+    publishedAt: '2026-12-04',
+    announcementDate: '2026-12-04',
+    eventDate: '2026-12-04',
+    dateLabel: 'New policy repo rate effective immediately',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116',
+    sourceLabel: 'RBI Monetary Policy Statement, 2026-27: MPC Resolution dated 4 December 2026, Press Release 2026-2027/1638',
+    sourceLocation: 'RBI resolution dated 4 December 2026, paragraphs 1–2 and 8–13: 50-basis-point increase from 5.50% to 6.00%, revised SDF/MSF/Bank Rate, calibrated-tightening stance and voting record. RBI Standing Liquidity Facility notification RBI/2026-27/323 confirms immediate effect.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13776&Mode=0', label: 'RBI Standing Liquidity Facility for Primary Dealers, 4 December 2026: confirms the policy repo rate rose from 5.50% to 6.00% with immediate effect' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13149', label: 'RBI Commercial Banks – Interest Rates on Advances Directions, 2025: benchmark definitions, floating-rate loan pricing and spread framework' },
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11677', label: 'RBI External Benchmark Based Lending circular, 4 September 2019: permitted external benchmarks, at-least-quarterly reset and transition treatment for existing MCLR/Base Rate/BPLR loans' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12529', label: 'RBI Reset of Floating Interest Rate on EMI-based Personal Loans, updated 1 October 2025: borrower communication, EMI/tenor choices, optional fixed-rate switch where offered, prepayment and quarterly statements' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742', label: 'RBI October 2026 MPC resolution: previous policy repo rate of 5.50%, effective 7 October 2026' }
+    ],
+    audience: 'Borrowers with floating-rate loans from banks, especially home, vehicle and other retail/personal loans whose contractual reference benchmark is the RBI policy repo rate. The change is not a statement that every bank loan, every lender, every borrower or every EMI changes immediately.',
+    facts: [
+      'The Monetary Policy Committee met from 2 to 4 December 2026 and announced its decision on 4 December. It voted to raise the policy repo rate by 50 basis points, from 5.50% to 6.00%, with immediate effect. The previous 5.50% rate had been set in the 7 October 2026 policy resolution.',
+      'With the repo-rate increase, RBI states that the standing deposit facility (SDF) rate is 5.75%, while the marginal standing facility (MSF) rate and Bank Rate are 6.25%. The MPC retained the stance of calibrated tightening. The decision is a policy-rate change, not a direction requiring every lender to raise every customer rate by exactly 0.50 percentage point.',
+      'For bank floating-rate loans, the actual customer rate depends on the benchmark written into the sanction letter or loan agreement and the contractual spread. RBI’s commercial-bank interest-rate directions define external benchmarks to include the policy repo rate as well as specified three-month and six-month Treasury-bill yields and other FBIL-published market benchmarks. A borrower whose loan is linked to a different permitted benchmark should not assume the RBI repo change applies one-for-one.',
+      'RBI’s external-benchmark framework requires the interest rate under an external benchmark to reset at least once in three months. The date on which a particular borrower sees a change therefore depends on the loan’s reset terms and the benchmark actually used. Banks add the contractual spread to the reference benchmark; the policy announcement does not disclose or change an individual borrower’s spread.',
+      'Existing loans linked to MCLR, Base Rate or BPLR are not automatically converted to repo-linked loans by this policy decision. RBI’s external-benchmark circular says those existing loans continue under their existing benchmark until repayment or renewal, subject to the stated transition provisions. MCLR/Base Rate/BPLR changes and contractual reset dates are separate from a direct repo-linked reset.',
+      'For EMI-based floating-rate personal loans, RBI’s reset framework requires lenders to communicate changes in EMI and/or tenor. At a rate reset, borrowers must be offered the choice of increasing EMI, extending the number of instalments or combining the two, and may prepay part or all of the loan subject to applicable instructions. A switch to fixed rate is available only where the lender offers that option under its Board-approved policy; applicable switching or administrative charges must be disclosed.',
+      'The December policy statement says headline CPI inflation reached 6.1% in October 2026, above the upper tolerance level, and that the inflation outlook had been revised upwards. It also says the quantum and duration of the tightening cycle remain uncertain and will depend on incoming data. The MPC minutes for this meeting are scheduled for publication on 18 December 2026.'
+    ],
+    actions: [
+      'Read your sanction letter, Key Facts Statement and latest loan statement. Identify whether the loan is fixed-rate or floating-rate and, if floating, whether its benchmark is RBI repo, a Treasury-bill/FBIL benchmark, MCLR, Base Rate or another contractual reference rate.',
+      'If the loan is repo-linked, note the contractual reset date and ask the lender to confirm the revised benchmark, spread, resulting annualised rate and the date the change will apply to your account. Do not assume the EMI changes on 4 December itself.',
+      'When the lender communicates a reset for an EMI-based floating-rate personal loan, compare the offered EMI increase and/or tenure-extension options. A fixed-rate switch is not universal; ask whether the lender offers it, for how long, and what disclosed charges apply.',
+      'Check the next quarterly loan statement for the annualised rate, EMI, principal and interest recovered, and number of instalments remaining. If the lender’s communicated change does not match the benchmark and reset clause in your documents, raise the discrepancy with the lender using the loan account reference.'
+    ],
+    limits: 'Announcement and independent source-check date: 4 December 2026. The new RBI policy repo rate is 6.00% from 4 December 2026, up 50 basis points from 5.50%; RBI confirms immediate effect. This is not an automatic 50-basis-point increase for every loan or an immediate EMI change for every borrower. Direct transmission depends on the benchmark and reset clause in the loan contract. New floating-rate bank retail/personal loans may use permitted external benchmarks including repo, specified Treasury-bill yields or other FBIL market benchmarks; existing MCLR/Base Rate/BPLR loans continue under their existing benchmark until repayment or renewal, subject to RBI transition provisions. Fixed-rate loans are governed by their fixed-rate terms. For EMI-based floating-rate personal loans, RBI’s reset framework requires communication and specified borrower options; fixed-rate conversion is only where the lender offers it under its Board-approved policy. No individual rate, EMI, savings or total-interest impact is calculated or guaranteed. The next MPC minutes are scheduled for 18 December 2026; future policy moves are uncertain.'
+  },
+  {
+    slug: '
+    title: 'RBI makes bank-wise cross-border and forex service requirements easier to compare',
+    summary: 'RBI says Authorised Dealer Category-I banks now publish standardised service details on their homepages, including required documents, charges, processing time, approval authority and an appeal contact for rejection or delay. FEDAI also hosts bank-specific links.',
+    category: 'Banking',
+    checkedAt: '2026-12-04',
+    publishedAt: '2026-12-04',
+    announcementDate: '2026-12-03',
+    eventDate: '2026-12-03',
+    dateLabel: 'RBI disclosure update announced',
+    statusLabel: 'Clarification checked',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64111',
+    sourceLabel: 'RBI Press Release 2026-2027/1633: Transparency in Cross-border and FX Transactions — Disclosure by ADs',
+    sourceLocation: 'RBI press release dated 3 December 2026, paragraphs 1–4: scope of AD Category-I banks, standardised disclosure fields, prominent homepage link, FEDAI directory and continuing update responsibility.',
+    additionalSources: [
+      { url: 'https://www.fedai.org.in/InnerPageContent.aspx?Cid=19&SCid=0&SSCid=0', label: 'FEDAI FX Policies & Charges of Banks: bank-specific links for daily FX card rates, FX/trade charges, documentation, processes and turnaround timelines; information maintained by member banks' },
+      { url: 'https://www.fedai.org.in/UploadPopupPageFiles/NewsletterNov2026.pdf', label: 'FEDAI November 2026 Newsletter: description of the enhanced FX Policies & Charges of Banks information hub' }
+    ],
+    audience: 'Retail customers and small businesses using an RBI-authorised AD Category-I bank for personal remittances, overseas investments, exports, imports, foreign direct investment or external commercial borrowings. This is not a blanket statement about every bank, money changer, forex app or unauthorised platform.',
+    facts: [
+      'RBI announced the disclosure update on 3 December 2026. It says Authorised Dealer Category-I banks (AD I banks), which it authorises under FEMA to facilitate specified cross-border and foreign-exchange transactions, have been advised to publish a prominent link on their website homepages to standardised service information. RBI says the information is now available on the homepages of all AD I bank websites.',
+      'For each covered service, the standardised table is to show five practical items: documents required; charges levied; time taken for approval or processing; the authority that approves the transaction; and the authority to which a customer may appeal if the transaction is rejected or delayed.',
+      'The RBI release identifies exports, imports, foreign direct investment, overseas investments, personal remittances and external commercial borrowings among the relevant service areas. The exact service list, documents, charges, processing time and approval route can differ by transaction and bank; the customer should open the relevant service row rather than assume one schedule applies to every transfer.',
+      'RBI also points customers to the Foreign Exchange Dealers’ Association of India (FEDAI) homepage, under “FX Policies & Charges of Banks”, where bank-specific links are listed. FEDAI says the linked information is published and maintained directly by the respective member banks and is subject to periodic updates.',
+      'This is a transparency and access-to-information update. The RBI press release does not announce a cap on forex charges, a common processing-time guarantee, a new remittance allowance, a change to FEMA eligibility, or a universal approval right. The appeal authority shown in a bank’s table is not a promise that every rejected transaction must be approved.',
+      'The RBI release is dated 3 December 2026 and says the disclosures are now available; it does not specify a separate future commencement date. Banks have been advised to keep the information complete and updated at all times.'
+    ],
+    actions: [
+      'Before initiating a covered cross-border or FX service, open your AD Category-I bank’s official homepage and locate its “FX Policies & Charges”, “Cross-border transactions” or equivalent disclosure link. If you cannot find it, use FEDAI’s bank-specific directory and confirm the destination is the bank’s own website.',
+      'For the exact service you need, compare the required documents, bank charges, stated processing/approval time, approving authority and appeal contact. Save or download the relevant bank page on the date you make the request so you can refer to the version shown then.',
+      'Ask the bank to identify any additional transaction-specific documents, intermediary or correspondent-bank charges, exchange-rate margin and dependencies that are not clear from the table. Do not assume the listed bank charge is necessarily the entire cost of a cross-border transaction.',
+      'If a request is rejected or delayed, first use the authority/contact stated in the bank’s disclosure and retain the application reference and correspondence. Check the applicable RBI complaint route separately if the issue remains unresolved; the table itself does not create an automatic approval or compensation entitlement.'
+    ],
+    limits: 'Announcement date: 3 December 2026. Independently checked: 4 December 2026. RBI says standardised disclosures are now available on AD Category-I bank homepages; it does not specify a separate effective date. Scope is AD I banks and their covered cross-border/FX services, including exports, imports, FDI, overseas investments, personal remittances and ECBs. The five disclosure fields are documents, charges, processing/approval time, approving authority and appeal authority for rejection/delay. FEDAI provides bank-specific links, while member banks maintain their own information and may update it. This is not a fee cap, exchange-rate guarantee, processing-time SLA, new FEMA permission, remittance limit change or guaranteed approval. Service-specific terms, correspondent/intermediary costs and exchange-rate margins may require separate confirmation.'
+  },
+  {
+    slug: '
+    title: 'SEBI warns about unregulated investments and overseas trading-account risks',
+    summary: 'A 2 December advisory reiterates that disputes involving unregulated products and trades executed on overseas platforms may fall outside SEBI and Indian exchange investor-protection and grievance channels. Investors are urged to secure accounts and review statements and data-sharing consents.',
+    category: 'Markets',
+    checkedAt: '2026-12-03',
+    publishedAt: '2026-12-03',
+    announcementDate: '2026-12-02',
+    eventDate: '2026-12-02',
+    dateLabel: 'SEBI advisory issued',
+    statusLabel: 'Investor advisory',
+    source: 'https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796222224123.pdf',
+    sourceLabel: 'SEBI Press Release 79/2026: Advisory regarding Investment in Unregulated Products, including Foreign Securities',
+    sourceLocation: 'SEBI two-page press release dated 2 December 2026, page 1: overseas-platform trades fall outside SEBI jurisdiction; page 2: unavailable investor-protection and SCORES/ODR recourse, account-security steps.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html', label: 'SEBI official press-release page, PR No. 79/2026, dated 2 December 2026' },
+      { url: 'https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=23', label: 'SEBI official press-release register: publication date and advisory listing' },
+      { url: 'https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListingAll=yes&search=Foreign', label: 'SEBI official records for earlier foreign-investment advisories and related notices' },
+      { url: 'https://scores.sebi.gov.in/', label: 'SEBI SCORES investor grievance portal: scope is limited to matters within the applicable Indian securities regulatory framework' },
+      { url: 'https://smartodr.in/', label: 'Exchange/depository online dispute resolution portal referenced in the SEBI advisory' }
+    ],
+    audience: 'Indian investors who hold, or are considering, unregulated investment products or foreign securities/derivatives offered through web portals or entities where trades are executed on overseas platforms or foreign stock exchanges. The warning is especially relevant to investors whose trading or demat accounts are maintained abroad.',
+    facts: [
+      'SEBI issued this advisory on 2 December 2026 after investor complaints and media reports concerning losses in foreign-securities investments held abroad following a suspected data breach and compromised trading accounts. SEBI says transactions executed on overseas platforms or foreign stock exchanges fall outside its regulatory purview and jurisdiction.',
+      'The advisory reiterates earlier cautions concerning unlisted securities, digital gold (Digi Gold), foreign derivative products and overseas-platform transactions. It specifically warns that disputes from such participation do not receive investor-protection benefits under SEBI or recognised Indian stock exchanges.',
+      'For the transactions described in the advisory, investors should not assume access to SEBI’s SCORES grievance-redressal mechanism or the exchange/depository online dispute-resolution portal. The availability of a complaint route depends on the product, intermediary, execution venue and applicable Indian regulatory jurisdiction.',
+      'This is not a statement that every investment in a foreign company or every cross-border holding is automatically illegal. The advisory addresses unregulated products and transactions executed on overseas platforms; the legal and regulatory treatment of a particular arrangement must be assessed on its actual structure and applicable rules.',
+      'SEBI recommends safeguarding login credentials, enabling multi-factor authentication on trading and demat accounts, regularly reviewing account statements and trade confirmations, checking data-sharing consents, never sharing OTPs or passwords, and promptly reporting unauthorised account activity to the concerned authorities.',
+      'The advisory does not announce a new effective date, compensation scheme, recovery process or guarantee that a reported loss will be reimbursed. It is a risk and jurisdiction warning, not an individual determination of liability or claim eligibility.'
+    ],
+    actions: [
+      'Before using an investment app or portal, identify the legal entity, regulator, execution venue, custody arrangement and complaint mechanism. Do not assume an Indian-facing website or rupee payment creates SEBI or exchange investor protection.',
+      'For existing trading or demat accounts, enable multi-factor authentication, use unique credentials, review recent statements and trade confirmations, and check which third parties have data-sharing access.',
+      'Never disclose OTPs, passwords or recovery codes. If you notice an unauthorised transaction or account access, promptly contact the platform/custodian and the relevant authorities through their official channels; preserve statements and transaction confirmations.',
+      'If a dispute concerns an Indian SEBI-regulated intermediary or recognised exchange transaction, check whether the matter falls within the applicable SCORES or exchange/depository ODR process. Do not assume those channels cover a transaction executed wholly on an overseas platform.'
+    ],
+    limits: 'Announcement date: 2 December 2026. Checked: 3 December 2026. This is an investor advisory, not a new ban or commencement notification. SEBI says transactions executed on overseas platforms/foreign stock exchanges fall outside its jurisdiction and identifies the absence of SEBI/recognised-exchange investor-protection benefits and SCORES/exchange ODR recourse for the described unregulated transactions. The advisory does not establish that every foreign security holding is unlawful, nor does it determine the legal status of every cross-border structure. Product, intermediary, execution venue, custody and applicable law matter. No recovery entitlement, compensation, refund process or claim outcome is inferred. Security recommendations are limited to the steps stated by SEBI: MFA, credential protection, statement/trade-confirmation review, consent review and prompt reporting of unauthorised activity.'
+  },
   {
     slug: 'rbi-proposes-nbfc-hfc-deposit-maturity-and-premature-repayment-changes-april-2027',
     title: 'RBI proposes new NBFC deposit maturity instructions and revised premature-repayment interest',
