@@ -44,4 +44,19 @@ The corrected guide records:
 - Main app data changed: `app/data/research-watch.ts`
 - Existing article route is data-driven; Research Watch hub, December bulletin, homepage feed, search-index and sitemap generation consume the shared research-watch dataset.
 
-This record documents the editorial correction and source evidence. It does not assert that a PR has merged or that production is live.
+## Merge and production publication evidence
+
+- Pull request: https://github.com/aqdas1820/credonomics-site/pull/253
+- PR merged: 5 December 2026
+- Merge commit on main: 3c4bb899f45bc396798afda383a7d009a7adaf76
+- Production deployment: dpl_DsDZbYtZ6sBADzGZS9ed9s9t6z8Y
+- Deployment status: READY
+- Deployed commit: 3c4bb899f45bc396798afda383a7d009a7adaf76
+- Vercel deployment: https://vercel.com/aqdasshaikh1820-9566s-projects/credonomics-site/DsDZbYtZ6sBADzGZS9ed9s9t6z8Y
+- Preview verification: PR-head preview dpl_5Z8NNUMN7WB7y8EV12mwNcezxFeu reached READY; Vercel reported a successful check.
+- Production build: 177 unit tests passed across 29 test files; TypeScript check completed in the build pipeline; Next.js compiled and generated 394 static pages. Existing Autoprefixer and lint warnings were non-fatal.
+- Public verification: not confirmed. The public Research Watch hub and December bulletin still served the 4 December snapshot at the post-deployment fetch; the corrected article route returned Internal Error to the independent web fetcher, and the public sitemap fetch was unavailable. The route was present in the production build output. No claim of confirmed public visibility is made.
+- Rollback reference: `backup/pre-rbi-nonresident-debt-final-directions-20261205-0117`
+- Exact pre-change main SHA: `07fbd099f97e9e4ae8a751430a214ad0db973a2c`
+
+The GitHub merge and Vercel production deployment are confirmed. Public rendering and cache/index propagation remain unverified; no DNS, cache, infrastructure or project settings were changed.
