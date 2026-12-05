@@ -3623,6 +3623,39 @@ export const researchWatch: WatchItem[] = [
   },
 
 
+{
+    slug: 'sgb-2021-22-series-viii-premature-redemption-price-december-2026',
+    title: 'SGB 2021–22 Series VIII: RBI sets ₹12,613 per unit for 7 December premature redemption',
+    summary: 'RBI set ₹12,613 per unit for SGB 2021–22 Series VIII due on 7 December 2026. The 6–27 November request window has closed; the price notice does not reopen it.',
+    category: 'Markets',
+    checkedAt: '2026-12-05',
+    publishedAt: '2026-12-05',
+    announcementDate: '2026-12-04',
+    eventDate: '2026-12-07',
+    dateLabel: 'Premature-redemption date',
+    updateNote: 'Checked 5 December: RBI’s 4 December price notice sets ₹12,613 per unit for this tranche’s 7 December premature-redemption date. The calendar request window closed on 27 November; the price notice does not reopen it.',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64127',
+    sourceLabel: 'RBI Press Release 2026-2027/1649: SGB 2021–22 Series VIII premature-redemption price notice',
+    sourceLocation: 'RBI press release dated 4 December 2026, paragraphs 1–2: tranche and issue date, 7 December premature-redemption date, ₹12,613 per-unit price and the three-business-day IBJA 999-purity gold-price basis.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416', label: 'RBI SGB premature-redemption calendar for October 2026–March 2027, row 30: 7 December due date and 6–27 November investor request window' },
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11864&Mode=0', label: 'Government of India SGB 2021–22 Series VIII issue notification dated 21 October 2021' }
+    ],
+    audience: 'Holders of SGB 2021–22 Series VIII, issued on 7 December 2021, who submitted a premature-redemption request for 7 December 2026 through a receiving office, NSDL, CDSL or RBI Retail Direct.',
+    facts: [
+      'RBI’s press release dated 4 December 2026 sets the premature-redemption price for SGB 2021–22 Series VIII due on 7 December 2026 at ₹12,613 per unit.',
+      'The announced price is based on the simple average of IBJA-published closing prices for 999-purity gold on the three preceding business days: 2, 3 and 4 December 2026. It applies to this tranche and redemption date only.',
+      'RBI’s 21 August 2026 calendar identifies SGB 2021–22 Series VIII as issued on 7 December 2021, with premature redemption due on 7 December 2026 and an investor request window from 6 to 27 November 2026. That request window has closed.',
+      'The price notice states that premature redemption may be permitted after the fifth year from issue on an interest-payment date. It does not announce a fresh request window or reopen the calendar window that closed on 27 November.',
+      'The announced price does not confirm whether an individual request was accepted, the number of units accepted, the date funds will be credited or the tax treatment of a particular holding.'
+    ],
+    actions: [
+      'If you submitted a request within 6–27 November, match the Series VIII tranche and 7 December 2021 issue date on your holding record, retain the request acknowledgement and check the accepted unit count and redemption entry with the receiving office, NSDL, CDSL or RBI Retail Direct through which you hold the bond.',
+      'If no request was submitted by 27 November, do not treat the 4 December price announcement as reopening the request window.',
+      'Do not use ₹12,613 as a current market quote or as the redemption price for another SGB tranche; RBI’s figure is specific to SGB 2021–22 Series VIII for the 7 December 2026 date.'
+    ],
+    limits: 'Checked 5 December 2026. Announcement date: 4 December 2026. Premature-redemption date: 7 December 2026. RBI’s calendar request window was 6–27 November 2026 and is closed. ₹12,613 per unit applies only to SGB 2021–22 Series VIII for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote or a recommendation to redeem.'
+  },
 
 ]
 
