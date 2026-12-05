@@ -20,7 +20,7 @@
 
 - RBI price notice (full text): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64127
 - RBI October 2026–March 2027 SGB premature-redemption calendar: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416
-- Government of India SGB 2021–22 Series VIII issue notification: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11864&Mode=0
+- Government of India SGB 2021–22 Series VIII issue notification: https://rbidocs.rbi.org.in/rdocs/content/pdfs/SGBN21102021.pdf
 
 ## Editorial safeguards
 
