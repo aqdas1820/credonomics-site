@@ -2019,7 +2019,7 @@ export const researchWatch: WatchItem[] = [
     sourceLocation: 'Press Release 2026–2027/1518, paragraphs 1–2',
     additionalSources: [
       { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416', label: 'RBI: October 2026–March 2027 SGB redemption calendar, row 12' },
-      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11864&Mode=0', label: 'RBI: SGB 2020–21 Series II issuance schedule, 13 April 2020' },
+      { url: 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/SGBN21102021.pdf', label: 'RBI: SGB 2020–21 Series II issuance schedule, 13 April 2020' },
     ],
     audience: 'Holders of SGB 2020–21 Series II, issued on 19 May 2020, who submitted a premature-redemption request for 19 November 2026.',
     facts: [
