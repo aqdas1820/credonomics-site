@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-05'
+export const WATCH_CHECKED_AT = '2026-12-08'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,41 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'icici-sms-alerts-500-and-below-january-2027',
+    title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
+    summary: 'From 7 January 2027, ICICI Bank says it will discontinue SMS alerts for electronic banking transactions of ₹500 and below. Email alerts for all electronic banking transactions, regardless of amount, will continue. Customers should check that their email ID is current in the bank’s records.',
+    category: 'Banking',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    eventDate: '2027-01-07',
+    dateLabel: 'SMS-alert change takes effect',
+    source: 'https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/docs/pdf/website-notice.pdf',
+    sourceLabel: 'ICICI Bank notice: discontinuation of SMS alerts for electronic banking transactions of ₹500 and below',
+    sourceLocation: 'One-page issuer notice: effective date and threshold on page 1; email alerts continue for all amounts; email-update steps for Savings Accounts, Credit Cards and Current Accounts.',
+    additionalSources: [
+      { url: 'https://www.icici.bank.in/about-us/notice-board', label: 'ICICI Bank Notice Board listing the January 7, 2027 SMS-alert notice' },
+      { url: 'https://www.icici.bank.in/personal-banking/ways-to-bank/mobile-banking/alerts', label: 'ICICI Bank SMS Alerts & Requests service information' }
+    ],
+    audience: 'ICICI Bank customers who rely on SMS notifications for electronic banking transactions of ₹500 or less, including savings-account and credit-card customers. The notice gives separate email-update routes for savings accounts, credit cards and current accounts.',
+    facts: [
+      'ICICI Bank’s notice says that with effect from 7 January 2027, SMS alerts for electronic banking transactions of ₹500 and below will be discontinued. This is a future change as checked on 8 December 2026; it is not yet effective on the check date.',
+      'The notice explicitly says email alerts for all electronic banking transactions, regardless of amount, will continue as usual. The change described is to SMS alerts; it does not say that the underlying transactions or electronic banking channels are being discontinued.',
+      'For Savings Accounts, the notice lists Net Banking and iMobile as ways to update the email ID. In iMobile, the stated path is Services → Update personal details → Update email ID.',
+      'For Credit Cards, the notice lists Net Banking and iMobile. Its stated iMobile path is Cards & Forex → select Credit Card → Manage → More → Update email ID.',
+      'For Current Accounts, the notice directs customers to visit an ICICI Bank branch to update the email ID.',
+      'The notice does not state that SMS alerts for transactions above ₹500 are being discontinued. It also does not state that all non-transaction SMS communications will stop.'
+    ],
+    actions: [
+      'Before 7 January 2027, check that the email address recorded with ICICI Bank is one you can access and monitor.',
+      'If you hold a Savings Account, use Net Banking or the stated iMobile personal-details route to check or update your email ID.',
+      'If you hold an ICICI credit card, use Net Banking or the card-specific iMobile Manage → More → Update email ID route stated in the notice.',
+      'If you hold a Current Account, follow the notice’s branch-visit instruction for updating the email address.',
+      'After the effective date, do not rely on SMS as the alert channel for electronic banking transactions of ₹500 or less; check the bank’s email alerts and account statements as appropriate.'
+    ],
+    limits: 'Announcement date: not separately stated in the one-page notice or the Notice Board entry inspected. Independent verification date: 8 December 2026. Effective date: 7 January 2027. The stated threshold is ₹500 and below, inclusive. The notice says email alerts continue for all electronic banking transaction amounts. It does not say that SMS alerts for transactions above ₹500, OTPs, authentication messages, promotional messages or every other SMS category are being discontinued. It does not establish any refund, compensation or transaction-dispute outcome. Customers should use the update route applicable to their account/card type; Current Account customers are directed to a branch.'
+  },
+
   {
     "slug": "rbi-expands-nri-oci-access-corporate-debt-december-2026",
     "title": "RBI makes wider non-resident debt-investment access effective immediately: what changed",
