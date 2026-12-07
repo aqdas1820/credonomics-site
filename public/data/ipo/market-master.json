@@ -1,72 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T17:54:12.834Z",
-    "recordCount": 7,
-    "nseCount": 7,
+    "generatedAt": "2026-12-07T13:08:45.841Z",
+    "recordCount": 8,
+    "nseCount": 8,
     "bseCount": 0,
-    "activeCount": 7,
+    "activeCount": 8,
     "upcomingCount": 0,
-    "sourceStatus": "NSE API 7 · BSE SME unavailable · BSE mainboard 0"
+    "sourceStatus": "NSE API 8 · BSE SME unavailable · BSE mainboard 0"
   },
   "records": [
-    {
-      "slug": "monomark-engineering-india-ltd-6d3a819",
-      "companyName": "Monomark Engineering (India) Limited",
-      "symbol": "MONOMARK",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 60,
-        "priceBandHigh": 65,
-        "openDate": "2026-12-02",
-        "closeDate": "2026-12-04",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 84.17413497691685,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active"
-      },
-      "sharesOffered": 18909900,
-      "sharesBid": 1591724475,
-      "estimatedIssueValueCr": 122.91,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MONOMARK&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
-    },
-    {
-      "slug": "swara-baby-products-ltd-552afc1",
-      "companyName": "Swara Baby Products Limited",
-      "symbol": "SWARA",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 105,
-        "priceBandHigh": 111,
-        "openDate": "2026-12-02",
-        "closeDate": "2026-12-04",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.3849991096179285,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active"
-      },
-      "sharesOffered": 53381578,
-      "sharesBid": 20551860,
-      "estimatedIssueValueCr": 592.54,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SWARA&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
-    },
     {
       "slug": "encube-ethicals-ltd-6788944",
       "companyName": "Encube Ethicals Limited",
@@ -84,17 +26,17 @@
         ]
       },
       "subscription": {
-        "total": 1.6198099379792112,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
+        "total": 49.558841192548435,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active"
       },
       "sharesOffered": 31747742,
-      "sharesBid": 51425308,
+      "sharesBid": 1573381304,
       "estimatedIssueValueCr": 2085.83,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ENCUBE&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
     },
     {
       "slug": "integris-medtech-ltd-121a5d3",
@@ -113,17 +55,17 @@
         ]
       },
       "subscription": {
-        "total": 0.05467300881930047,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
+        "total": 0.16704426944785924,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active"
       },
       "sharesOffered": 13044572,
-      "sharesBid": 713186,
+      "sharesBid": 2179021,
       "estimatedIssueValueCr": 617.01,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
     },
     {
       "slug": "shree-balajee-tapes-and-packaging-ltd-d5816f4",
@@ -142,17 +84,17 @@
         ]
       },
       "subscription": {
-        "total": 0.24,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
+        "total": 0.42,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active"
       },
       "sharesOffered": 1450800,
-      "sharesBid": 350400,
+      "sharesBid": 602400,
       "estimatedIssueValueCr": 16.54,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
     },
     {
       "slug": "tmc-transformers-india-ltd-5f72eee",
@@ -171,17 +113,17 @@
         ]
       },
       "subscription": {
-        "total": 0.08407593246315648,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
+        "total": 0.31886370158281174,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active"
       },
       "sharesOffered": 4969258,
-      "sharesBid": 417795,
+      "sharesBid": 1584516,
       "estimatedIssueValueCr": 319.03,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
     },
     {
       "slug": "travelstack-tech-ltd-880c605",
@@ -200,17 +142,104 @@
         ]
       },
       "subscription": {
-        "total": 0.011370776628701337,
-        "updatedAt": "2026-12-04T17:54:12.834Z",
+        "total": 0.08637463955247895,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active"
       },
       "sharesOffered": 20826194,
-      "sharesBid": 236810,
+      "sharesBid": 1798855,
       "estimatedIssueValueCr": 364.46,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active",
-      "fetchedAt": "2026-12-04T17:54:12.834Z"
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
+    },
+    {
+      "slug": "gujarat-victory-forgings-ltd-8c689e3",
+      "companyName": "Gujarat Victory Forgings Limited",
+      "symbol": "GUJVICTORY",
+      "marketSegment": "mainboard",
+      "status": "open",
+      "securityType": "EQ",
+      "issue": {
+        "priceBandLow": 142,
+        "priceBandHigh": 152,
+        "openDate": "2026-12-07",
+        "closeDate": "2026-12-09",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 0.44822702702702705,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=GUJVICTORY&type=Active"
+      },
+      "sharesOffered": 12950000,
+      "sharesBid": 5804540,
+      "estimatedIssueValueCr": 196.84,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=GUJVICTORY&type=Active",
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
+    },
+    {
+      "slug": "shreyas-fabtech-ltd-3bfa8a6",
+      "companyName": "Shreyas Fabtech Limited",
+      "symbol": "SFABTECH",
+      "marketSegment": "sme",
+      "status": "open",
+      "securityType": "SME",
+      "issue": {
+        "priceBandLow": 66,
+        "priceBandHigh": 70,
+        "openDate": "2026-12-07",
+        "closeDate": "2026-12-09",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 2.01,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SFABTECH&type=Active"
+      },
+      "sharesOffered": 4134000,
+      "sharesBid": 8310000,
+      "estimatedIssueValueCr": 28.94,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SFABTECH&type=Active",
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
+    },
+    {
+      "slug": "yogiraj-powertech-ltd-aaa4376",
+      "companyName": "Yogiraj Powertech Limited",
+      "symbol": "YOGIRAJ",
+      "marketSegment": "sme",
+      "status": "open",
+      "securityType": "SME",
+      "issue": {
+        "priceBandLow": 81,
+        "priceBandHigh": 81,
+        "openDate": "2026-12-07",
+        "closeDate": "2026-12-09",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 0.04,
+        "updatedAt": "2026-12-07T13:08:45.841Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=YOGIRAJ&type=Active"
+      },
+      "sharesOffered": 6510400,
+      "sharesBid": 278400,
+      "estimatedIssueValueCr": 52.73,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=YOGIRAJ&type=Active",
+      "fetchedAt": "2026-12-07T13:08:45.841Z"
     }
   ]
 }
