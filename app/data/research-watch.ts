@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-05'
+export const WATCH_CHECKED_AT = '2026-12-07'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,42 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'icici-credit-card-replacement-insurance-inox-changes-december-2026',
+    title: 'ICICI Bank credit cards: replacement fees rise and selected insurance and INOX benefits end in December',
+    summary: 'From 11 December, most ICICI Bank credit-card replacements cost ₹300 + GST instead of ₹200 + GST, with three named card exceptions. From 15 December, specified cards lose selected complimentary insurance covers and/or the INOX benefit; the affected card lists differ by benefit.',
+    category: 'Credit cards',
+    checkedAt: '2026-12-07',
+    publishedAt: '2026-12-07',
+    eventDate: '2026-12-11',
+    dateLabel: 'First scheduled fee changes: 11 December 2026; selected benefits change 15 December',
+    source: 'https://www.icici.bank.in/content/dam/icicibank/india/managed-assets/revamp-page-images/docs/pdf/credit-card-charges-updated-notice.pdf',
+    sourceLabel: 'ICICI Bank official notice: Upcoming changes in credit-card features and charges, effective 11 and 15 December 2026',
+    sourceLocation: 'Official 11-page ICICI Bank PDF, page 1: retail card replacement fee and Priority Pass replacement fee from 11 December; complimentary insurance and INOX benefit discontinuations from 15 December. The same PDF separately lists business/corporate/purchase-card changes effective 25 November 2026; those are not presented here as new upcoming retail changes.',
+    additionalSources: [
+      { url: 'https://www.icici.bank.in/about-us/notice-board', label: 'ICICI Bank official Notice Board: current Important Notices list links the December credit-card and debit-card notices' }
+    ],
+    audience: 'ICICI Bank personal credit-card holders whose card or Priority Pass may need replacement, and holders of the specifically named Emeralde, Times Black, Diamant, Sapphiro, Rubyx, Coral, Expressions, Parakram, MakeMyTrip, HPCL, Emirates and Chennai Super Kings variants listed for benefit changes. Corporate/business/purchase cards are covered by separate sections and dates in the same PDF.',
+    facts: [
+      'Independent check: 7 December 2026. ICICI Bank’s official Notice Board currently links an 11-page issuer PDF titled “Upcoming changes in ICICI Bank Credit Card Features & Charges with effect from 11th and 15th December 2026”. The linked PDF states the effective dates but does not print a separate announcement/publication date; this guide does not infer one.',
+      'From 11 December 2026, the fee for replacing a personal credit card increases from ₹200 + GST to ₹300 + GST. The issuer lists this change for all credit cards except ICICI Bank Emeralde Private Metal, 1838 Reserve and Times Black ICICI Bank Credit Card.',
+      'From 11 December 2026, a replacement Priority Pass fee of ₹300 + GST applies to the named cards: Emeralde Private Metal, Emeralde Private, Emeralde, Sapphiro, Times Black, MakeMyTrip Signature, MakeMyTrip Credit Card, Emirates Skywards Emeralde, Emirates Skywards Sapphiro, Adani One Signature, Parakram Select and Diamant World Mastercard. The notice shows the previous Priority Pass replacement fee as nil.',
+      'From 15 December 2026, the complimentary Air Accident and related Insurance Cover benefit is discontinued for Emeralde Private Metal, Times Black, Emeralde, Emeralde Private, Diamant, Sapphiro and Rubyx credit cards.',
+      'From 15 December 2026, the complimentary Cancellation For Any Reason (CFAR) cover is discontinued for Emeralde Private Metal, Times Black, Emeralde and Emeralde Private credit cards. This is a narrower list than the Air Accident cover list.',
+      'From 15 December 2026, the complimentary Personal and Air Accident Insurance Cover benefit is discontinued for Parakram Select and Parakram credit cards.',
+      'From 15 December 2026, the complimentary INOX benefit is discontinued for Rubyx, Coral, Expressions, Chennai Super Kings, MakeMyTrip Platinum, HPCL Super Saver, Emirates Rubyx, MakeMyTrip Signature and MakeMyTrip Credit Card. This nine-card list is separate from the insurance lists.',
+      'The same PDF contains separate business, corporate and purchase-card changes effective 25 November 2026, including replacement fees and a DCC-fee revision for the named business/corporate products. Those earlier changes are not described as new personal-card changes in this update.'
+    ],
+    actions: [
+      'If you hold an ICICI personal credit card and expect to need a replacement, check the exact card variant and the ₹300 + GST effective date before requesting it. Emeralde Private Metal, 1838 Reserve and Times Black are expressly excluded from the general card-replacement fee revision.',
+      'If you hold one of the named premium cards, check whether your Priority Pass is issued against the card and whether a replacement may be needed after 11 December; the notice lists ₹300 + GST for the named variants where the earlier replacement fee was nil.',
+      'If you rely on complimentary insurance or INOX, match your exact card variant to the relevant benefit-specific list. Do not assume every card loses every cover: CFAR, Air Accident/related cover, Parakram personal-and-air-accident cover and INOX have different lists.',
+      'Review the current card-specific insurance terms and any separate policy documents before relying on a cover for a future trip or booking. This notice establishes the stated discontinuation dates; it does not set out claim handling, policy exclusions or the treatment of an already insured event.',
+      'Save the issuer PDF and check the card account or a fresh issuer notice if your card is a co-brand, legacy, secured or variant-specific product whose exact name is not identical to the listed product.'
+    ],
+    limits: 'Checked 7 December 2026 against ICICI Bank’s current Notice Board and the linked issuer PDF. The issuer PDF does not specify its announcement date, so only the independent check date and the stated effective dates are shown. Personal credit-card replacement fee: ₹300 + GST from 11 December for all cards except Emeralde Private Metal, 1838 Reserve and Times Black. Priority Pass replacement fee: ₹300 + GST from 11 December for the named card list; previous fee shown as nil. Insurance and INOX changes take effect 15 December, but each benefit has its own card list and must not be generalised across all ICICI cards. The notice does not explain claim processing, coverage for an already insured event, refund eligibility or transition arrangements; none is inferred. Business/corporate/purchase-card changes have separate terms and the earlier 25 November effective date. No rewards, earn rates, card ranking inputs or benefit valuations are changed by this article.'
+  },
+
   {
     "slug": "rbi-expands-nri-oci-access-corporate-debt-december-2026",
     "title": "RBI makes wider non-resident debt-investment access effective immediately: what changed",
