@@ -11,6 +11,79 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+
+  {
+    slug: 'nippon-overseas-existing-sip-stp-suspension-december-2026',
+    title: 'Nippon India Mutual Fund to pause instalments under existing SIPs, STPs and IDCW Transfer Plans in three overseas funds from 11 December',
+    summary: 'From close of business on 11 December 2026, instalments under existing SIPs, STPs and IDCW Transfer Plans will be temporarily suspended in Nippon India Japan Equity Fund, Taiwan Equity Fund and US Equity Opportunities Fund. Registrations remain active and are to be reactivated when the suspension is revoked.',
+    category: 'Mutual funds',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-03',
+    eventDate: '2026-12-11',
+    dateLabel: 'Existing-plan instalment suspension begins at close of business',
+    statusLabel: 'Subscription restrictions',
+    source: 'https://mf.nipponindiaim.com/InvestorServices/Addenda/92-Temporary-Suspension-of-existing-subscription-in-certain-overseas-Schemes.pdf',
+    sourceLabel: 'Nippon India Mutual Fund Notice Cum Addendum No. 92 dated 3 December 2026',
+    sourceLocation: 'Pages 1: paragraphs 1–6 identify the three schemes, reason under overseas investment limits, effective date at close of business 11 December, temporary suspension of instalments under existing SIP/STP/IDCW Transfer Plans, and continued active status of registrations.',
+    additionalSources: [
+      { url: 'https://mf.nipponindiaim.com/investor-service/quick-links/notice-addendum/', label: 'Nippon India Mutual Fund official Notice and Addendum register' },
+      { url: 'https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100345.html', label: 'SEBI Master Circular for Mutual Funds dated 20 March 2026' }
+    ],
+    audience: 'Investors with existing SIP, STP or IDCW Transfer Plan instalments in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund or Nippon India US Equity Opportunities Fund. The notice does not extend this specific new suspension to Nippon India ETF Hang Seng BeES.',
+    facts: [
+      'Nippon Life India Asset Management issued Notice Cum Addendum No. 92 dated 3 December 2026. Independent recheck: 8 December 2026. The stated effective point is close of business on 11 December 2026, so the suspension is upcoming as of the check date.',
+      'From the stated effective point, the AMC will temporarily suspend instalments under existing SIPs, STPs and IDCW Transfer Plans in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund and Nippon India US Equity Opportunities Fund.',
+      'The notice says these schemes had already suspended fresh subscriptions, including lump sums, switch-ins and fresh SIP/STP registrations, under earlier notices. The December 2026 addendum addresses instalments under existing plans; it is not merely a repeat of the earlier fresh-subscription restriction.',
+      'The AMC attributes the action to its available headroom under the mutual-fund-level overseas investment limit approaching the permissible threshold, and says the purpose is to maintain compliance with applicable overseas investment limits.',
+      'The three named schemes are Japan Equity Fund, Taiwan Equity Fund and US Equity Opportunities Fund. Nippon India ETF Hang Seng BeES is mentioned in the background as having an earlier fresh-subscription suspension, but it is not included in the three-scheme list for this new existing-plan instalment suspension.',
+      'The notice says existing SIP/STP/IDCW Transfer Plan registrations will remain active in the system and will be reactivated once the temporary suspension is revoked. It does not give a resumption date.',
+      'The notice does not state that redemptions or switch-outs are suspended, and it does not announce a scheme merger or permanent closure. This update should not be read as a blanket restriction across Nippon India Mutual Fund.'
+    ],
+    actions: [
+      'If you have an existing SIP, STP or IDCW Transfer Plan in one of the three named funds, check the AMC transaction status and your next scheduled instalment before 11 December.',
+      'Do not assume that an active registration guarantees an instalment will be processed during the suspension; the addendum says instalments are temporarily suspended while registrations remain active.',
+      'Keep the original registration and bank-mandate records. The notice says registrations are to be reactivated after the suspension is revoked, but gives no date for that revocation.',
+      'If you are considering a new investment or switch, check the current scheme-specific transaction availability and latest AMC addenda rather than assuming the older fresh-subscription restriction or this new instalment pause applies identically to every Nippon India scheme.'
+    ],
+    limits: 'Announcement date: 3 December 2026 (Notice Cum Addendum No. 92). Independent check: 8 December 2026. Effective date: close of business 11 December 2026. Applies only to instalments under existing SIPs, STPs and IDCW Transfer Plans in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund and Nippon India US Equity Opportunities Fund. Existing registrations remain active and are to be reactivated once the suspension is revoked; no resumption date is stated. The notice references earlier fresh-subscription restrictions and mentions Nippon India ETF Hang Seng BeES only in that background; the new existing-plan suspension list names three funds and does not include Hang Seng BeES. No claim is made about redemptions, switch-outs, a permanent closure, refunds, missed-instalment compensation or automatic alternative investments.'
+  },
+  {
+    slug: 'nippon-india-mutual-fund-riskometer-revisions-december-2026',
+    title: 'Nippon India Mutual Fund revises risk-o-meters for five schemes in December',
+    summary: 'A 7 December AMC addendum revises the disclosed risk-o-meter for five named schemes: four move up one displayed category and one moves from Low to Low to Moderate. Investors should recheck the latest scheme documents rather than treating the label change as a change to every portfolio holding.',
+    category: 'Mutual funds',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-07',
+    eventDate: '2026-12-07',
+    dateLabel: 'AMC risk-o-meter addendum dated 7 December',
+    statusLabel: 'Clarification checked',
+    source: 'https://mf.nipponindiaim.com/InvestorServices/Addenda/94-Riskometer.pdf',
+    sourceLabel: 'Nippon India Mutual Fund Notice Cum Addendum No. 94 dated 7 December 2026',
+    sourceLocation: 'Page 1: table listing existing and revised scheme risk-o-meter categories for five named schemes; addendum says other SID/KIM terms remain unchanged.',
+    additionalSources: [
+      { url: 'https://mf.nipponindiaim.com/investor-service/quick-links/notice-addendum/', label: 'Nippon India Mutual Fund official Notice and Addendum register' },
+      { url: 'https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100345.html', label: 'SEBI Master Circular for Mutual Funds dated 20 March 2026, including product labelling and risk-o-meter provisions' }
+    ],
+    audience: 'Existing and prospective investors comparing the risk disclosures of Nippon India Credit Risk Fund, Floating Interest Rates Fund, Medium Term Fund, Fixed Maturity Plan XLIV Series 1 and Income Plus Arbitrage Omni Fund.',
+    facts: [
+      'Nippon Life India Asset Management issued Notice Cum Addendum No. 94 dated 7 December 2026. Independent recheck: 8 December 2026. The addendum states that the risk-o-meters of the listed schemes stand revised; it does not separately specify a later commencement date.',
+      'Nippon India Credit Risk Fund (with one existing segregated portfolio) moves from Moderately High to High risk.',
+      'Nippon India Floating Interest Rates Fund moves from Low to Moderate risk.',
+      'Nippon India Medium Term Fund (with one existing segregated portfolio) moves from Moderate to Moderately High risk.',
+      'Nippon India Fixed Maturity Plan - XLIV - Series 1 moves from Low to Low to Moderate risk.',
+      'Nippon India Income Plus Arbitrage Omni Fund of Fund moves from Moderate to Moderately High risk.',
+      'The addendum says it forms an integral part of the schemes’ Scheme Information Documents and Key Information Memoranda; all other terms and conditions remain unchanged.'
+    ],
+    actions: [
+      'If you hold one of the five named schemes, compare the revised risk-o-meter with the previous label in the latest AMC factsheet and scheme documents.',
+      'When comparing schemes or reviewing an existing allocation, use the updated risk disclosure alongside the scheme objective, portfolio, duration/credit exposure and other current disclosures; do not rely on the risk label alone.',
+      'Check the exact scheme name and series before applying this update. The addendum does not change the risk label for every Nippon India scheme.'
+    ],
+    limits: 'Addendum date and independent check are 7 and 8 December 2026 respectively. The document lists five scheme-specific risk-o-meter revisions and does not state a separate future effective date. Four labels move up one displayed category; Fixed Maturity Plan XLIV Series 1 moves from Low to Low to Moderate. The addendum states that all other SID/KIM terms remain unchanged. A risk-o-meter revision is a disclosure update; this notice alone does not establish a change to investment objective, asset allocation, portfolio holdings, return expectation or guarantee. Two scheme names in the notice identify an existing segregated portfolio; that qualifier is retained.'
+  },
+
   {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
