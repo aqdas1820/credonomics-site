@@ -13,6 +13,40 @@ export type WatchItem = {
 export const researchWatch: WatchItem[] = [
 
   {
+    slug: 'sgb-2021-22-series-iii-premature-redemption-price-december-2026',
+    title: 'SGB 2021–22 Series III: RBI sets ₹12,746 per unit for 8 December premature redemption',
+    summary: 'RBI set ₹12,746 per unit for SGB 2021–22 Series III due on 8 December 2026. The 7–30 November investor request window has closed; the price notice does not reopen it.',
+    category: 'Markets',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-07',
+    eventDate: '2026-12-08',
+    dateLabel: 'Premature-redemption date',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64144',
+    sourceLabel: 'RBI Press Release 2026-2027/1665: SGB 2021–22 Series III premature-redemption price notice',
+    sourceLocation: 'RBI press release dated 7 December 2026, paragraphs 1–2: tranche and issue date, 8 December premature-redemption date, ₹12,746 per-unit price and the three-business-day IBJA 999-purity gold-price basis.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416', label: 'RBI SGB premature-redemption calendar for October 2026–March 2027, row 25: 8 December due date and 7–30 November investor request window' },
+      { url: 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/SGBN12052021.pdf', label: 'Government of India SGB 2021–22 Series III issue notification dated 12 May 2021' }
+    ],
+    audience: 'Holders of SGB 2021–22 Series III, issued on 8 June 2021, who submitted a premature-redemption request for 8 December 2026 through a receiving office, NSDL, CDSL or RBI Retail Direct.',
+    facts: [
+      'RBI’s press release dated 7 December 2026 sets the premature-redemption price for SGB 2021–22 Series III due on 8 December 2026 at ₹12,746 per unit.',
+      'The announced price is based on the simple average of IBJA-published closing prices for 999-purity gold on the three preceding business days: 3, 4 and 7 December 2026. It applies to this tranche and redemption date only.',
+      'RBI’s 21 August 2026 calendar identifies SGB 2021–22 Series III as issued on 8 June 2021, with premature redemption due on 8 December 2026 and an investor request window from 7 to 30 November 2026. That request window has closed.',
+      'Premature redemption is permitted after the fifth year from issue on an interest-payment date. The 7 December price notice does not announce a fresh request window or reopen the calendar window that closed on 30 November.',
+      'The announced price does not confirm whether an individual request was accepted, the number of units accepted, the date funds will be credited or the tax treatment of a particular holding.'
+    ],
+    actions: [
+      'If you submitted a request within 7–30 November, match the Series III tranche and 8 June 2021 issue date on your holding record, retain the request acknowledgement and check the accepted unit count and redemption entry with the receiving office, NSDL, CDSL or RBI Retail Direct through which you hold the bond.',
+      'If no request was submitted by 30 November, do not treat the 7 December price announcement as reopening the request window.',
+      'Do not use ₹12,746 as a current market quote or as the redemption price for another SGB tranche; RBI’s figure is specific to SGB 2021–22 Series III for the 8 December 2026 date.'
+    ],
+    limits: 'Checked 8 December 2026. Announcement date: 7 December 2026. Premature-redemption date: 8 December 2026. RBI’s calendar request window was 7–30 November 2026 and is closed. ₹12,746 per unit applies only to SGB 2021–22 Series III for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote or a recommendation to redeem.'
+  },
+
+
+  {
     slug: 'nippon-overseas-existing-sip-stp-suspension-december-2026',
     title: 'Nippon India Mutual Fund to pause instalments under existing SIPs, STPs and IDCW Transfer Plans in three overseas funds from 11 December',
     summary: 'From close of business on 11 December 2026, instalments under existing SIPs, STPs and IDCW Transfer Plans will be temporarily suspended in Nippon India Japan Equity Fund, Taiwan Equity Fund and US Equity Opportunities Fund. Registrations remain active and are to be reactivated when the suspension is revoked.',
