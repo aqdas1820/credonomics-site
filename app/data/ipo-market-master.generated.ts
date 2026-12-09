@@ -4,7 +4,7 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-08T14:14:58.111Z",
+  "generatedAt": "2026-12-09T16:28:32.230Z",
   "recordCount": 9,
   "nseCount": 9,
   "bseCount": 0,
@@ -14,122 +14,6 @@ export const ipoMarketMasterMeta = {
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "integris-medtech-ltd-121a5d3",
-    "companyName": "Integris Medtech Limited",
-    "symbol": "INTEGRIS",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 450,
-      "priceBandHigh": 473,
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 1.4349514112076656,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active"
-    },
-    "sharesOffered": 13044572,
-    "sharesBid": 18718327,
-    "estimatedIssueValueCr": 617.01,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INTEGRIS&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
-  },
-  {
-    "slug": "shree-balajee-tapes-and-packaging-ltd-d5816f4",
-    "companyName": "Shree Balajee Tapes and Packaging Limited",
-    "symbol": "SBTAPES",
-    "marketSegment": "sme",
-    "status": "open",
-    "securityType": "SME",
-    "issue": {
-      "priceBandLow": 114,
-      "priceBandHigh": 114,
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 2.54,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active"
-    },
-    "sharesOffered": 1450800,
-    "sharesBid": 3691200,
-    "estimatedIssueValueCr": 16.54,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SBTAPES&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
-  },
-  {
-    "slug": "tmc-transformers-india-ltd-5f72eee",
-    "companyName": "TMC Transformers (India) Limited",
-    "symbol": "TMCINDIA",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 611,
-      "priceBandHigh": 642,
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 1.8492770952926976,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active"
-    },
-    "sharesOffered": 4969258,
-    "sharesBid": 9189535,
-    "estimatedIssueValueCr": 319.03,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TMCINDIA&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
-  },
-  {
-    "slug": "travelstack-tech-ltd-880c605",
-    "companyName": "Travelstack Tech Limited",
-    "symbol": "TRAVELPLUS",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 166,
-      "priceBandHigh": 175,
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 0.6008471831194888,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active"
-    },
-    "sharesOffered": 20826194,
-    "sharesBid": 12513360,
-    "estimatedIssueValueCr": 364.46,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRAVELPLUS&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
-  },
   {
     "slug": "gujarat-victory-forgings-ltd-8c689e3",
     "companyName": "Gujarat Victory Forgings Limited",
@@ -147,17 +31,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.7197891891891892,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
+      "total": 1.7892075675675676,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=GUJVICTORY&type=Active"
     },
     "sharesOffered": 12950000,
-    "sharesBid": 9321270,
+    "sharesBid": 23170238,
     "estimatedIssueValueCr": 196.84,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=GUJVICTORY&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
   },
   {
     "slug": "shreyas-fabtech-ltd-3bfa8a6",
@@ -176,17 +60,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 2.3,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
+      "total": 7.22,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SFABTECH&type=Active"
     },
     "sharesOffered": 4134000,
-    "sharesBid": 9504000,
+    "sharesBid": 29842000,
     "estimatedIssueValueCr": 28.94,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=SFABTECH&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
   },
   {
     "slug": "yogiraj-powertech-ltd-aaa4376",
@@ -205,17 +89,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.38,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
+      "total": 1.71,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=YOGIRAJ&type=Active"
     },
     "sharesOffered": 6510400,
-    "sharesBid": 2481600,
+    "sharesBid": 11129600,
     "estimatedIssueValueCr": 52.73,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=YOGIRAJ&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
   },
   {
     "slug": "mehta-hitech-industries-ltd-df35cdc",
@@ -234,17 +118,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.8890986439776655,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
+      "total": 3.910223344855092,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active"
     },
     "sharesOffered": 4513200,
-    "sharesBid": 4012680,
+    "sharesBid": 17647620,
     "estimatedIssueValueCr": 108.32,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
   },
   {
     "slug": "milestone-gears-ltd-b4f0d81",
@@ -263,16 +147,132 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.008531913203775098,
-      "updatedAt": "2026-12-08T14:14:58.111Z",
+      "total": 0.027569741379520892,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active"
     },
     "sharesOffered": 32345969,
-    "sharesBid": 275973,
+    "sharesBid": 891770,
     "estimatedIssueValueCr": 718.08,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active",
-    "fetchedAt": "2026-12-08T14:14:58.111Z"
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
+  },
+  {
+    "slug": "adani-enterprises-ltd-939732b",
+    "companyName": "Adani Enterprises Limited",
+    "symbol": "AELNCD4",
+    "marketSegment": "unknown",
+    "status": "open",
+    "securityType": "DEBT",
+    "issue": {
+      "priceBandLow": 1000,
+      "priceBandHigh": 1000,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-22",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.03,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=AELNCD4&type=Active"
+    },
+    "sharesOffered": 5000000,
+    "sharesBid": 142293,
+    "estimatedIssueValueCr": 500,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=AELNCD4&type=Active",
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
+  },
+  {
+    "slug": "aditya-creative-ornaments-ltd-6d2c935",
+    "companyName": "Aditya Creative Ornaments Limited",
+    "symbol": "ACOL",
+    "marketSegment": "sme",
+    "status": "open",
+    "securityType": "SME",
+    "issue": {
+      "priceBandLow": 101,
+      "priceBandHigh": 106,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.46,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ACOL&type=Active"
+    },
+    "sharesOffered": 4604400,
+    "sharesBid": 2127600,
+    "estimatedIssueValueCr": 48.81,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ACOL&type=Active",
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
+  },
+  {
+    "slug": "incred-holdings-ltd-5066498",
+    "companyName": "InCred Holdings Limited",
+    "symbol": "INCRDFIN",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 123,
+      "priceBandHigh": 130,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.4855264334227265,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INCRDFIN&type=Active"
+    },
+    "sharesOffered": 82101740,
+    "sharesBid": 39862565,
+    "estimatedIssueValueCr": 1067.32,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INCRDFIN&type=Active",
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
+  },
+  {
+    "slug": "veritas-finance-ltd-cb4353a",
+    "companyName": "Veritas Finance Limited",
+    "symbol": "VERITASFIN",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 333,
+      "priceBandHigh": 351,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.009557019676445603,
+      "updatedAt": "2026-12-09T16:28:32.230Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=VERITASFIN&type=Active"
+    },
+    "sharesOffered": 24443185,
+    "sharesBid": 233604,
+    "estimatedIssueValueCr": 857.96,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=VERITASFIN&type=Active",
+    "fetchedAt": "2026-12-09T16:28:32.230Z"
   }
 ]
