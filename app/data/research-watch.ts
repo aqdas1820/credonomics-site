@@ -3736,6 +3736,50 @@ export const researchWatch: WatchItem[] = [
 
 
 
+
+  {
+    slug: 'rbi-standardises-loan-interest-rate-disclosures-draft-december-2026',
+    title: 'RBI proposes standard loan-rate disclosures across nine categories of regulated lenders',
+    summary: 'RBI issued nine draft amendment directions on 8 December 2026 proposing clearer borrower-level fixed/floating rate details and comparable lender rate tables for individual and MSME loans. Public comments are invited through 29 December; the drafts state a proposed 1 April 2027 commencement if finalised.',
+    category: 'Banking',
+    checkedAt: '2026-12-09',
+    announcementDate: '2026-12-08',
+    eventDate: '2027-04-01',
+    dateLabel: 'Proposed commencement in draft directions, subject to finalisation',
+    statusLabel: 'Implementation date unconfirmed',
+    source: 'https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150',
+    sourceLabel: 'RBI Press Release 2026-2027/1672: draft amendment directions for disclosure of interest rates on loans',
+    sourceLocation: 'RBI press release dated 8 December 2026 lists nine draft amendment directions and sets 29 December 2026 as the public-comment deadline. The linked draft texts specify proposed 1 April 2027 commencement and borrower-facing disclosures.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5245', label: 'Draft amendment directions for Commercial Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5246', label: 'Draft amendment directions for Small Finance Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5247', label: 'Draft amendment directions for Local Area Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5248', label: 'Draft amendment directions for Regional Rural Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5249', label: 'Draft amendment directions for Urban Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5250', label: 'Draft amendment directions for Rural Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5251', label: 'Draft amendment directions for Non-Banking Financial Companies' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5252', label: 'Draft amendment directions for All India Financial Institutions' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5253', label: 'Draft amendment directions for Housing Finance Companies' }
+    ],
+    audience: 'People comparing or taking loans from commercial banks, small finance banks, local area banks, regional rural banks, urban or rural co-operative banks, NBFCs, All India Financial Institutions and housing finance companies; especially individual and MSME borrowers. Payments banks are not listed among the nine draft amendment categories.',
+    facts: [
+      'RBI announced the nine draft amendment directions on 8 December 2026 and invited comments from regulated entities, members of the public and other stakeholders through 29 December 2026. Feedback may be submitted through the corresponding Connect 2 Regulate entry or by email to mcsdorfeedback@rbi.org.in, using the subject format specified in the press release.',
+      'The drafts propose that a fixed-rate borrower be told the applicable interest rate in the sanction or loan-approval letter and the Key Facts Statement (KFS) or MITC, as applicable. For a floating-rate loan, the proposed disclosure includes the benchmark, reset frequency and spread used to determine the borrower’s rate.',
+      'The proposed borrower-facing rate table covers loans offered to individuals, including microfinance loans, and MSMEs. The format separates fixed, floating and hybrid rate types and asks for current minimum and maximum interest rates, maximum APR where applicable, previous-quarter minimum and maximum rates, weighted-average interest rate and weighted-average APR.',
+      'The proposed table also includes a link to product information such as eligibility, tenor, documents, application forms, service charges, fees and other loan-related charges. The drafts say the information should be displayed on the lender’s website and mobile application, if available, promptly updated when it changes, and suitably made available on digital lending apps operated by the lender or its Lending Service Provider.',
+      'For microfinance loans, the drafts also propose that lenders furnish previous-quarter minimum, maximum and weighted-average rates to their relevant self-regulatory organisations and industry associations, which would publish member-level information.',
+      'The nine draft amendment categories are Commercial Banks, Small Finance Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, Rural Co-operative Banks, NBFCs, All India Financial Institutions and Housing Finance Companies. Each category has a separate RBI draft document; the commercial-bank draft excludes the separately covered SFBs, RRBs and LABs.',
+      'The draft documents state 1 April 2027 as their proposed commencement date. Because these are consultation drafts, that date and the proposed requirements are not yet final operative rules. The final directions may change after consultation.'
+    ],
+    actions: [
+      'When comparing a loan now, continue to compare the lender’s actual written offer, sanction letter, KFS/MITC, APR, fees and reset terms; do not assume the draft tables are already mandatory.',
+      'For a floating-rate offer, check the benchmark, spread and reset frequency in the documents provided for your specific loan. Ask the lender to explain any item that is missing or unclear.',
+      'If you wish to comment on the proposals, use the corresponding official Connect 2 Regulate entry or the email route and subject format in RBI’s 8 December press release before 29 December 2026.',
+      'After final directions are issued, compare the final scope and effective date with the draft rather than assuming every proposal survived unchanged.'
+    ],
+    limits: 'Announcement date: 8 December 2026. Independent verification date: 9 December 2026. Public-comment deadline: 29 December 2026. The draft texts state 1 April 2027 as the proposed commencement date, but the proposals are not final or currently effective; final wording, scope and implementation may change after consultation. The nine listed categories do not include Payments Banks. The proposed rate table is not a guarantee that a borrower will receive the minimum advertised rate, and a lender’s minimum rate alone is not a sufficient basis for comparing total loan cost. APR and fees should be assessed for the specific product and borrower. No change to existing loan contracts, eligibility, pricing or current CredoNomics card/loan rankings is inferred.'
+  },
+
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
