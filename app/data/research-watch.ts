@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-08'
+export const WATCH_CHECKED_AT = '2026-12-10'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,48 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-loan-rate-disclosure-draft-december-2026',
+    title: 'RBI proposes comparable loan-rate disclosures across lenders: comments close 29 December',
+    summary: 'RBI’s 8 December draft proposes a common public format showing current minimum and maximum rates, APR where applicable, and previous-quarter weighted-average rates across individual and MSME loan categories. It is a proposal, not a rule currently in force; comments close 29 December 2026 and the draft directions state a proposed 1 April 2027 commencement.',
+    category: 'Banking',
+    checkedAt: '2026-12-10',
+    publishedAt: '2026-12-10',
+    announcementDate: '2026-12-08',
+    eventDate: '2027-04-01',
+    dateLabel: 'Proposed commencement if finalised',
+    statusLabel: 'Implementation date unconfirmed',
+    source: 'https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150',
+    sourceLabel: 'RBI Press Release 2026-2027/1672: draft amendment directions on disclosure of interest rates on loans',
+    sourceLocation: 'RBI press release dated 8 December 2026, paragraphs 1–3: scope, nine draft directions, public-comment deadline and proposed commencement stated in the linked drafts.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5245', label: 'Draft directions for Commercial Banks: sanction-letter and KFS/MITC disclosures, public rate tables and microfinance rate reporting' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5246', label: 'Draft directions for Small Finance Banks: proposed borrower disclosures and loan-rate tables' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5247', label: 'Draft directions for Local Area Banks: proposed loan-rate disclosures' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5248', label: 'Draft directions for Regional Rural Banks: proposed borrower disclosures and loan-rate tables' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5252', label: 'Draft directions for All India Financial Institutions: proposed loan-rate disclosure format' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5249', label: 'Draft directions for Urban Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5250', label: 'Draft directions for Rural Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5251', label: 'Draft directions for Non-Banking Financial Companies' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5253', label: 'Draft directions for Housing Finance Companies' }
+    ],
+    audience: 'Individuals and MSMEs comparing loans from RBI-regulated banks and other covered lenders, including applicants considering housing, vehicle, education, personal, gold-backed, property-backed, agricultural and business credit. The nine draft instruments cover commercial banks, small finance banks, local area banks, regional rural banks, urban and rural co-operative banks, NBFCs, All India Financial Institutions and housing finance companies.',
+    facts: [
+      'RBI announced the consultation on 8 December 2026. The press release lists nine draft amendment directions covering the regulated-entity categories named above. This is a consultation package, not a final direction currently in force.',
+      'The inspected Commercial Bank and Small Finance Bank drafts propose that sanction or loan-approval letters and the applicable Key Facts Statement (KFS) or Most Important Terms and Conditions (MITC) explicitly state the rate for fixed-rate loans. For floating-rate loans, they propose disclosure of the benchmark, reset frequency and spread.',
+      'Those drafts also propose a standard website and mobile-app table for loans to individuals, including microfinance, and MSMEs. The format separates current minimum and maximum rates from the previous quarter’s minimum, maximum and weighted-average rates, and includes APR fields where applicable and links to product information.',
+      'The inspected Commercial Bank and Small Finance Bank drafts state a proposed commencement of 1 April 2027. The RBI press release says public comments on the nine drafts may be submitted by regulated entities, members of the public and other stakeholders on or before 29 December 2026.',
+      'The RBI release identifies the full nine-instrument package. The detailed clauses vary by regulated-entity category; do not assume that a clause or table layout in one category’s draft is word-for-word identical in every other draft.'
+    ],
+    actions: [
+      'When comparing a loan now, continue to rely on the lender’s currently applicable sanction letter, KFS/MITC, fee schedule and repayment terms. Do not treat the draft disclosure table as an already-live borrower entitlement or assume that any lender has implemented it.',
+      'For a floating-rate offer, check the benchmark, spread and reset frequency in the documents actually supplied to you; compare APR and fees as well as the headline rate.',
+      'If you wish to comment on the proposals, use the corresponding draft entry under RBI Connect 2 Regulate or email mcsdorfeedback@rbi.org.in by 29 December 2026. The email subject must identify the full name of the relevant draft directions and regulated-entity type.',
+      'Recheck the final RBI directions before 1 April 2027. The drafts may be revised after consultation, and the proposed commencement should not be treated as confirmed implementation until final directions are issued.'
+    ],
+    limits: 'Announcement date: 8 December 2026. Checked: 10 December 2026. Public-comment deadline: 29 December 2026. The drafts state a proposed commencement of 1 April 2027, subject to finalisation. This is not an effective change to loan pricing, eligibility, APR limits, approval standards or existing loan contracts. The detailed wording differs across regulated-entity categories; the summary of sanction-letter/KFS and public-table proposals is grounded in the inspected Commercial Bank and Small Finance Bank drafts and should not be read as a verbatim statement of every one of the nine instruments. No lender-specific rate, savings amount or individual borrower outcome is inferred.'
+  },
+
   {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
