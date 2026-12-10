@@ -35,14 +35,14 @@ export type AutoCardCatalogRecord = {
 }
 
 export const autoCardCatalogMeta = {
-  "generatedAt": "2026-12-07T11:41:02.855Z",
+  "generatedAt": "2026-12-10T16:56:06.628Z",
   "sourceCount": 14,
   "successfulSources": 11,
   "failedSources": 3,
   "recordCount": 239,
   "failedIssuers": [
-    "SBI Card",
     "YES BANK",
+    "IndusInd Bank",
     "American Express India"
   ],
   "note": "Automatically extracted from official issuer catalogue/product pages. Verify source before acting."
@@ -55,7 +55,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK PRIVILEGE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -96,7 +96,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Neo Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -146,7 +146,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank My Zone Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -190,7 +190,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 799,
     "joiningFee": 799,
@@ -231,7 +231,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "FLIPKART AXIS BANK Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -275,7 +275,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank REWARDS Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -316,7 +316,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HORIZON Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -359,7 +359,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo Axis Bank Premium Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -400,7 +400,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "INDIANOIL AXIS BANK Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -453,7 +453,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Select Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -491,7 +491,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Scapia Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -549,7 +549,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK MAGNUS Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 12500,
     "joiningFee": 12500,
@@ -592,7 +592,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank ACE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 499,
     "joiningFee": 499,
@@ -663,7 +663,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank RuPay Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -710,7 +710,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Google Pay Flex Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -761,7 +761,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Reserve Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 50000,
     "joiningFee": 50000,
@@ -800,7 +800,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank MY Zone Easy Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -849,7 +849,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Airtel Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -904,7 +904,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Cashback Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -966,7 +966,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Easy Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1019,7 +1019,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Privilege Easy Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 1500,
     "joiningFee": 1500,
@@ -1058,7 +1058,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Atlas Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -1098,7 +1098,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank AURA Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "annualFee": 749,
     "joiningFee": 749,
@@ -1136,7 +1136,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Axis Bank Premium Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -1190,7 +1190,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Pride Platinum Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 250,
     "joiningFee": 0,
@@ -1231,7 +1231,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Pride Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 0,
@@ -1278,7 +1278,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Flipkart Axis Bank Super Elite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1333,7 +1333,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SpiceJet Axis Bank Voyage Black Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 2000,
     "joiningFee": 2000,
@@ -1371,7 +1371,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Samsung Axis Bank Infinite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -1419,7 +1419,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Fibe Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1473,7 +1473,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Shoppers Stop Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1514,7 +1514,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SpiceJet Axis Bank Voyage Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 750,
     "joiningFee": 750,
@@ -1556,7 +1556,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Samsung Axis Bank Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1605,7 +1605,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Miles and More Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 3500,
     "joiningFee": 3500,
@@ -1649,7 +1649,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Freecharge Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 250,
     "joiningFee": 250,
@@ -1689,7 +1689,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Freecharge Plus Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 350,
@@ -1748,7 +1748,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1802,7 +1802,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank Platinum Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1855,7 +1855,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK VISTARA SIGNATURE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -1894,7 +1894,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK VISTARA Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 1500,
     "joiningFee": 1500,
@@ -1932,7 +1932,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Kwik Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1984,7 +1984,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Vistara Infinite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 10000,
     "joiningFee": 10000,
@@ -2024,7 +2024,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK SUPERMONEY RuPay Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 0,
@@ -2067,7 +2067,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card application made easy",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2099,7 +2099,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Choose your Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2126,12 +2126,474 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "detectedPercentages": []
   },
   {
+    "id": "fd3df975da8290",
+    "issuer": "SBI Card",
+    "name": "CASHBACK SBI Card",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxCashbackRate": 5,
+    "shoppingRate": 5,
+    "categories": [
+      "cashback",
+      "shopping"
+    ],
+    "categoryScores": {
+      "cashback": 56,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 39,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "5% cashback on online spends",
+      "1% cashback on offline spends",
+      "Card Cashback will be auto-credited to your SBI Card account within two days of your next statement generation"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 5,
+        "context": "CASHBACK SBI Card 5% cashback on online spends 1% cashback on offline spends Card Cashback will be auto-credited to your SBI Card"
+      },
+      {
+        "value": 1,
+        "context": "CASHBACK SBI Card 5% cashback on online spends 1% cashback on offline spends Card Cashback will be auto-credited to your SBI Card account within two days of yo"
+      }
+    ]
+  },
+  {
+    "id": "2409acbc0dbdc7",
+    "issuer": "SBI Card",
+    "name": "IndiGo SBI Card",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "travelRate": 3,
+    "categories": [
+      "travel",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 45,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "2500 Indigo Bluchip as Welcome Benefit",
+      "2 % earning on Hotel/Lodging and Travel MCCs"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 3,
+        "context": "SBI Card 2500 Indigo Bluchip as Welcome Benefit 2500 Indigo Bluchip as Renewal Benefit 3% earning on IndiGo spends 2 % earning on Hotel/Lodging and Travel MCCs Apply Now"
+      },
+      {
+        "value": 2,
+        "context": "p as Welcome Benefit 2500 Indigo Bluchip as Renewal Benefit 3% earning on IndiGo spends 2 % earning on Hotel/Lodging and Travel MCCs Apply Now"
+      }
+    ]
+  },
+  {
+    "id": "1d24e8b6dfa51e",
+    "issuer": "SBI Card",
+    "name": "SimplyCLICK SBI Card",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 499,
+    "renewalFee": 499,
+    "categories": [
+      "shopping",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 16,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 22,
+      "low-fee": 25.68,
+      "co-branded": 36
+    },
+    "detectedBenefits": [
+      "Get Amazon.in gift card worth Rs. 500* on payment of Annual Fee of Rs. 499 +taxes.",
+      "5X Reward Points on online spends",
+      "10X Reward Points on online spends with exclusive partners"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "dba9cd41a061e1",
+    "issuer": "SBI Card",
+    "name": "SBI Card Miles Elite",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 100000,
+    "renewalFee": 100000,
+    "categories": [
+      "travel",
+      "premium"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 32,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 24,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "SBI Card Miles Elite",
+      "Welcome Gift of 5,000 Travel Credits on annual fee payment of & Rs.1Lakh spends",
+      "Earn 6 Travel Credits for every Rs. 200 spent on travel",
+      "Earn 20,000 Bonus Travel Credits on annual spends of Rs. 12 Lakh",
+      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "0f69713d3ccecf",
+    "issuer": "SBI Card",
+    "name": "SBI Card ELITE",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 6000,
+    "renewalFee": 6000,
+    "categories": [
+      "premium",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 24,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 32
+    },
+    "detectedBenefits": [
+      "Welcome e-Gift Voucher worth Rs.5,000 from any of the following brands: Yatra.com, Hush Puppies/Bata, Marks and Spencer, Pantaloons ,and Shoppers Stop on annual fee payment.",
+      "Earn upto 50,000 Bonus Reward Points worth Rs. 12,500/year"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "adf7a3b1bd4d77",
+    "issuer": "SBI Card",
+    "name": "SBI Card PRIME",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 11000,
+    "renewalFee": 11000,
+    "loungeVisits": 1,
+    "categories": [
+      "travel",
+      "lounge",
+      "premium",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 9.5,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 12,
+      "premium": 21,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 32
+    },
+    "detectedBenefits": [
+      "Welcome e-Gift Voucher worth Rs.3,000 from any of the following brands: Yatra.com, Hush Puppies/Bata, Marks and Spencer, Pantaloons ,and Shoppers Stop on annual fee payment.",
+      "10 Reward Points per Rs. 100 spent on Dining, Groceries, Departmental stores and Movies",
+      "Complimentary International and Domestic Airport Lounge access"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "5ac19aaa25be7f",
+    "issuer": "SBI Card",
+    "name": "PhonePe SBI Card SELECT BLACK",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 1499,
+    "renewalFee": 1499,
+    "feeWaiverSpend": 300000,
+    "categories": [
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 36
+    },
+    "detectedBenefits": [
+      "10 Reward Points per Rs. 100 spent on PhonePe spends",
+      "5 Reward Points per Rs. 100 spent on online spends"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "75c000b5bcff1e",
+    "issuer": "SBI Card",
+    "name": "PhonePe SBI Card PURPLE",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 36
+    },
+    "detectedBenefits": [
+      "Earn 3 Reward Points for every Rs. 100 spends on eligible PhonePe and Pincode app",
+      "Earn 2 Reward Points per Rs. 100 on eligible online spends"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "64c384ddcc70a6",
+    "issuer": "SBI Card",
+    "name": "SimplySAVE SBI Card",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 100000,
+    "joiningFee": 499,
+    "renewalFee": 100000,
+    "feeWaiverSpend": 100000,
+    "fuelRate": 1,
+    "surchargeWaiverRate": 1,
+    "groceryRate": 1,
+    "categories": [
+      "fuel",
+      "grocery",
+      "premium",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 27,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 13,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 20,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 32
+    },
+    "detectedBenefits": [
+      "2,000 Bonus Reward Points*on spends of Rs.2,000 T&C apply Valid only on Payment of Joining Fees of Rs. 499 + Applicable taxes",
+      "Enjoy 10 Reward Points per Rs.150 spent on Dining, Movies, Departmental Stores and Grocery Spends",
+      "Annual fees reversal on spends of Rs. 1,00,000 and above",
+      "1% fuel surcharge waiver across all petrol pumps"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 1,
+        "context": "mental Stores and Grocery Spends Annual fees reversal on spends of Rs. 1,00,000 and above 1% fuel surcharge waiver across all petrol pumps Apply Now"
+      }
+    ]
+  },
+  {
+    "id": "22fe0903b27b79",
+    "issuer": "SBI Card",
+    "name": "SBI Card MILES PRIME",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 60000,
+    "renewalFee": 60000,
+    "categories": [
+      "travel",
+      "premium"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 32,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 20,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "SBI Card MILES PRIME",
+      "Welcome Gift of 3,000 Travel Credits on annual fee payment of & Rs.60,000 spends",
+      "Earn 4 Travel Credits for every Rs. 200 spent on travel",
+      "Earn 10,000 Bonus Travel Credits on annual spends of Rs. 8 Lakh",
+      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "bfc3f407e83567",
+    "issuer": "SBI Card",
+    "name": "SBI Card MILES",
+    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "annualFee": 30000,
+    "renewalFee": 30000,
+    "categories": [
+      "travel",
+      "premium"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 32,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 20,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "Welcome Gift of 1,500 Travel Credits on annual fee payment of & Rs.30,000 spends",
+      "Earn 2 Travel Credits for every Rs. 200 spent on travel",
+      "Earn 5,000 Bonus Travel Credits on annual spends of Rs. 5 Lakh",
+      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
+    ],
+    "detectedPercentages": []
+  },
+  {
     "id": "3f1d61949e9de0",
     "issuer": "HDFC Bank",
     "name": "Business Credit Cards",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -2163,7 +2625,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Types of Credit Cards",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "fuel",
@@ -2199,7 +2661,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2231,7 +2693,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tata Neu Plus Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2265,7 +2727,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe HDFC Bank Ultimo Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2297,7 +2759,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe HDFC Bank Uno Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2329,7 +2791,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Marriott Bonvoy HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2361,7 +2823,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tata Neu Infinity HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2395,7 +2857,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Shoppers Stop Black HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2429,7 +2891,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Shoppers Stop HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2463,7 +2925,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy Ornge HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2497,7 +2959,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy BLCK HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2531,7 +2993,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HDFC Bank UPI RuPay Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "upi"
@@ -2565,7 +3027,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2599,7 +3061,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Platinum Plus Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "fuel"
@@ -2633,7 +3095,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Visa Signature Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "loungeVisits": 1,
     "categories": [
@@ -2668,7 +3130,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Diners ClubMiles Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -2702,7 +3164,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Diners Club Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -2737,7 +3199,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Signature Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -2772,7 +3234,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Platinum Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -2807,7 +3269,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Pine Labs HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -2841,7 +3303,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Regalia Activ HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -2875,7 +3337,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Get the best Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/sapphiro-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 3500,
     "joiningFee": 6500,
@@ -2957,7 +3419,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Find the ideal Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/compare-cards",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3002,7 +3464,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Pre-Approved Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/pre-approved-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -3052,7 +3514,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Personal Loan Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/personal-loan-on-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3110,7 +3572,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Rewards",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/credit-card-services/rewards",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3155,7 +3617,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Experience Program",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/experience",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxRewardRate": 25,
     "travelRate": 6,
@@ -3251,7 +3713,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Alumni Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "low-fee",
@@ -3288,7 +3750,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Types of Credit Cards in India",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -3332,7 +3794,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card fees and interest rates",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "low-fee",
@@ -3381,7 +3843,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tips for secure Credit Card usage",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "beginner",
@@ -3414,7 +3876,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Cards: Dos and Don'ts",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "beginner",
@@ -3447,7 +3909,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I use my ICICI Bank Credit Card for international transactions?",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "forex"
@@ -3479,7 +3941,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I get a Loan on an ICICI Bank Credit Card?",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/personal-loan-on-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3537,7 +3999,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Advantage Blue Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3569,7 +4031,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Ascent Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3601,7 +4063,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Advantage Black Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3633,7 +4095,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Essential Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3665,7 +4127,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Sapphiro Business Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3697,7 +4159,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Coral Business Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3729,7 +4191,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Titanium Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3761,7 +4223,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Purchase Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3793,7 +4255,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "All IDFC FIRST Bank Credit Cards now come with Zero Forex Markup",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "forex"
@@ -3827,7 +4289,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "A Credit Card for Everyone",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -3864,7 +4326,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Explore our range of credit cards",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "premium",
@@ -3898,7 +4360,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Quantum+ Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/quantum-plus-credit-card?utm_source=website&utm_medium=PDPQuantum+&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 6.5,
     "maxRewardRate": 1,
@@ -4000,7 +4462,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo IDFC Dual Cards",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/indigo-credit-card?utm_source=website&utm_medium=PDPIndigoIDFCFIRST&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 4999,
     "joiningFee": 4999,
@@ -4105,7 +4567,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Micro Enterprise Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/micro-enterprise-credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 0,
@@ -4210,7 +4672,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Get 100% guaranteed approval with an FD backed credit card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/quantum-plus-credit-card?utm_source=website&utm_medium=PDPQuantum+&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 6.5,
     "maxRewardRate": 1,
@@ -4312,7 +4774,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Add-On Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/add-on-credit-card?utm_source=website&utm_medium=PDPAddonCC&utm_campaign=ApplyNow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 199,
     "renewalFee": 199,
@@ -4413,7 +4875,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "All our credit cards are UPI-ready",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/rupay-credit-card/steps-to-activate?utm_source=website&utm_medium=PDPAOCCUPIR&utm_campaign=ActivateUPI",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "maxRewardRate": 1,
@@ -4511,7 +4973,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Apply for a credit card online",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "beginner",
@@ -4544,7 +5006,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card fees and charges",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/mitc?utm_source=website&utm_medium=PDPCCFC&utm_campaign=CheckNow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "maxRewardRate": 1,
@@ -4642,7 +5104,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Learn about Credit Card in Detail",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/first-select-vs-first-wealth-credit-card-comparison",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "feeWaiverSpend": 20000,
     "maxCashbackRate": 25,
@@ -4745,7 +5207,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "FIRST Select vs. FIRST Wealth - Which credit card suits your financial planning?",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/first-select-vs-first-wealth-credit-card-comparison",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "feeWaiverSpend": 20000,
     "maxCashbackRate": 25,
@@ -4848,7 +5310,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Metal credit cards: Redefining luxury for sophisticated minimalists",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/luxury-lifestyle-why-metal-credit-card-are-worth-the-hype",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 8,
     "joiningFee": 5999,
@@ -4952,7 +5414,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Compare Credit Card Fees & Benefits",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -4986,7 +5448,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Things to keep in mind when applying for a credit card online",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "low-fee",
@@ -5021,7 +5483,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Are there any EMI conversion charges on my IDFC FIRST Bank Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5053,7 +5515,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I apply for an add-on card?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/add-on-credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 199,
     "renewalFee": 199,
@@ -5154,7 +5616,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I pay my Credit Card bill online via NEFT?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "shopping"
@@ -5186,7 +5648,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I use my Credit Card for international transactions?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/wow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 750,
@@ -5290,7 +5752,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I withdraw cash using my Credit Card?",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/key-factors-for-credit-card-cash-withdrawal",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5322,7 +5784,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "I already have an IDFC FIRST Bank Credit Card. Can I apply for another one?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -5354,7 +5816,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Platinum Maxima Plus Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 2.8,
     "maxRewardRate": 2.8,
@@ -5414,7 +5876,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Icon Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/icon-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 6,
     "maxRewardRate": 6,
@@ -5480,7 +5942,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Cookies Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "feeWaiverSpend": 5000,
     "maxCashbackRate": 10,
@@ -5559,7 +6021,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Get your Lifetime Free Kotak League Credit Card",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "lifetime-free"
@@ -5591,7 +6053,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Types of Credit Cards in India Offered by Kotak Mahindra Bank",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/get-movie-credit-cards.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 750,
     "joiningFee": 0,
@@ -5701,7 +6163,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Key features and benefits of Kotak bank Credit Card",
     "sourceUrl": "https://www.kotak.com/en/stories-in-focus/cards/credit-cards/what-is-a-credit-card-what-are-the-credit-card-benefits.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -5751,7 +6213,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Interest Rates & Charges",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/credit-card-services/credit-card-payments.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -5799,7 +6261,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Things to Know Before Applying for a Credit Card",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/credit-card-services/credit-card-payments.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -5847,7 +6309,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Presenting AU Credit Cards, A World of Limitless Possibilities.",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5879,7 +6341,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Zenith+ Credit Card",
     "sourceUrl": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "fuelRate": 1,
     "surchargeWaiverRate": 1,
@@ -5954,7 +6416,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Ananta Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/ananta-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 2000,
     "joiningFee": 2000,
@@ -6058,7 +6520,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Laksya Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -6164,7 +6626,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tejas Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 500,
     "joiningFee": 500,
@@ -6270,7 +6732,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Prathama Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 100,
     "joiningFee": 100,
@@ -6353,7 +6815,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIT Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 5,
     "fuelRate": 1,
@@ -6436,7 +6898,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "CA Metal Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 25,
     "maxRewardRate": 25,
@@ -6515,7 +6977,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AU CS Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 25,
     "maxRewardRate": 25,
@@ -6613,7 +7075,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Vetta Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "feeWaiverSpend": 90,
     "maxCashbackRate": 1,
@@ -6702,7 +7164,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Spont Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 299,
     "renewalFee": 299,
@@ -6782,7 +7244,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "NOMO Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "joiningFee": 199,
     "fuelRate": 1,
@@ -6860,7 +7322,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Traverse Credit Card for NRIs",
     "sourceUrl": "https://www.au.bank.in/premium-banking/credit-cards/traverse-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "annualFee": 6,
     "renewalFee": 6,
@@ -6936,7 +7398,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "CheQ AU Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/cheq-au-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "maxRewardRate": 12,
     "diningRate": 12,
@@ -6984,7 +7446,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Paytm AU Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxRewardRate": 5,
     "travelRate": 5,
@@ -7034,7 +7496,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Altura Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -7070,7 +7532,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Corporate Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/commercial-credit-cards/corporate-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -7109,7 +7571,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Cashback Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/commercial-credit-cards/business-cashback-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "loungeVisits": 1,
@@ -7154,7 +7616,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Go through the Credit Card MITC or Key Fact Statement for details of applicable fees and charges.",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -7186,7 +7648,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any Annual fees applicable on my Credit Card?",
     "sourceUrl": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "low-fee",
@@ -7222,7 +7684,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any charge applicable for doing International transaction on Credit Card?",
     "sourceUrl": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "medium",
     "categories": [
       "forex",
@@ -7257,7 +7719,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Do I get Cashback or Reward Points for transactions done on my Add-on card?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "cashback"
@@ -7292,7 +7754,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "I have not received my monthly Credit Card statement, what can I do?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -7324,7 +7786,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any exception to the kind of FDs that can be used to apply for an FD based Credit Card?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "beginner"
@@ -7356,7 +7818,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AU Royale Business Debit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7388,7 +7850,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Visa Business Gold Debit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7420,7 +7882,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Cards",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7442,6 +7904,1593 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "beginner": 0,
       "low-fee": 0,
       "co-branded": 0
+    },
+    "detectedBenefits": [],
+    "detectedPercentages": []
+  },
+  {
+    "id": "5d00c108af5330",
+    "issuer": "HSBC India",
+    "name": "Credit cards features",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/apple-pay/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 12,
+      "fuel": 8,
+      "travel": 16,
+      "shopping": 24,
+      "grocery": 0,
+      "dining": 8,
+      "utilities": 8,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 0,
+      "premium": 32,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "When you use your HSBC credit card with Apple Pay, you'll earn the benefits and rewards you love – just like you would with your physical card."
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "f42a3121977402",
+    "issuer": "HSBC India",
+    "name": "Find the right card for you",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/compare/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 16,
+      "fuel": 8,
+      "travel": 36,
+      "shopping": 28,
+      "grocery": 0,
+      "dining": 16,
+      "utilities": 8,
+      "upi": 24,
+      "forex": 8,
+      "lounge": 0,
+      "premium": 28,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 12,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "Compare interest rates, benefits and rewards. Credit is subject to status, affordability and applicable terms and conditions."
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "fd74e5783bfa4a",
+    "issuer": "HSBC India",
+    "name": "HSBC Taj Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/taj/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 110000,
+    "joiningFee": 110000,
+    "renewalFee": 110000,
+    "maxRewardRate": 20,
+    "diningRate": 30,
+    "travelRate": 25,
+    "loungeVisits": 99,
+    "loungeUnlimited": true,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 8,
+      "fuel": 12,
+      "travel": 399.5,
+      "shopping": 32,
+      "grocery": 0,
+      "dining": 302,
+      "utilities": 12,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 73,
+      "premium": 89,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 0,
+      "co-branded": 48
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "Unlock a curated collection of benefits at Taj, SeleQtions, Gateway and Vivanta hotels across the globe. Enjoy exquisite stays, gourmet dining, exclusive access, bespoke experiences and much more."
+    ],
+    "detectedPercentages": [
+      {
+        "value": 25,
+        "context": "n extraordinary experience. Enjoy unlimited room upgrades to the next level Get exclusive 25% savings on the Best Available Rate at Taj Hotels and other participating IHCL hotels Get four vouchers for se"
+      },
+      {
+        "value": 25,
+        "context": "ng IHCL hotels Get four vouchers for set meals for two at participating restaurants Enjoy 25% savings on food and beverages and Qmin deliveries Get 30% off, up to INR 1,500, when you book a table with Ea"
+      },
+      {
+        "value": 30,
+        "context": "participating restaurants Enjoy 25% savings on food and beverages and Qmin deliveries Get 30% off, up to INR 1,500, when you book a table with EazyDiner. T&Cs apply (PDF) Pure indulgence Whether you're"
+      },
+      {
+        "value": 15,
+        "context": "elax before you fly with unlimited airport lounge access globally. T&Cs apply (PDF) Save 15% on duty-free with AdaniOne mobile app (once per month; min order INR7,500; max discount INR3,000). T&Cs apply"
+      },
+      {
+        "value": 20,
+        "context": "international chauffer-driven airport transfers in a year. T&Cs apply (PDF) Enjoy up to 20% off up to INR20,000 on business class travel when you book with MakeMyTrip. T&Cs apply (PDF) Save 20%, up to"
+      },
+      {
+        "value": 20,
+        "context": "INR20,000 on business class travel when you book with MakeMyTrip. T&Cs apply (PDF) Save 20%, up to INR10,000, on domestic and international flights with Yatra. T&Cs apply (PDF) Rare rewards Earn rewar"
+      },
+      {
+        "value": 19,
+        "context": "xisting Apple product purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Save up to 19% on EMI purchases Get up to 19% off on EMI Apple purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Get"
+      },
+      {
+        "value": 19,
+        "context": "via the HSBC Unicorn portal. T&Cs apply (PDF) Save up to 19% on EMI purchases Get up to 19% off on EMI Apple purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Get 33X Points at Dyson Earn 50 Poi"
+      },
+      {
+        "value": 20,
+        "context": "ints at Dyson Earn 50 Points per INR100 on direct Dyson purchases. T&Cs apply (PDF) Save 20% at Reliance Brand outlets Get up to INR10,000 off when you spend INR35,000 or more. T&Cs apply (PDF) VISA In"
+      },
+      {
+        "value": 50,
+        "context": "how (max discount per ticket INR 1,000 each, valid twice a month) T&Cs apply (PDF) . Save 50% at Starbucks Get up to INR 150 off your order, 4 times a month. T&Cs apply (PDF) . More exclusive offers View"
+      }
+    ]
+  },
+  {
+    "id": "fc875af6b7d9aa",
+    "issuer": "HSBC India",
+    "name": "HSBC TravelOne Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/travelone/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 4999,
+    "joiningFee": 4999,
+    "renewalFee": 4999,
+    "shoppingRate": 15,
+    "diningRate": 10,
+    "travelRate": 50,
+    "loungeVisits": 4,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 12,
+      "fuel": 8,
+      "travel": 468,
+      "shopping": 153,
+      "grocery": 0,
+      "dining": 126,
+      "utilities": 8,
+      "upi": 16,
+      "forex": 16,
+      "lounge": 36,
+      "premium": 68,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 0,
+      "co-branded": 72
+    },
+    "detectedBenefits": [
+      "HSBC TravelOne Credit Card | Travel Credit Card - HSBC IN",
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 15,
+        "context": "ints to Air Miles 1 to 1 in the app Find out how to redeem instantly Travel in style Save 15% on domestic and international holiday Bookings at Yatra, EaseMyTrip, PayTM Travel and ClearTrip Save up to 20"
+      },
+      {
+        "value": 20,
+        "context": "nternational holiday Bookings at Yatra, EaseMyTrip, PayTM Travel and ClearTrip Save up to 20% at select duty free stores in India Save when booking your getaway at StayVista Enjoy Mastercard World Platfo"
+      },
+      {
+        "value": 15,
+        "context": "unts, hands-free shopping, sale events and reserved parking. Register [@bicester-village] 15% off flights and hotel bookings with Yatra Save on international and domestic flights and hotels when you book"
+      },
+      {
+        "value": 15,
+        "context": "ou book through the Yatra app or website. Use promo code: HSBCTRAVEL1. T&Cs apply (PDF) . 15% off international and domestic flights with EaseMyTrip Save on international and domestic flights and hotels"
+      },
+      {
+        "value": 15,
+        "context": "book through the EaseMyTrip app or website. Use promo code: EMTHSBCT1. T&Cs apply (PDF) . 15% off international and domestic flights with Paytm Save on international and domestic flights when you book th"
+      },
+      {
+        "value": 15,
+        "context": "you book through the Paytm app or website. Use promo code: HSBCTRAVEL. T&Cs apply (PDF) . 15% off international and domestic flights with Cleartrip Save on international and domestic flights when you boo"
+      },
+      {
+        "value": 10,
+        "context": "h the ClearTrip app or website. Use promo code: CTHSBCTRAVELONE. T&Cs apply (PDF) . Up to 10% off on dining with EazyDiner Get unparalleled dining offers with 10% off your bill (up to INR1,000) with Eazy"
+      },
+      {
+        "value": 10,
+        "context": "apply (PDF) . Up to 10% off on dining with EazyDiner Get unparalleled dining offers with 10% off your bill (up to INR1,000) with EazyDiner. T&Cs apply (PDF) . 10% off international and domestic flights"
+      },
+      {
+        "value": 10,
+        "context": "dining offers with 10% off your bill (up to INR1,000) with EazyDiner. T&Cs apply (PDF) . 10% off international and domestic flights and hotels with ixigo Save on flights and hotels when you book through"
+      },
+      {
+        "value": 11,
+        "context": "romo code IXHSBCD for domestic bookings and IXHSBCN for international. T&Cs apply (PDF) . 11% off hotel bookings with StayVista Stay for less when you make a hotel booking through the StayVista website ("
+      }
+    ]
+  },
+  {
+    "id": "366fa47d1f8465",
+    "issuer": "HSBC India",
+    "name": "HSBC Live+ Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 999,
+    "joiningFee": 999,
+    "renewalFee": 999,
+    "feeWaiverSpend": 200000,
+    "maxCashbackRate": 10,
+    "maxRewardRate": 10,
+    "fuelRate": 10,
+    "shoppingRate": 10,
+    "groceryRate": 10,
+    "diningRate": 20,
+    "utilityRate": 10,
+    "travelRate": 50,
+    "forexMarkup": 1.99,
+    "loungeVisits": 1,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "grocery",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 96,
+      "fuel": 106,
+      "travel": 419.5,
+      "shopping": 118,
+      "grocery": 106,
+      "dining": 228,
+      "utilities": 124,
+      "upi": 20,
+      "forex": 43.08,
+      "lounge": 28,
+      "premium": 69,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 21.35,
+      "co-branded": 60
+    },
+    "detectedBenefits": [
+      "Cashback Credit Card | HSBC Live+ - HSBC IN",
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 10,
+        "context": "on all the things you love. More categories, more privileges, more ways to get rewarded. 10% accelerated cashback, up to INR1,200 a month, on all dining, food delivery, grocery, shopping[@live-plus-cash"
+      },
+      {
+        "value": 1.5,
+        "context": "elivery, grocery, shopping[@live-plus-cashback-category-clarification] and utility spends 1.5% unlimited cashback on most other spends[@liveplus-unlimited-cashback-exclusions] Joining fee and annual fee J"
+      },
+      {
+        "value": 10,
+        "context": "when you apply online, verify yourself by video and receive your card. T&Cs apply . Get 10% cashback and more Dine Get 10% cashback on dining and food delivery, and exclusive restaurant benefits with T"
+      },
+      {
+        "value": 10,
+        "context": "yourself by video and receive your card. T&Cs apply . Get 10% cashback and more Dine Get 10% cashback on dining and food delivery, and exclusive restaurant benefits with The Live+ Reserve. Shop Enjoy 10"
+      },
+      {
+        "value": 10,
+        "context": "g and food delivery, and exclusive restaurant benefits with The Live+ Reserve. Shop Enjoy 10% cashback on groceries, shopping[@live-plus-cashback-category-clarification] and utility spends, plus 1.5% unl"
+      },
+      {
+        "value": 1.5,
+        "context": "groceries, shopping[@live-plus-cashback-category-clarification] and utility spends, plus 1.5% unlimited cashback[@liveplus-unlimited-cashback-exclusions] at other retailers. Travel Enjoy 2 domestic and 1"
+      },
+      {
+        "value": 1.99,
+        "context": "omplimentary airport lounge visits[@airport-lounge-live-plus], and lower forex mark up of 1.99% on international transactions. Lifestyle Unlock exclusive hotel offers, travel assistance and bespoke lifesty"
+      },
+      {
+        "value": 20,
+        "context": "1 international airport lounge visits each year, plus a complimentary 1GB Global eSIM and 20% off for top-ups.[@airport-lounge-live-plus] Know more (PDF) Save more while you travel internationally with"
+      },
+      {
+        "value": 1.99,
+        "context": "port-lounge-live-plus] Know more (PDF) Save more while you travel internationally with a 1.99% forex mark-up fee[@international-cashback-change] Enjoy a complimentary 3rd night for every 2 consecutive pai"
+      },
+      {
+        "value": 50,
+        "context": "complimentary 3rd night for every 2 consecutive paid nights, or stay for 2 nights and get 50% off the 2nd night with ITC Hotels.[@visa-infinite-subject-to-change] Know more Save up to 35% on standard ra"
+      }
+    ]
+  },
+  {
+    "id": "8745a0f6e36003",
+    "issuer": "HSBC India",
+    "name": "HSBC Premier Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/premier/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 20000,
+    "joiningFee": 12000,
+    "renewalFee": 20000,
+    "fuelRate": 1,
+    "surchargeWaiverRate": 1,
+    "shoppingRate": 10,
+    "diningRate": 30,
+    "travelRate": 35,
+    "loungeVisits": 99,
+    "loungeUnlimited": true,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 12,
+      "fuel": 39,
+      "travel": 473.5,
+      "shopping": 102,
+      "grocery": 0,
+      "dining": 294,
+      "utilities": 8,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 61,
+      "premium": 77,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "From travel to gourmet dining to lifestyle privileges, your HSBC Premier Credit Card offers a range of exclusive benefits."
+    ],
+    "detectedPercentages": [
+      {
+        "value": 1,
+        "context": "n be used on shopping, dining, entertainment and airline miles. Fuel surcharge waiver Get 1% fuel surcharge waiver at all fuel stations across India on transactions from INR400 to INR4,000​​​​​​​[@fuel-"
+      },
+      {
+        "value": 0.99,
+        "context": "port lounge access for cardholders, plus 8 international guest visits[@lounge-list] Get a 0.99% foreign exchange markup, anywhere and any time globally – no conditions apply. Relax with international trave"
+      },
+      {
+        "value": 20,
+        "context": "ance covering lost luggage, delays, travel documents and much more. Know more Save up to 20% on hotel bookings with Agoda. Know more Get one night free when you book an eligible stay at participating h"
+      },
+      {
+        "value": 30,
+        "context": "ith buy one, get one offers at BookMyShow. Know more Get unparalleled dining offers with 30% off your bill (up to INR1,500) with EazyDiner. T&Cs apply (PDF) Enjoy VIP guest experiences, eVIP pass disco"
+      },
+      {
+        "value": 10,
+        "context": "ier Credit Card also gives you: Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
+      },
+      {
+        "value": 15,
+        "context": "onthly Instalments (EMIs) such as Balance Transfer on EMI, Cash-on-EMI, or Loan-on-Phone. 15% off eSIM purchases with Airalo Enjoy exclusive discounts on all Airalo eSIM purchases and top-ups. Use promo"
+      },
+      {
+        "value": 35,
+        "context": "l Airalo eSIM purchases and top-ups. Use promo code: MASTERCARD15. Know More . Save up to 35% on standard rates with Avis Car Rentals Get complimentary enrollment to Avis Preferred and up to 35% off car"
+      },
+      {
+        "value": 35,
+        "context": "dard rates with Avis Car Rentals Get complimentary enrollment to Avis Preferred and up to 35% off car rentals. Know More . Luxury hotel & resorts programme Get complimentary upgrades, early check-in and"
+      }
+    ]
+  },
+  {
+    "id": "f2dd79a02aa4ab",
+    "issuer": "HSBC India",
+    "name": "HSBC Visa Platinum Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 0,
+    "joiningFee": 0,
+    "renewalFee": 0,
+    "feeWaiverSpend": 10000,
+    "maxCashbackRate": 15,
+    "shoppingRate": 10,
+    "diningRate": 10,
+    "travelRate": 15,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "lifetime-free",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 136,
+      "fuel": 16,
+      "travel": 197,
+      "shopping": 118,
+      "grocery": 0,
+      "dining": 114,
+      "utilities": 8,
+      "upi": 20,
+      "forex": 8,
+      "lounge": 0,
+      "premium": 40,
+      "business": 35,
+      "lifetime-free": 55,
+      "beginner": 57,
+      "low-fee": 46,
+      "co-branded": 76
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "The credit card that brings you the best of the best with exciting rewards and exclusive privileges."
+    ],
+    "detectedPercentages": [
+      {
+        "value": 15,
+        "context": "ight seat selections twice a year on domestic flights booked with MakeMyTrip. T&Cs apply 15% cashback added to your MakeMyTrip Wallet in 'My Cash' for hotel stays in India when you book with MakeMyTrip"
+      },
+      {
+        "value": 10,
+        "context": "num Credit Card also comes with Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
+      }
+    ]
+  },
+  {
+    "id": "2894404edb1902",
+    "issuer": "HSBC India",
+    "name": "HSBC RuPay Platinum Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-platinum-credit-card/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "maxCashbackRate": 5,
+    "shoppingRate": 10,
+    "diningRate": 10,
+    "utilityRate": 5,
+    "travelRate": 12,
+    "upiRate": 0,
+    "foreignRewardRate": 5,
+    "forexMarkup": 0,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 56,
+      "fuel": 20,
+      "travel": 140,
+      "shopping": 114,
+      "grocery": 0,
+      "dining": 114,
+      "utilities": 62,
+      "upi": 36,
+      "forex": 90,
+      "lounge": 0,
+      "premium": 32,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 12,
+      "co-branded": 76
+    },
+    "detectedBenefits": [
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment",
+      "Enjoy exciting rewards, exclusive perks and effortless payments with UPI."
+    ],
+    "detectedPercentages": [
+      {
+        "value": 10,
+        "context": "ay Get even more from your card Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
+      },
+      {
+        "value": 5,
+        "context": "es on the big screen for less with buy-one-get-one cinema tickets. T&Cs apply (PDF) . Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31"
+      },
+      {
+        "value": 5,
+        "context": "r less with buy-one-get-one cinema tickets. T&Cs apply (PDF) . Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs app"
+      },
+      {
+        "value": 10,
+        "context": "of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more ."
+      },
+      {
+        "value": 10,
+        "context": "NR150). Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo"
+      },
+      {
+        "value": 15,
+        "context": "et a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max"
+      },
+      {
+        "value": 15,
+        "context": "oducts across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max saving INR300). Know more . Enjoy disc"
+      },
+      {
+        "value": 12,
+        "context": "and hotel bookings made through Cleartrip. Ends 31 December 2026. T&Cs apply (PDF) . Get 12% off at Tata CLiQ Fashion Enjoy an instant 12% discount on orders of INR3,000 and over at Tata CLiQ Fasion. Kn"
+      },
+      {
+        "value": 12,
+        "context": "ds 31 December 2026. T&Cs apply (PDF) . Get 12% off at Tata CLiQ Fashion Enjoy an instant 12% discount on orders of INR3,000 and over at Tata CLiQ Fasion. Know more . Get INR1,000 off at Reliance Digital"
+      },
+      {
+        "value": 5,
+        "context": "of INR20,000 or more at Reliance Digital. Know more . Save on international spends Enjoy 5% cashback, up to INR15,000 per calendar month, 0% forex mark-up and 0% dynamic currency conversion charges on"
+      }
+    ]
+  },
+  {
+    "id": "00805fd0a2471e",
+    "issuer": "HSBC India",
+    "name": "HSBC RuPay Cashback Credit Card",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 499,
+    "joiningFee": 499,
+    "renewalFee": 499,
+    "feeWaiverSpend": 200000,
+    "maxCashbackRate": 10,
+    "shoppingRate": 10,
+    "groceryRate": 10,
+    "diningRate": 10,
+    "utilityRate": 5,
+    "travelRate": 10,
+    "upiRate": 12,
+    "foreignRewardRate": 5,
+    "forexMarkup": 0,
+    "loungeVisits": 10,
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "grocery",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 96,
+      "fuel": 8,
+      "travel": 129,
+      "shopping": 110,
+      "grocery": 94,
+      "dining": 110,
+      "utilities": 62,
+      "upi": 156,
+      "forex": 102,
+      "lounge": 52,
+      "premium": 42,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 57,
+      "low-fee": 29.68,
+      "co-branded": 76
+    },
+    "detectedBenefits": [
+      "RuPay Credit Card UPI | Apply Online - HSBC IN",
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 0,
+        "context": "your RuPay credit card. T&Cs apply (PDF) . Choose our RuPay Cashback Credit Card to enjoy 0% forex mark-up Save when you spend abroad, with 0% FX mark-up on your transactions until 31 January 2027. T&Cs"
+      },
+      {
+        "value": 0,
+        "context": "our RuPay Cashback Credit Card to enjoy 0% forex mark-up Save when you spend abroad, with 0% FX mark-up on your transactions until 31 January 2027. T&Cs apply (PDF) . UPI integration Link your credit ca"
+      },
+      {
+        "value": 10,
+        "context": "ey to make money Earn up to INR400 on your spending every month, in store and online. Get 10% cashback on dining, food delivery and grocery spending Plus earn 1% cashback on all other eligible spends[@un"
+      },
+      {
+        "value": 1,
+        "context": "tore and online. Get 10% cashback on dining, food delivery and grocery spending Plus earn 1% cashback on all other eligible spends[@unlimited-cashback-exclusions] Make instant UPI payments Enjoy quick,"
+      },
+      {
+        "value": 5,
+        "context": "or account number with IFSC code Discover HSBC SimplyPay Get even more from your card Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31"
+      },
+      {
+        "value": 5,
+        "context": "IFSC code Discover HSBC SimplyPay Get even more from your card Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs app"
+      },
+      {
+        "value": 10,
+        "context": "nd hotel bookings made through Cleartrip. Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more ."
+      },
+      {
+        "value": 10,
+        "context": "artrip. Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo"
+      },
+      {
+        "value": 15,
+        "context": "et a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max"
+      },
+      {
+        "value": 15,
+        "context": "oducts across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max saving INR300). Know more . Enjoy disc"
+      }
+    ]
+  },
+  {
+    "id": "7be14794fa1896",
+    "issuer": "HSBC India",
+    "name": "Credit card rewards",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/rewards/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "cashback",
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 8,
+      "fuel": 8,
+      "travel": 40,
+      "shopping": 28,
+      "grocery": 0,
+      "dining": 16,
+      "utilities": 8,
+      "upi": 20,
+      "forex": 8,
+      "lounge": 0,
+      "premium": 28,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 35,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Rewards on Credit Cards | Redeem Reward Points - HSBC IN",
+      "Foreign Exchange Rates",
+      "TravelOne Credit Card",
+      "HSBC Wealth Shopping Cart",
+      "Dining and Entertainment"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "f40ee9527309c5",
+    "issuer": "HSBC India",
+    "name": "Ultimate guide to cashback credit cards",
+    "sourceUrl": "https://www.hsbc.co.in/credit-cards/",
+    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "cashback"
+    ],
+    "categoryScores": {
+      "cashback": 8,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "Ultimate guide to cashback credit cards",
+      "See how making purchases on your credit card can earn you cashback as a percentage of your spending."
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "b3ec9c953c21c4",
+    "issuer": "Standard Chartered India",
+    "name": "Discover endless benefits & privileges with our range of Credit Cards",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "feeWaiverSpend": 4,
+    "loungeVisits": 1,
+    "categories": [
+      "fuel",
+      "lounge"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 8,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 8,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "Earn 4X rewards on all retail spends* + bonus 4X rewards*. No Joining Fee, Free lounge access, Fuel Surcharge waiver and many more."
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "b182c861316471",
+    "issuer": "Standard Chartered India",
+    "name": "Rewards Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "loungeVisits": 1,
+    "categories": [
+      "lounge",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 8,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Get Free Enjoy 4X Lounge access*",
+      "rewards on all retail spends* + bonus 4X rewards* on monthly spends* over INR 20,000. 1 per calendar quarter"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "492155a57b54bf",
+    "issuer": "Standard Chartered India",
+    "name": "Standard Chartered EaseMyTrip Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxRewardRate": 20,
+    "travelRate": 20,
+    "loungeVisits": 2,
+    "categories": [
+      "travel",
+      "lounge",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 163,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 12,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [],
+    "detectedPercentages": [
+      {
+        "value": 20,
+        "context": "Standard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for"
+      },
+      {
+        "value": 10,
+        "context": "Standard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 s"
+      },
+      {
+        "value": 20,
+        "context": "tandard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 spent at standalone hotel an"
+      },
+      {
+        "value": 10,
+        "context": "eMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 spent at standalone hotel and airline websites/ap"
+      }
+    ]
+  },
+  {
+    "id": "afe28fc04460b5",
+    "issuer": "Standard Chartered India",
+    "name": "Smart Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxCashbackRate": 2,
+    "shoppingRate": 2,
+    "categories": [
+      "cashback",
+      "shopping",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 24,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 18,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [],
+    "detectedPercentages": [
+      {
+        "value": 2,
+        "context": "Smart Credit Card Get EMI Maximize your 2%* Cashback Conversion Credit Card benefits on all online spends and 1%* Cashback on all* other spends. convert"
+      },
+      {
+        "value": 1,
+        "context": "t EMI Maximize your 2%* Cashback Conversion Credit Card benefits on all online spends and 1%* Cashback on all* other spends. convert your eligible transactions into a 3-month EMI and enjoy a special int"
+      },
+      {
+        "value": 0.99,
+        "context": "onvert your eligible transactions into a 3-month EMI and enjoy a special interest rate of 0.99% per month with no processing fee. with an extended 90-day interest free period after issuance* by paying only"
+      }
+    ]
+  },
+  {
+    "id": "2d0959e8140b33",
+    "issuer": "Standard Chartered India",
+    "name": "Ultimate Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxCashbackRate": 5,
+    "maxRewardRate": 5,
+    "loungeVisits": 1,
+    "categories": [
+      "cashback",
+      "travel",
+      "shopping",
+      "lounge",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 44,
+      "fuel": 0,
+      "travel": 9.5,
+      "shopping": 35,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 12,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Earn Get Four 5 Reward* points 5% cashback* Complimentary for every INR 150 spent. Each reward point is worth INR 1 on all duty free spends complimentary domestic airport lounge access per quarter"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 5,
+        "context": "Ultimate Credit Card Earn Get Four 5 Reward* points 5% cashback* Complimentary for every INR 150 spent. Each reward point is worth INR 1 on all duty free spends com"
+      }
+    ]
+  },
+  {
+    "id": "7ea3888555d2eb",
+    "issuer": "Standard Chartered India",
+    "name": "Platinum Rewards Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 44
+    },
+    "detectedBenefits": [
+      "Platinum Rewards Card",
+      "Earn Earn Earn 5x 5x 1 reward points per INR 150 spent at fine-dining outlets. reward points per INR 150 spent on fuel reward point per INR 150 spent on all other transactions"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "97006da922bdf4",
+    "issuer": "Standard Chartered India",
+    "name": "Super Value Titanium Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxCashbackRate": 5,
+    "maxRewardRate": 5,
+    "fuelRate": 5,
+    "utilityRate": 5,
+    "categories": [
+      "cashback",
+      "fuel",
+      "shopping",
+      "utilities"
+    ],
+    "categoryScores": {
+      "cashback": 44,
+      "fuel": 49,
+      "travel": 0,
+      "shopping": 35,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 54,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "Enjoy 5%* cashback on fuel, telephone & utility bills & 1 reward point per ₹150 on all other spends"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 5,
+        "context": "Super Value Titanium Credit Card Enjoy 5%* cashback on fuel, telephone & utility bills & 1 reward point per ₹150 on all other spends Know More"
+      }
+    ]
+  },
+  {
+    "id": "18fd321ba2beac",
+    "issuer": "Standard Chartered India",
+    "name": "Manhattan Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "maxCashbackRate": 5,
+    "maxRewardRate": 5,
+    "groceryRate": 5,
+    "categories": [
+      "cashback",
+      "shopping",
+      "grocery"
+    ],
+    "categoryScores": {
+      "cashback": 44,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 35,
+      "grocery": 49,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [
+      "Earn double benefits with both 5%* cashback at supermarkets and 3x rewards for every other purchase."
+    ],
+    "detectedPercentages": [
+      {
+        "value": 5,
+        "context": "Manhattan Credit Card Earn double benefits with both 5%* cashback at supermarkets and 3x rewards for every other purchase. Know More"
+      }
+    ]
+  },
+  {
+    "id": "ba115cf511cd49",
+    "issuer": "Standard Chartered India",
+    "name": "DigiSmart Credit Card",
+    "sourceUrl": "https://www.sc.com/in/credit-cards/",
+    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "shopping"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 8,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [],
+    "detectedPercentages": []
+  },
+  {
+    "id": "edf2dc7c5ec006",
+    "issuer": "Federal Bank",
+    "name": "Smart choices start here. Choose the Credit Card that fits you best",
+    "sourceUrl": "https://www.federal.bank.in/celesta-credit-card",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "high",
+    "annualFee": 3000,
+    "joiningFee": 3000,
+    "renewalFee": 3000,
+    "fuelRate": 1,
+    "surchargeWaiverRate": 1,
+    "forexMarkup": 2,
+    "loungeVisits": 600,
+    "categories": [
+      "fuel",
+      "travel",
+      "shopping",
+      "dining",
+      "utilities",
+      "upi",
+      "forex",
+      "lounge",
+      "premium",
+      "business",
+      "beginner",
+      "low-fee",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 47,
+      "travel": 952,
+      "shopping": 32,
+      "grocery": 0,
+      "dining": 16,
+      "utilities": 12,
+      "upi": 20,
+      "forex": 103,
+      "lounge": 76,
+      "premium": 44,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 47,
+      "low-fee": 16,
+      "co-branded": 64
+    },
+    "detectedBenefits": [
+      "Send Money to India in Foreign Currency",
+      "Experience a World of Privileges with exclusive rewards.",
+      "Accelerated 10X Reward Points on Eligible Transactions",
+      "Accelerated 10x reward points:&nbsp; 10X Rewards on First Transaction Within 10 Days of card issuance.",
+      "3X Reward Points on Travel & International Spends"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 1,
+        "context": "Buy 1 Get 1 Movie Tickets upto ₹100 \" data-modal-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maxim"
+      },
+      {
+        "value": 1,
+        "context": "al-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maximum transaction of ₹5000. Waiver capped at ₹150"
+      },
+      {
+        "value": 2,
+        "context": "0. Waiver capped at ₹150/month * \" data-modal-gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit="
+      },
+      {
+        "value": 2,
+        "context": "gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit=\"Got it\">View More Benefits & Features Welcom"
+      },
+      {
+        "value": 1,
+        "context": "Buy 1 Get 1 Movie Tickets upto ₹100 \" data-modal-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maxim"
+      },
+      {
+        "value": 1,
+        "context": "al-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maximum transaction of ₹5000. Waiver capped at ₹150"
+      },
+      {
+        "value": 2,
+        "context": "0. Waiver capped at ₹150/month * \" data-modal-gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit="
+      },
+      {
+        "value": 2,
+        "context": "gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit=\"Got it\">View More Fees & Charges % Annual Pe"
+      },
+      {
+        "value": 1.99,
+        "context": "\">View More Fees & Charges % Annual Percentage Rate linked with AMB in operative account 1.99% - 3.75% Annual percentage rate linked with AMB in operative account 1.99% p.m (23.88% p.a) - 3.75% p.m (45.0"
+      },
+      {
+        "value": 3.75,
+        "context": "ore Fees & Charges % Annual Percentage Rate linked with AMB in operative account 1.99% - 3.75% Annual percentage rate linked with AMB in operative account 1.99% p.m (23.88% p.a) - 3.75% p.m (45.00% p.a)"
+      }
+    ]
+  },
+  {
+    "id": "7dda9eb35e663b",
+    "issuer": "Federal Bank",
+    "name": "Instant Digital Card",
+    "sourceUrl": "https://www.federal.bank.in/credit-cards",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "business"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 0
+    },
+    "detectedBenefits": [],
+    "detectedPercentages": []
+  },
+  {
+    "id": "1a5732d72979c9",
+    "issuer": "Federal Bank",
+    "name": "Credit Card Bill payment",
+    "sourceUrl": "https://www.federal.bank.in/credit-card-payment-options",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "travel",
+      "shopping",
+      "utilities",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 8,
+      "shopping": 16,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 12,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 0,
+      "premium": 12,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 47,
+      "low-fee": 0,
+      "co-branded": 52
+    },
+    "detectedBenefits": [
+      "Send Money to India in Foreign Currency",
+      "UPI Enabled RuPay Credit Card"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "6f8ccc94e2c901",
+    "issuer": "Federal Bank",
+    "name": "Credit card EMI calculator",
+    "sourceUrl": "https://www.federal.bank.in/credit-card-emi-calculator",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "travel",
+      "shopping",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 8,
+      "shopping": 20,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 0,
+      "premium": 12,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 47,
+      "low-fee": 0,
+      "co-branded": 48
+    },
+    "detectedBenefits": [
+      "Send Money to India in Foreign Currency",
+      "6. Supports Smart Shopping Decisions",
+      "UPI Enabled RuPay Credit Card"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 25,
+        "context": "lculator CREDIT CARD EMI CALCULATOR Transaction Amount (Max 1 Crore) Interest Rate (Max 25%) Loan Term (Months) 3 Months 6 Months 9 Months 12 Months 18 Months 24 Months Calculate --> Please Ent"
+      }
+    ]
+  },
+  {
+    "id": "ae8bd50ce758f4",
+    "issuer": "Federal Bank",
+    "name": "All About Federal Bank Credit Card",
+    "sourceUrl": "https://www.federal.bank.in/credit-card-balance-transfer",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "travel",
+      "shopping",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 8,
+      "shopping": 16,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 16,
+      "forex": 12,
+      "lounge": 0,
+      "premium": 12,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 47,
+      "low-fee": 0,
+      "co-branded": 48
+    },
+    "detectedBenefits": [
+      "Send Money to India in Foreign Currency",
+      "UPI Enabled RuPay Credit Card"
+    ],
+    "detectedPercentages": [
+      {
+        "value": 0.83,
+        "context": "at higher interest with other credit cards to a Federal Bank Credit Card at lower rate of 0.83% per month. Zero Processing Fees. Quick & hassle-free processing. Easy repayments with tenures of 3 & 6 Months"
+      },
+      {
+        "value": 0.83,
+        "context": "the bank subject to bank's policy. Rates & Charges Nil Processing Fees Interest rates at 0.83% pm.(9.99% p.a) FAQs 1. What is a balance transfer facility? It is a facility which allows you to transfer yo"
+      },
+      {
+        "value": 9.99,
+        "context": "ubject to bank's policy. Rates & Charges Nil Processing Fees Interest rates at 0.83% pm.(9.99% p.a) FAQs 1. What is a balance transfer facility? It is a facility which allows you to transfer your existin"
+      },
+      {
+        "value": 0.83,
+        "context": "ce at higher interest with other credit card to Federal Bank Credit card at lower rate of 0.83% pm. 2.Why should I opt for Balance Transfer facility with Federal Bank Credit Card? Lowest rate of interest."
+      }
+    ]
+  },
+  {
+    "id": "ac54ebed35dd8a",
+    "issuer": "Federal Bank",
+    "name": "Documents Required for Credit Card",
+    "sourceUrl": "https://www.federal.bank.in/how-to-use-credit-cards-wisely",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "medium",
+    "categories": [
+      "travel",
+      "shopping",
+      "upi",
+      "forex",
+      "premium",
+      "business",
+      "beginner",
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 12,
+      "shopping": 20,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 8,
+      "forex": 12,
+      "lounge": 0,
+      "premium": 24,
+      "business": 35,
+      "lifetime-free": 0,
+      "beginner": 51,
+      "low-fee": 0,
+      "co-branded": 48
+    },
+    "detectedBenefits": [
+      "Send Money to India in Foreign Currency"
+    ],
+    "detectedPercentages": []
+  },
+  {
+    "id": "bae660527267f4",
+    "issuer": "Federal Bank",
+    "name": "Best Credit Card Experience So Far",
+    "sourceUrl": "https://www.federal.bank.in/credit-cards",
+    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
+    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "confidence": "low",
+    "categories": [
+      "co-branded"
+    ],
+    "categoryScores": {
+      "cashback": 0,
+      "fuel": 0,
+      "travel": 0,
+      "shopping": 0,
+      "grocery": 0,
+      "dining": 0,
+      "utilities": 0,
+      "upi": 0,
+      "forex": 0,
+      "lounge": 0,
+      "premium": 0,
+      "business": 0,
+      "lifetime-free": 0,
+      "beginner": 0,
+      "low-fee": 0,
+      "co-branded": 32
     },
     "detectedBenefits": [],
     "detectedPercentages": []
@@ -10008,2055 +12057,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "Yes, you can use a Credit Card for UPI payments, as per the card’s policies.",
       "The IndusInd Bank Platinum RuPay Credit Card allows you to transact via UPI and earn reward points on those transactions as well!",
       "Simply open your UPI-enabled app, add the IndusInd Bank Platinum RuPay Credit Card, and set up the PIN. All UPI transactions done using the Card will reflect in your credit card statement."
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "5d00c108af5330",
-    "issuer": "HSBC India",
-    "name": "Credit cards features",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/apple-pay/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 12,
-      "fuel": 8,
-      "travel": 16,
-      "shopping": 24,
-      "grocery": 0,
-      "dining": 8,
-      "utilities": 8,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 0,
-      "premium": 32,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "When you use your HSBC credit card with Apple Pay, you'll earn the benefits and rewards you love – just like you would with your physical card."
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "f42a3121977402",
-    "issuer": "HSBC India",
-    "name": "Find the right card for you",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/compare/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 16,
-      "fuel": 8,
-      "travel": 36,
-      "shopping": 28,
-      "grocery": 0,
-      "dining": 16,
-      "utilities": 8,
-      "upi": 24,
-      "forex": 8,
-      "lounge": 0,
-      "premium": 28,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 12,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "Compare interest rates, benefits and rewards. Credit is subject to status, affordability and applicable terms and conditions."
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "fd74e5783bfa4a",
-    "issuer": "HSBC India",
-    "name": "HSBC Taj Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/taj/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 110000,
-    "joiningFee": 110000,
-    "renewalFee": 110000,
-    "maxRewardRate": 20,
-    "diningRate": 30,
-    "travelRate": 25,
-    "loungeVisits": 99,
-    "loungeUnlimited": true,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 8,
-      "fuel": 12,
-      "travel": 399.5,
-      "shopping": 32,
-      "grocery": 0,
-      "dining": 302,
-      "utilities": 12,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 73,
-      "premium": 89,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 0,
-      "co-branded": 48
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "Unlock a curated collection of benefits at Taj, SeleQtions, Gateway and Vivanta hotels across the globe. Enjoy exquisite stays, gourmet dining, exclusive access, bespoke experiences and much more."
-    ],
-    "detectedPercentages": [
-      {
-        "value": 25,
-        "context": "n extraordinary experience. Enjoy unlimited room upgrades to the next level Get exclusive 25% savings on the Best Available Rate at Taj Hotels and other participating IHCL hotels Get four vouchers for se"
-      },
-      {
-        "value": 25,
-        "context": "ng IHCL hotels Get four vouchers for set meals for two at participating restaurants Enjoy 25% savings on food and beverages and Qmin deliveries Get 30% off, up to INR 1,500, when you book a table with Ea"
-      },
-      {
-        "value": 30,
-        "context": "participating restaurants Enjoy 25% savings on food and beverages and Qmin deliveries Get 30% off, up to INR 1,500, when you book a table with EazyDiner. T&Cs apply (PDF) Pure indulgence Whether you're"
-      },
-      {
-        "value": 15,
-        "context": "elax before you fly with unlimited airport lounge access globally. T&Cs apply (PDF) Save 15% on duty-free with AdaniOne mobile app (once per month; min order INR7,500; max discount INR3,000). T&Cs apply"
-      },
-      {
-        "value": 20,
-        "context": "international chauffer-driven airport transfers in a year. T&Cs apply (PDF) Enjoy up to 20% off up to INR20,000 on business class travel when you book with MakeMyTrip. T&Cs apply (PDF) Save 20%, up to"
-      },
-      {
-        "value": 20,
-        "context": "INR20,000 on business class travel when you book with MakeMyTrip. T&Cs apply (PDF) Save 20%, up to INR10,000, on domestic and international flights with Yatra. T&Cs apply (PDF) Rare rewards Earn rewar"
-      },
-      {
-        "value": 19,
-        "context": "xisting Apple product purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Save up to 19% on EMI purchases Get up to 19% off on EMI Apple purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Get"
-      },
-      {
-        "value": 19,
-        "context": "via the HSBC Unicorn portal. T&Cs apply (PDF) Save up to 19% on EMI purchases Get up to 19% off on EMI Apple purchases via the HSBC Unicorn portal. T&Cs apply (PDF) Get 33X Points at Dyson Earn 50 Poi"
-      },
-      {
-        "value": 20,
-        "context": "ints at Dyson Earn 50 Points per INR100 on direct Dyson purchases. T&Cs apply (PDF) Save 20% at Reliance Brand outlets Get up to INR10,000 off when you spend INR35,000 or more. T&Cs apply (PDF) VISA In"
-      },
-      {
-        "value": 50,
-        "context": "how (max discount per ticket INR 1,000 each, valid twice a month) T&Cs apply (PDF) . Save 50% at Starbucks Get up to INR 150 off your order, 4 times a month. T&Cs apply (PDF) . More exclusive offers View"
-      }
-    ]
-  },
-  {
-    "id": "fc875af6b7d9aa",
-    "issuer": "HSBC India",
-    "name": "HSBC TravelOne Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/travelone/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 4999,
-    "joiningFee": 4999,
-    "renewalFee": 4999,
-    "shoppingRate": 15,
-    "diningRate": 10,
-    "travelRate": 50,
-    "loungeVisits": 4,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 12,
-      "fuel": 8,
-      "travel": 468,
-      "shopping": 153,
-      "grocery": 0,
-      "dining": 126,
-      "utilities": 8,
-      "upi": 16,
-      "forex": 16,
-      "lounge": 36,
-      "premium": 68,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 0,
-      "co-branded": 72
-    },
-    "detectedBenefits": [
-      "HSBC TravelOne Credit Card | Travel Credit Card - HSBC IN",
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 15,
-        "context": "ints to Air Miles 1 to 1 in the app Find out how to redeem instantly Travel in style Save 15% on domestic and international holiday Bookings at Yatra, EaseMyTrip, PayTM Travel and ClearTrip Save up to 20"
-      },
-      {
-        "value": 20,
-        "context": "nternational holiday Bookings at Yatra, EaseMyTrip, PayTM Travel and ClearTrip Save up to 20% at select duty free stores in India Save when booking your getaway at StayVista Enjoy Mastercard World Platfo"
-      },
-      {
-        "value": 15,
-        "context": "unts, hands-free shopping, sale events and reserved parking. Register [@bicester-village] 15% off flights and hotel bookings with Yatra Save on international and domestic flights and hotels when you book"
-      },
-      {
-        "value": 15,
-        "context": "ou book through the Yatra app or website. Use promo code: HSBCTRAVEL1. T&Cs apply (PDF) . 15% off international and domestic flights with EaseMyTrip Save on international and domestic flights and hotels"
-      },
-      {
-        "value": 15,
-        "context": "book through the EaseMyTrip app or website. Use promo code: EMTHSBCT1. T&Cs apply (PDF) . 15% off international and domestic flights with Paytm Save on international and domestic flights when you book th"
-      },
-      {
-        "value": 15,
-        "context": "you book through the Paytm app or website. Use promo code: HSBCTRAVEL. T&Cs apply (PDF) . 15% off international and domestic flights with Cleartrip Save on international and domestic flights when you boo"
-      },
-      {
-        "value": 10,
-        "context": "h the ClearTrip app or website. Use promo code: CTHSBCTRAVELONE. T&Cs apply (PDF) . Up to 10% off on dining with EazyDiner Get unparalleled dining offers with 10% off your bill (up to INR1,000) with Eazy"
-      },
-      {
-        "value": 10,
-        "context": "apply (PDF) . Up to 10% off on dining with EazyDiner Get unparalleled dining offers with 10% off your bill (up to INR1,000) with EazyDiner. T&Cs apply (PDF) . 10% off international and domestic flights"
-      },
-      {
-        "value": 10,
-        "context": "dining offers with 10% off your bill (up to INR1,000) with EazyDiner. T&Cs apply (PDF) . 10% off international and domestic flights and hotels with ixigo Save on flights and hotels when you book through"
-      },
-      {
-        "value": 11,
-        "context": "romo code IXHSBCD for domestic bookings and IXHSBCN for international. T&Cs apply (PDF) . 11% off hotel bookings with StayVista Stay for less when you make a hotel booking through the StayVista website ("
-      }
-    ]
-  },
-  {
-    "id": "366fa47d1f8465",
-    "issuer": "HSBC India",
-    "name": "HSBC Live+ Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 999,
-    "joiningFee": 999,
-    "renewalFee": 999,
-    "feeWaiverSpend": 200000,
-    "maxCashbackRate": 10,
-    "maxRewardRate": 10,
-    "fuelRate": 10,
-    "shoppingRate": 10,
-    "groceryRate": 10,
-    "diningRate": 20,
-    "utilityRate": 10,
-    "travelRate": 50,
-    "forexMarkup": 1.99,
-    "loungeVisits": 1,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "grocery",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 96,
-      "fuel": 106,
-      "travel": 419.5,
-      "shopping": 118,
-      "grocery": 106,
-      "dining": 228,
-      "utilities": 124,
-      "upi": 20,
-      "forex": 43.08,
-      "lounge": 28,
-      "premium": 69,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 21.35,
-      "co-branded": 60
-    },
-    "detectedBenefits": [
-      "Cashback Credit Card | HSBC Live+ - HSBC IN",
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 10,
-        "context": "on all the things you love. More categories, more privileges, more ways to get rewarded. 10% accelerated cashback, up to INR1,200 a month, on all dining, food delivery, grocery, shopping[@live-plus-cash"
-      },
-      {
-        "value": 1.5,
-        "context": "elivery, grocery, shopping[@live-plus-cashback-category-clarification] and utility spends 1.5% unlimited cashback on most other spends[@liveplus-unlimited-cashback-exclusions] Joining fee and annual fee J"
-      },
-      {
-        "value": 10,
-        "context": "when you apply online, verify yourself by video and receive your card. T&Cs apply . Get 10% cashback and more Dine Get 10% cashback on dining and food delivery, and exclusive restaurant benefits with T"
-      },
-      {
-        "value": 10,
-        "context": "yourself by video and receive your card. T&Cs apply . Get 10% cashback and more Dine Get 10% cashback on dining and food delivery, and exclusive restaurant benefits with The Live+ Reserve. Shop Enjoy 10"
-      },
-      {
-        "value": 10,
-        "context": "g and food delivery, and exclusive restaurant benefits with The Live+ Reserve. Shop Enjoy 10% cashback on groceries, shopping[@live-plus-cashback-category-clarification] and utility spends, plus 1.5% unl"
-      },
-      {
-        "value": 1.5,
-        "context": "groceries, shopping[@live-plus-cashback-category-clarification] and utility spends, plus 1.5% unlimited cashback[@liveplus-unlimited-cashback-exclusions] at other retailers. Travel Enjoy 2 domestic and 1"
-      },
-      {
-        "value": 1.99,
-        "context": "omplimentary airport lounge visits[@airport-lounge-live-plus], and lower forex mark up of 1.99% on international transactions. Lifestyle Unlock exclusive hotel offers, travel assistance and bespoke lifesty"
-      },
-      {
-        "value": 20,
-        "context": "1 international airport lounge visits each year, plus a complimentary 1GB Global eSIM and 20% off for top-ups.[@airport-lounge-live-plus] Know more (PDF) Save more while you travel internationally with"
-      },
-      {
-        "value": 1.99,
-        "context": "port-lounge-live-plus] Know more (PDF) Save more while you travel internationally with a 1.99% forex mark-up fee[@international-cashback-change] Enjoy a complimentary 3rd night for every 2 consecutive pai"
-      },
-      {
-        "value": 50,
-        "context": "complimentary 3rd night for every 2 consecutive paid nights, or stay for 2 nights and get 50% off the 2nd night with ITC Hotels.[@visa-infinite-subject-to-change] Know more Save up to 35% on standard ra"
-      }
-    ]
-  },
-  {
-    "id": "8745a0f6e36003",
-    "issuer": "HSBC India",
-    "name": "HSBC Premier Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/premier/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 20000,
-    "joiningFee": 12000,
-    "renewalFee": 20000,
-    "fuelRate": 1,
-    "surchargeWaiverRate": 1,
-    "shoppingRate": 10,
-    "diningRate": 30,
-    "travelRate": 35,
-    "loungeVisits": 99,
-    "loungeUnlimited": true,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 12,
-      "fuel": 39,
-      "travel": 473.5,
-      "shopping": 102,
-      "grocery": 0,
-      "dining": 294,
-      "utilities": 8,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 61,
-      "premium": 77,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "From travel to gourmet dining to lifestyle privileges, your HSBC Premier Credit Card offers a range of exclusive benefits."
-    ],
-    "detectedPercentages": [
-      {
-        "value": 1,
-        "context": "n be used on shopping, dining, entertainment and airline miles. Fuel surcharge waiver Get 1% fuel surcharge waiver at all fuel stations across India on transactions from INR400 to INR4,000​​​​​​​[@fuel-"
-      },
-      {
-        "value": 0.99,
-        "context": "port lounge access for cardholders, plus 8 international guest visits[@lounge-list] Get a 0.99% foreign exchange markup, anywhere and any time globally – no conditions apply. Relax with international trave"
-      },
-      {
-        "value": 20,
-        "context": "ance covering lost luggage, delays, travel documents and much more. Know more Save up to 20% on hotel bookings with Agoda. Know more Get one night free when you book an eligible stay at participating h"
-      },
-      {
-        "value": 30,
-        "context": "ith buy one, get one offers at BookMyShow. Know more Get unparalleled dining offers with 30% off your bill (up to INR1,500) with EazyDiner. T&Cs apply (PDF) Enjoy VIP guest experiences, eVIP pass disco"
-      },
-      {
-        "value": 10,
-        "context": "ier Credit Card also gives you: Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
-      },
-      {
-        "value": 15,
-        "context": "onthly Instalments (EMIs) such as Balance Transfer on EMI, Cash-on-EMI, or Loan-on-Phone. 15% off eSIM purchases with Airalo Enjoy exclusive discounts on all Airalo eSIM purchases and top-ups. Use promo"
-      },
-      {
-        "value": 35,
-        "context": "l Airalo eSIM purchases and top-ups. Use promo code: MASTERCARD15. Know More . Save up to 35% on standard rates with Avis Car Rentals Get complimentary enrollment to Avis Preferred and up to 35% off car"
-      },
-      {
-        "value": 35,
-        "context": "dard rates with Avis Car Rentals Get complimentary enrollment to Avis Preferred and up to 35% off car rentals. Know More . Luxury hotel & resorts programme Get complimentary upgrades, early check-in and"
-      }
-    ]
-  },
-  {
-    "id": "f2dd79a02aa4ab",
-    "issuer": "HSBC India",
-    "name": "HSBC Visa Platinum Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 0,
-    "joiningFee": 0,
-    "renewalFee": 0,
-    "feeWaiverSpend": 10000,
-    "maxCashbackRate": 15,
-    "shoppingRate": 10,
-    "diningRate": 10,
-    "travelRate": 15,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "lifetime-free",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 136,
-      "fuel": 16,
-      "travel": 197,
-      "shopping": 118,
-      "grocery": 0,
-      "dining": 114,
-      "utilities": 8,
-      "upi": 20,
-      "forex": 8,
-      "lounge": 0,
-      "premium": 40,
-      "business": 35,
-      "lifetime-free": 55,
-      "beginner": 57,
-      "low-fee": 46,
-      "co-branded": 76
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "The credit card that brings you the best of the best with exciting rewards and exclusive privileges."
-    ],
-    "detectedPercentages": [
-      {
-        "value": 15,
-        "context": "ight seat selections twice a year on domestic flights booked with MakeMyTrip. T&Cs apply 15% cashback added to your MakeMyTrip Wallet in 'My Cash' for hotel stays in India when you book with MakeMyTrip"
-      },
-      {
-        "value": 10,
-        "context": "num Credit Card also comes with Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
-      }
-    ]
-  },
-  {
-    "id": "2894404edb1902",
-    "issuer": "HSBC India",
-    "name": "HSBC RuPay Platinum Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-platinum-credit-card/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "maxCashbackRate": 5,
-    "shoppingRate": 10,
-    "diningRate": 10,
-    "utilityRate": 5,
-    "travelRate": 12,
-    "upiRate": 0,
-    "foreignRewardRate": 5,
-    "forexMarkup": 0,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 56,
-      "fuel": 20,
-      "travel": 140,
-      "shopping": 114,
-      "grocery": 0,
-      "dining": 114,
-      "utilities": 62,
-      "upi": 36,
-      "forex": 90,
-      "lounge": 0,
-      "premium": 32,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 12,
-      "co-branded": 76
-    },
-    "detectedBenefits": [
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment",
-      "Enjoy exciting rewards, exclusive perks and effortless payments with UPI."
-    ],
-    "detectedPercentages": [
-      {
-        "value": 10,
-        "context": "ay Get even more from your card Savings on dining and movies with District by Zomato Save 10% on dining, activities and shopping, and enjoy movies on the big screen for less with buy-one-get-one cinema t"
-      },
-      {
-        "value": 5,
-        "context": "es on the big screen for less with buy-one-get-one cinema tickets. T&Cs apply (PDF) . Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31"
-      },
-      {
-        "value": 5,
-        "context": "r less with buy-one-get-one cinema tickets. T&Cs apply (PDF) . Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs app"
-      },
-      {
-        "value": 10,
-        "context": "of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more ."
-      },
-      {
-        "value": 10,
-        "context": "NR150). Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo"
-      },
-      {
-        "value": 15,
-        "context": "et a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max"
-      },
-      {
-        "value": 15,
-        "context": "oducts across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max saving INR300). Know more . Enjoy disc"
-      },
-      {
-        "value": 12,
-        "context": "and hotel bookings made through Cleartrip. Ends 31 December 2026. T&Cs apply (PDF) . Get 12% off at Tata CLiQ Fashion Enjoy an instant 12% discount on orders of INR3,000 and over at Tata CLiQ Fasion. Kn"
-      },
-      {
-        "value": 12,
-        "context": "ds 31 December 2026. T&Cs apply (PDF) . Get 12% off at Tata CLiQ Fashion Enjoy an instant 12% discount on orders of INR3,000 and over at Tata CLiQ Fasion. Know more . Get INR1,000 off at Reliance Digital"
-      },
-      {
-        "value": 5,
-        "context": "of INR20,000 or more at Reliance Digital. Know more . Save on international spends Enjoy 5% cashback, up to INR15,000 per calendar month, 0% forex mark-up and 0% dynamic currency conversion charges on"
-      }
-    ]
-  },
-  {
-    "id": "00805fd0a2471e",
-    "issuer": "HSBC India",
-    "name": "HSBC RuPay Cashback Credit Card",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 499,
-    "joiningFee": 499,
-    "renewalFee": 499,
-    "feeWaiverSpend": 200000,
-    "maxCashbackRate": 10,
-    "shoppingRate": 10,
-    "groceryRate": 10,
-    "diningRate": 10,
-    "utilityRate": 5,
-    "travelRate": 10,
-    "upiRate": 12,
-    "foreignRewardRate": 5,
-    "forexMarkup": 0,
-    "loungeVisits": 10,
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "grocery",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 96,
-      "fuel": 8,
-      "travel": 129,
-      "shopping": 110,
-      "grocery": 94,
-      "dining": 110,
-      "utilities": 62,
-      "upi": 156,
-      "forex": 102,
-      "lounge": 52,
-      "premium": 42,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 57,
-      "low-fee": 29.68,
-      "co-branded": 76
-    },
-    "detectedBenefits": [
-      "RuPay Credit Card UPI | Apply Online - HSBC IN",
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 0,
-        "context": "your RuPay credit card. T&Cs apply (PDF) . Choose our RuPay Cashback Credit Card to enjoy 0% forex mark-up Save when you spend abroad, with 0% FX mark-up on your transactions until 31 January 2027. T&Cs"
-      },
-      {
-        "value": 0,
-        "context": "our RuPay Cashback Credit Card to enjoy 0% forex mark-up Save when you spend abroad, with 0% FX mark-up on your transactions until 31 January 2027. T&Cs apply (PDF) . UPI integration Link your credit ca"
-      },
-      {
-        "value": 10,
-        "context": "ey to make money Earn up to INR400 on your spending every month, in store and online. Get 10% cashback on dining, food delivery and grocery spending Plus earn 1% cashback on all other eligible spends[@un"
-      },
-      {
-        "value": 1,
-        "context": "tore and online. Get 10% cashback on dining, food delivery and grocery spending Plus earn 1% cashback on all other eligible spends[@unlimited-cashback-exclusions] Make instant UPI payments Enjoy quick,"
-      },
-      {
-        "value": 5,
-        "context": "or account number with IFSC code Discover HSBC SimplyPay Get even more from your card Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31"
-      },
-      {
-        "value": 5,
-        "context": "IFSC code Discover HSBC SimplyPay Get even more from your card Get 5% off with Paytm Save 5% on bill payments and Paytm recharges of INR299 and above (max saving INR150). Ends 31 December 2026. T&Cs app"
-      },
-      {
-        "value": 10,
-        "context": "nd hotel bookings made through Cleartrip. Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more ."
-      },
-      {
-        "value": 10,
-        "context": "artrip. Ends 31 December 2026. T&Cs apply (PDF) . Enjoy 10% off sitewide at Sephora Get a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo"
-      },
-      {
-        "value": 15,
-        "context": "et a 10% discount on your favourite products across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max"
-      },
-      {
-        "value": 15,
-        "context": "oducts across the Sephora website. Know more . Save 15% on medicines with Apollo 24|7 Get 15% off when you spend INR1,250 or more on medicines with Apollo 24|7 (max saving INR300). Know more . Enjoy disc"
-      }
-    ]
-  },
-  {
-    "id": "7be14794fa1896",
-    "issuer": "HSBC India",
-    "name": "Credit card rewards",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/rewards/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "cashback",
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 8,
-      "fuel": 8,
-      "travel": 40,
-      "shopping": 28,
-      "grocery": 0,
-      "dining": 16,
-      "utilities": 8,
-      "upi": 20,
-      "forex": 8,
-      "lounge": 0,
-      "premium": 28,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 35,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Rewards on Credit Cards | Redeem Reward Points - HSBC IN",
-      "Foreign Exchange Rates",
-      "TravelOne Credit Card",
-      "Wealth Shopping Cart",
-      "Dining and Entertainment"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "f40ee9527309c5",
-    "issuer": "HSBC India",
-    "name": "Ultimate guide to cashback credit cards",
-    "sourceUrl": "https://www.hsbc.co.in/credit-cards/",
-    "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "low",
-    "categories": [
-      "cashback"
-    ],
-    "categoryScores": {
-      "cashback": 8,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "Ultimate guide to cashback credit cards",
-      "See how making purchases on your credit card can earn you cashback as a percentage of your spending."
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "b3ec9c953c21c4",
-    "issuer": "Standard Chartered India",
-    "name": "Discover endless benefits & privileges with our range of Credit Cards",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "feeWaiverSpend": 4,
-    "loungeVisits": 1,
-    "categories": [
-      "fuel",
-      "lounge"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 8,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 8,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "Earn 4X rewards on all retail spends* + bonus 4X rewards*. No Joining Fee, Free lounge access, Fuel Surcharge waiver and many more."
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "b182c861316471",
-    "issuer": "Standard Chartered India",
-    "name": "Rewards Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "loungeVisits": 1,
-    "categories": [
-      "lounge",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 8,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Get Free Enjoy 4X Lounge access*",
-      "rewards on all retail spends* + bonus 4X rewards* on monthly spends* over INR 20,000. 1 per calendar quarter"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "492155a57b54bf",
-    "issuer": "Standard Chartered India",
-    "name": "Standard Chartered EaseMyTrip Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "maxRewardRate": 20,
-    "travelRate": 20,
-    "loungeVisits": 2,
-    "categories": [
-      "travel",
-      "lounge",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 163,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 12,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": [
-      {
-        "value": 20,
-        "context": "Standard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for"
-      },
-      {
-        "value": 10,
-        "context": "Standard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 s"
-      },
-      {
-        "value": 20,
-        "context": "tandard Chartered EaseMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 spent at standalone hotel an"
-      },
-      {
-        "value": 10,
-        "context": "eMyTrip Credit Card Flat Get Enjoy 20% & 10% 10x Complimentary flat 20% off on hotels* & 10% off on flights*- Book now at EaseMyTrip. rewards * for ₹100 spent at standalone hotel and airline websites/ap"
-      }
-    ]
-  },
-  {
-    "id": "afe28fc04460b5",
-    "issuer": "Standard Chartered India",
-    "name": "Smart Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "maxCashbackRate": 2,
-    "shoppingRate": 2,
-    "categories": [
-      "cashback",
-      "shopping",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 24,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 18,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": [
-      {
-        "value": 2,
-        "context": "Smart Credit Card Get EMI Maximize your 2%* Cashback Conversion Credit Card benefits on all online spends and 1%* Cashback on all* other spends. convert"
-      },
-      {
-        "value": 1,
-        "context": "t EMI Maximize your 2%* Cashback Conversion Credit Card benefits on all online spends and 1%* Cashback on all* other spends. convert your eligible transactions into a 3-month EMI and enjoy a special int"
-      },
-      {
-        "value": 0.99,
-        "context": "onvert your eligible transactions into a 3-month EMI and enjoy a special interest rate of 0.99% per month with no processing fee. with an extended 90-day interest free period after issuance* by paying only"
-      }
-    ]
-  },
-  {
-    "id": "2d0959e8140b33",
-    "issuer": "Standard Chartered India",
-    "name": "Ultimate Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "maxCashbackRate": 5,
-    "maxRewardRate": 5,
-    "loungeVisits": 1,
-    "categories": [
-      "cashback",
-      "travel",
-      "shopping",
-      "lounge",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 44,
-      "fuel": 0,
-      "travel": 9.5,
-      "shopping": 35,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 12,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Earn Get Four 5 Reward* points 5% cashback* Complimentary for every INR 150 spent. Each reward point is worth INR 1 on all duty free spends complimentary domestic airport lounge access per quarter"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 5,
-        "context": "Ultimate Credit Card Earn Get Four 5 Reward* points 5% cashback* Complimentary for every INR 150 spent. Each reward point is worth INR 1 on all duty free spends com"
-      }
-    ]
-  },
-  {
-    "id": "7ea3888555d2eb",
-    "issuer": "Standard Chartered India",
-    "name": "Platinum Rewards Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "low",
-    "categories": [
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "Platinum Rewards Card",
-      "Earn Earn Earn 5x 5x 1 reward points per INR 150 spent at fine-dining outlets. reward points per INR 150 spent on fuel reward point per INR 150 spent on all other transactions"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "97006da922bdf4",
-    "issuer": "Standard Chartered India",
-    "name": "Super Value Titanium Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "maxCashbackRate": 5,
-    "maxRewardRate": 5,
-    "fuelRate": 5,
-    "utilityRate": 5,
-    "categories": [
-      "cashback",
-      "fuel",
-      "shopping",
-      "utilities"
-    ],
-    "categoryScores": {
-      "cashback": 44,
-      "fuel": 49,
-      "travel": 0,
-      "shopping": 35,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 54,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "Enjoy 5%* cashback on fuel, telephone & utility bills & 1 reward point per ₹150 on all other spends"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 5,
-        "context": "Super Value Titanium Credit Card Enjoy 5%* cashback on fuel, telephone & utility bills & 1 reward point per ₹150 on all other spends Know More"
-      }
-    ]
-  },
-  {
-    "id": "18fd321ba2beac",
-    "issuer": "Standard Chartered India",
-    "name": "Manhattan Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "maxCashbackRate": 5,
-    "maxRewardRate": 5,
-    "groceryRate": 5,
-    "categories": [
-      "cashback",
-      "shopping",
-      "grocery"
-    ],
-    "categoryScores": {
-      "cashback": 44,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 35,
-      "grocery": 49,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "Earn double benefits with both 5%* cashback at supermarkets and 3x rewards for every other purchase."
-    ],
-    "detectedPercentages": [
-      {
-        "value": 5,
-        "context": "Manhattan Credit Card Earn double benefits with both 5%* cashback at supermarkets and 3x rewards for every other purchase. Know More"
-      }
-    ]
-  },
-  {
-    "id": "ba115cf511cd49",
-    "issuer": "Standard Chartered India",
-    "name": "DigiSmart Credit Card",
-    "sourceUrl": "https://www.sc.com/in/credit-cards/",
-    "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "low",
-    "categories": [
-      "shopping"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 8,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": []
-  },
-  {
-    "id": "edf2dc7c5ec006",
-    "issuer": "Federal Bank",
-    "name": "Smart choices start here. Choose the Credit Card that fits you best",
-    "sourceUrl": "https://www.federal.bank.in/celesta-credit-card",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "high",
-    "annualFee": 3000,
-    "joiningFee": 3000,
-    "renewalFee": 3000,
-    "fuelRate": 1,
-    "surchargeWaiverRate": 1,
-    "forexMarkup": 2,
-    "loungeVisits": 600,
-    "categories": [
-      "fuel",
-      "travel",
-      "shopping",
-      "dining",
-      "utilities",
-      "upi",
-      "forex",
-      "lounge",
-      "premium",
-      "business",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 47,
-      "travel": 952,
-      "shopping": 32,
-      "grocery": 0,
-      "dining": 16,
-      "utilities": 12,
-      "upi": 20,
-      "forex": 103,
-      "lounge": 76,
-      "premium": 44,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 47,
-      "low-fee": 16,
-      "co-branded": 64
-    },
-    "detectedBenefits": [
-      "Send Money to India in Foreign Currency",
-      "Experience a World of Privileges with exclusive rewards.",
-      "Accelerated 10X Reward Points on Eligible Transactions",
-      "Accelerated 10x reward points:&nbsp; 10X Rewards on First Transaction Within 10 Days of card issuance.",
-      "3X Reward Points on Travel & International Spends"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 1,
-        "context": "Buy 1 Get 1 Movie Tickets upto ₹100 \" data-modal-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maxim"
-      },
-      {
-        "value": 1,
-        "context": "al-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maximum transaction of ₹5000. Waiver capped at ₹150"
-      },
-      {
-        "value": 2,
-        "context": "0. Waiver capped at ₹150/month * \" data-modal-gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit="
-      },
-      {
-        "value": 2,
-        "context": "gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit=\"Got it\">View More Benefits & Features Welcom"
-      },
-      {
-        "value": 1,
-        "context": "Buy 1 Get 1 Movie Tickets upto ₹100 \" data-modal-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maxim"
-      },
-      {
-        "value": 1,
-        "context": "al-gotit=\"Got it\">View More Fuel Surcharge 1% Fuel Surcharge Waiver at All Fuel Stations 1% fuel surcharge waiver (on minimum transaction of ₹400 and maximum transaction of ₹5000. Waiver capped at ₹150"
-      },
-      {
-        "value": 2,
-        "context": "0. Waiver capped at ₹150/month * \" data-modal-gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit="
-      },
-      {
-        "value": 2,
-        "context": "gotit=\"Got it\">View More Forex Mark-up Low 2% Forex Markup on International Transactions 2% Forex Mark-up on International Transactions \" data-modal-gotit=\"Got it\">View More Fees & Charges % Annual Pe"
-      },
-      {
-        "value": 1.99,
-        "context": "\">View More Fees & Charges % Annual Percentage Rate linked with AMB in operative account 1.99% - 3.75% Annual percentage rate linked with AMB in operative account 1.99% p.m (23.88% p.a) - 3.75% p.m (45.0"
-      },
-      {
-        "value": 3.75,
-        "context": "ore Fees & Charges % Annual Percentage Rate linked with AMB in operative account 1.99% - 3.75% Annual percentage rate linked with AMB in operative account 1.99% p.m (23.88% p.a) - 3.75% p.m (45.00% p.a)"
-      }
-    ]
-  },
-  {
-    "id": "7dda9eb35e663b",
-    "issuer": "Federal Bank",
-    "name": "Instant Digital Card",
-    "sourceUrl": "https://www.federal.bank.in/credit-cards",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "low",
-    "categories": [
-      "business"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": []
-  },
-  {
-    "id": "1a5732d72979c9",
-    "issuer": "Federal Bank",
-    "name": "Credit Card Bill payment",
-    "sourceUrl": "https://www.federal.bank.in/credit-card-payment-options",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "travel",
-      "shopping",
-      "utilities",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 8,
-      "shopping": 16,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 12,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 0,
-      "premium": 12,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 47,
-      "low-fee": 0,
-      "co-branded": 52
-    },
-    "detectedBenefits": [
-      "Send Money to India in Foreign Currency",
-      "UPI Enabled RuPay Credit Card"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "6f8ccc94e2c901",
-    "issuer": "Federal Bank",
-    "name": "Credit card EMI calculator",
-    "sourceUrl": "https://www.federal.bank.in/credit-card-emi-calculator",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "travel",
-      "shopping",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 8,
-      "shopping": 20,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 0,
-      "premium": 12,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 47,
-      "low-fee": 0,
-      "co-branded": 48
-    },
-    "detectedBenefits": [
-      "Send Money to India in Foreign Currency",
-      "6. Supports Smart Shopping Decisions",
-      "UPI Enabled RuPay Credit Card"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 25,
-        "context": "lculator CREDIT CARD EMI CALCULATOR Transaction Amount (Max 1 Crore) Interest Rate (Max 25%) Loan Term (Months) 3 Months 6 Months 9 Months 12 Months 18 Months 24 Months Calculate --> Please Ent"
-      }
-    ]
-  },
-  {
-    "id": "ae8bd50ce758f4",
-    "issuer": "Federal Bank",
-    "name": "All About Federal Bank Credit Card",
-    "sourceUrl": "https://www.federal.bank.in/credit-card-balance-transfer",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "travel",
-      "shopping",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 8,
-      "shopping": 16,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 16,
-      "forex": 12,
-      "lounge": 0,
-      "premium": 12,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 47,
-      "low-fee": 0,
-      "co-branded": 48
-    },
-    "detectedBenefits": [
-      "Send Money to India in Foreign Currency",
-      "UPI Enabled RuPay Credit Card"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 0.83,
-        "context": "at higher interest with other credit cards to a Federal Bank Credit Card at lower rate of 0.83% per month. Zero Processing Fees. Quick & hassle-free processing. Easy repayments with tenures of 3 & 6 Months"
-      },
-      {
-        "value": 0.83,
-        "context": "the bank subject to bank's policy. Rates & Charges Nil Processing Fees Interest rates at 0.83% pm.(9.99% p.a) FAQs 1. What is a balance transfer facility? It is a facility which allows you to transfer yo"
-      },
-      {
-        "value": 9.99,
-        "context": "ubject to bank's policy. Rates & Charges Nil Processing Fees Interest rates at 0.83% pm.(9.99% p.a) FAQs 1. What is a balance transfer facility? It is a facility which allows you to transfer your existin"
-      },
-      {
-        "value": 0.83,
-        "context": "ce at higher interest with other credit card to Federal Bank Credit card at lower rate of 0.83% pm. 2.Why should I opt for Balance Transfer facility with Federal Bank Credit Card? Lowest rate of interest."
-      }
-    ]
-  },
-  {
-    "id": "ac54ebed35dd8a",
-    "issuer": "Federal Bank",
-    "name": "Documents Required for Credit Card",
-    "sourceUrl": "https://www.federal.bank.in/how-to-use-credit-cards-wisely",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "medium",
-    "categories": [
-      "travel",
-      "shopping",
-      "upi",
-      "forex",
-      "premium",
-      "business",
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 12,
-      "shopping": 20,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 8,
-      "forex": 12,
-      "lounge": 0,
-      "premium": 24,
-      "business": 35,
-      "lifetime-free": 0,
-      "beginner": 51,
-      "low-fee": 0,
-      "co-branded": 48
-    },
-    "detectedBenefits": [
-      "Send Money to India in Foreign Currency"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "bae660527267f4",
-    "issuer": "Federal Bank",
-    "name": "Best Credit Card Experience So Far",
-    "sourceUrl": "https://www.federal.bank.in/credit-cards",
-    "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-07T11:41:02.855Z",
-    "confidence": "low",
-    "categories": [
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 32
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": []
-  },
-  {
-    "id": "fd3df975da8290",
-    "issuer": "SBI Card",
-    "name": "CASHBACK SBI Card",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "maxCashbackRate": 5,
-    "shoppingRate": 5,
-    "categories": [
-      "cashback",
-      "shopping"
-    ],
-    "categoryScores": {
-      "cashback": 56,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 39,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "5% cashback on online spends",
-      "1% cashback on offline spends",
-      "Card Cashback will be auto-credited to your SBI Card account within two days of your next statement generation"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 5,
-        "context": "CASHBACK SBI Card 5% cashback on online spends 1% cashback on offline spends Card Cashback will be auto-credited to your SBI Card"
-      },
-      {
-        "value": 1,
-        "context": "CASHBACK SBI Card 5% cashback on online spends 1% cashback on offline spends Card Cashback will be auto-credited to your SBI Card account within two days of yo"
-      }
-    ]
-  },
-  {
-    "id": "2409acbc0dbdc7",
-    "issuer": "SBI Card",
-    "name": "IndiGo SBI Card",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "travelRate": 3,
-    "categories": [
-      "travel",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 45,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 44
-    },
-    "detectedBenefits": [
-      "2500 Indigo Bluchip as Welcome Benefit",
-      "2 % earning on Hotel/Lodging and Travel MCCs"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 3,
-        "context": "SBI Card 2500 Indigo Bluchip as Welcome Benefit 2500 Indigo Bluchip as Renewal Benefit 3% earning on IndiGo spends 2 % earning on Hotel/Lodging and Travel MCCs Apply Now"
-      },
-      {
-        "value": 2,
-        "context": "p as Welcome Benefit 2500 Indigo Bluchip as Renewal Benefit 3% earning on IndiGo spends 2 % earning on Hotel/Lodging and Travel MCCs Apply Now"
-      }
-    ]
-  },
-  {
-    "id": "1d24e8b6dfa51e",
-    "issuer": "SBI Card",
-    "name": "SimplyCLICK SBI Card",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 499,
-    "renewalFee": 499,
-    "categories": [
-      "shopping",
-      "beginner",
-      "low-fee",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 16,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 22,
-      "low-fee": 25.68,
-      "co-branded": 36
-    },
-    "detectedBenefits": [
-      "Get Amazon.in gift card worth Rs. 500* on payment of Annual Fee of Rs. 499 +taxes.",
-      "5X Reward Points on online spends",
-      "10X Reward Points on online spends with exclusive partners"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "dba9cd41a061e1",
-    "issuer": "SBI Card",
-    "name": "SBI Card Miles Elite",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 100000,
-    "renewalFee": 100000,
-    "categories": [
-      "travel",
-      "premium"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 32,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 24,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "SBI Card Miles Elite",
-      "Welcome Gift of 5,000 Travel Credits on annual fee payment of & Rs.1Lakh spends",
-      "Earn 6 Travel Credits for every Rs. 200 spent on travel",
-      "Earn 20,000 Bonus Travel Credits on annual spends of Rs. 12 Lakh",
-      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "0f69713d3ccecf",
-    "issuer": "SBI Card",
-    "name": "SBI Card ELITE",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 6000,
-    "renewalFee": 6000,
-    "categories": [
-      "premium",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 24,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 32
-    },
-    "detectedBenefits": [
-      "Welcome e-Gift Voucher worth Rs.5,000 from any of the following brands: Yatra.com, Hush Puppies/Bata, Marks and Spencer, Pantaloons ,and Shoppers Stop on annual fee payment.",
-      "Earn upto 50,000 Bonus Reward Points worth Rs. 12,500/year"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "adf7a3b1bd4d77",
-    "issuer": "SBI Card",
-    "name": "SBI Card PRIME",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 11000,
-    "renewalFee": 11000,
-    "loungeVisits": 1,
-    "categories": [
-      "travel",
-      "lounge",
-      "premium",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 9.5,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 12,
-      "premium": 21,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 32
-    },
-    "detectedBenefits": [
-      "Welcome e-Gift Voucher worth Rs.3,000 from any of the following brands: Yatra.com, Hush Puppies/Bata, Marks and Spencer, Pantaloons ,and Shoppers Stop on annual fee payment.",
-      "10 Reward Points per Rs. 100 spent on Dining, Groceries, Departmental stores and Movies",
-      "Complimentary International and Domestic Airport Lounge access"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "5ac19aaa25be7f",
-    "issuer": "SBI Card",
-    "name": "PhonePe SBI Card SELECT BLACK",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 1499,
-    "renewalFee": 1499,
-    "feeWaiverSpend": 300000,
-    "categories": [
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 36
-    },
-    "detectedBenefits": [
-      "10 Reward Points per Rs. 100 spent on PhonePe spends",
-      "5 Reward Points per Rs. 100 spent on online spends"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "75c000b5bcff1e",
-    "issuer": "SBI Card",
-    "name": "PhonePe SBI Card PURPLE",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "low",
-    "categories": [
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 36
-    },
-    "detectedBenefits": [
-      "Earn 3 Reward Points for every Rs. 100 spends on eligible PhonePe and Pincode app",
-      "Earn 2 Reward Points per Rs. 100 on eligible online spends"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "64c384ddcc70a6",
-    "issuer": "SBI Card",
-    "name": "SimplySAVE SBI Card",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "high",
-    "annualFee": 100000,
-    "joiningFee": 499,
-    "renewalFee": 100000,
-    "feeWaiverSpend": 100000,
-    "fuelRate": 1,
-    "surchargeWaiverRate": 1,
-    "groceryRate": 1,
-    "categories": [
-      "fuel",
-      "grocery",
-      "premium",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 27,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 13,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 20,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 32
-    },
-    "detectedBenefits": [
-      "2,000 Bonus Reward Points*on spends of Rs.2,000 T&C apply Valid only on Payment of Joining Fees of Rs. 499 + Applicable taxes",
-      "Enjoy 10 Reward Points per Rs.150 spent on Dining, Movies, Departmental Stores and Grocery Spends",
-      "Annual fees reversal on spends of Rs. 1,00,000 and above",
-      "1% fuel surcharge waiver across all petrol pumps"
-    ],
-    "detectedPercentages": [
-      {
-        "value": 1,
-        "context": "mental Stores and Grocery Spends Annual fees reversal on spends of Rs. 1,00,000 and above 1% fuel surcharge waiver across all petrol pumps Apply Now"
-      }
-    ]
-  },
-  {
-    "id": "22fe0903b27b79",
-    "issuer": "SBI Card",
-    "name": "SBI Card MILES PRIME",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 60000,
-    "renewalFee": 60000,
-    "categories": [
-      "travel",
-      "premium"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 32,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 20,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "SBI Card MILES PRIME",
-      "Welcome Gift of 3,000 Travel Credits on annual fee payment of & Rs.60,000 spends",
-      "Earn 4 Travel Credits for every Rs. 200 spent on travel",
-      "Earn 10,000 Bonus Travel Credits on annual spends of Rs. 8 Lakh",
-      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
-    ],
-    "detectedPercentages": []
-  },
-  {
-    "id": "bfc3f407e83567",
-    "issuer": "SBI Card",
-    "name": "SBI Card MILES",
-    "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-04T03:15:59.423Z",
-    "confidence": "medium",
-    "annualFee": 30000,
-    "renewalFee": 30000,
-    "categories": [
-      "travel",
-      "premium"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 32,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 20,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [
-      "Welcome Gift of 1,500 Travel Credits on annual fee payment of & Rs.30,000 spends",
-      "Earn 2 Travel Credits for every Rs. 200 spent on travel",
-      "Earn 5,000 Bonus Travel Credits on annual spends of Rs. 5 Lakh",
-      "Convert your Travel Credits into Air Miles/Hotel Points, Travel Bookings or choose from a wide array of Catalogue Products"
     ],
     "detectedPercentages": []
   },
