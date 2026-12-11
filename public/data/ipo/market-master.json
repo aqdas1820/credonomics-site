@@ -1,188 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T17:59:37.525Z",
-    "recordCount": 8,
-    "nseCount": 8,
+    "generatedAt": "2026-12-11T19:22:44.161Z",
+    "recordCount": 4,
+    "nseCount": 4,
     "bseCount": 0,
-    "activeCount": 8,
+    "activeCount": 4,
     "upcomingCount": 0,
-    "sourceStatus": "NSE API 8 · BSE SME unavailable · BSE mainboard 0"
+    "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
   },
   "records": [
-    {
-      "slug": "mehta-hitech-industries-ltd-df35cdc",
-      "companyName": "Mehta Hitech Industries Limited",
-      "symbol": "MEHTAHITEC",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 225,
-        "priceBandHigh": 240,
-        "openDate": "2026-12-08",
-        "closeDate": "2026-12-10",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 51.295413453868655,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active"
-      },
-      "sharesOffered": 4513200,
-      "sharesBid": 231506460,
-      "estimatedIssueValueCr": 108.32,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MEHTAHITEC&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
-    {
-      "slug": "milestone-gears-ltd-b4f0d81",
-      "companyName": "Milestone Gears Limited",
-      "symbol": "MILEGEARS",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 211,
-        "priceBandHigh": 222,
-        "openDate": "2026-12-08",
-        "closeDate": "2026-12-10",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.45305722638885854,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active"
-      },
-      "sharesOffered": 32345969,
-      "sharesBid": 14654575,
-      "estimatedIssueValueCr": 718.08,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=MILEGEARS&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
-    {
-      "slug": "adani-enterprises-ltd-939732b",
-      "companyName": "Adani Enterprises Limited",
-      "symbol": "AELNCD4",
-      "marketSegment": "unknown",
-      "status": "open",
-      "securityType": "DEBT",
-      "issue": {
-        "priceBandLow": 1000,
-        "priceBandHigh": 1000,
-        "openDate": "2026-12-09",
-        "closeDate": "2026-12-11",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.04,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=AELNCD4&type=Active"
-      },
-      "sharesOffered": 5000000,
-      "sharesBid": 214691,
-      "estimatedIssueValueCr": 500,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=AELNCD4&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
-    {
-      "slug": "aditya-creative-ornaments-ltd-6d2c935",
-      "companyName": "Aditya Creative Ornaments Limited",
-      "symbol": "ACOL",
-      "marketSegment": "sme",
-      "status": "open",
-      "securityType": "SME",
-      "issue": {
-        "priceBandLow": 101,
-        "priceBandHigh": 106,
-        "openDate": "2026-12-09",
-        "closeDate": "2026-12-11",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.72,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ACOL&type=Active"
-      },
-      "sharesOffered": 4604400,
-      "sharesBid": 3301200,
-      "estimatedIssueValueCr": 48.81,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ACOL&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
-    {
-      "slug": "incred-holdings-ltd-5066498",
-      "companyName": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 123,
-        "priceBandHigh": 130,
-        "openDate": "2026-12-09",
-        "closeDate": "2026-12-11",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.5213843823529197,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INCRDFIN&type=Active"
-      },
-      "sharesOffered": 82101740,
-      "sharesBid": 42806565,
-      "estimatedIssueValueCr": 1067.32,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=INCRDFIN&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
-    {
-      "slug": "veritas-finance-ltd-cb4353a",
-      "companyName": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 333,
-        "priceBandHigh": 351,
-        "openDate": "2026-12-09",
-        "closeDate": "2026-12-11",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.10899504299460157,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=VERITASFIN&type=Active"
-      },
-      "sharesOffered": 24443185,
-      "sharesBid": 2664186,
-      "estimatedIssueValueCr": 857.96,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=VERITASFIN&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
-    },
     {
       "slug": "lalbaba-engineering-ltd-821d110",
       "companyName": "Lalbaba Engineering Limited",
@@ -200,17 +26,17 @@
         ]
       },
       "subscription": {
-        "total": 0.24114578328901956,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
+        "total": 1.0158943990669937,
+        "updatedAt": "2026-12-11T19:22:44.161Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=LALBABA&type=Active"
       },
       "sharesOffered": 16922502,
-      "sharesBid": 4080790,
+      "sharesBid": 17191475,
       "estimatedIssueValueCr": 714.13,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=LALBABA&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
+      "fetchedAt": "2026-12-11T19:22:44.161Z"
     },
     {
       "slug": "social-worth-technologies-ltd-4cd081b",
@@ -229,17 +55,75 @@
         ]
       },
       "subscription": {
-        "total": 0.11304583615358,
-        "updatedAt": "2026-12-10T17:59:37.525Z",
+        "total": 0.12962548097224927,
+        "updatedAt": "2026-12-11T19:22:44.161Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FIBE&type=Active"
       },
       "sharesOffered": 56524311,
-      "sharesBid": 6389838,
+      "sharesBid": 7326991,
       "estimatedIssueValueCr": 1011.79,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FIBE&type=Active",
-      "fetchedAt": "2026-12-10T17:59:37.525Z"
+      "fetchedAt": "2026-12-11T19:22:44.161Z"
+    },
+    {
+      "slug": "atomberg-technologies-ltd-51980aa",
+      "companyName": "Atomberg Technologies Limited",
+      "symbol": "ATOMBERG",
+      "marketSegment": "mainboard",
+      "status": "open",
+      "securityType": "EQ",
+      "issue": {
+        "priceBandLow": 120,
+        "priceBandHigh": 127,
+        "openDate": "2026-12-11",
+        "closeDate": "2026-12-15",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 1.2808296368778984,
+        "updatedAt": "2026-12-11T19:22:44.161Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active"
+      },
+      "sharesOffered": 57736392,
+      "sharesBid": 73950482,
+      "estimatedIssueValueCr": 733.25,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active",
+      "fetchedAt": "2026-12-11T19:22:44.161Z"
+    },
+    {
+      "slug": "oravel-stays-ltd-5edda94",
+      "companyName": "Oravel Stays Limited",
+      "symbol": "PRISMOYO",
+      "marketSegment": "mainboard",
+      "status": "open",
+      "securityType": "EQ",
+      "issue": {
+        "priceBandLow": 12,
+        "priceBandHigh": 13,
+        "openDate": "2026-12-11",
+        "closeDate": "2026-12-15",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "subscription": {
+        "total": 0.33412935625116735,
+        "updatedAt": "2026-12-11T19:22:44.161Z",
+        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active"
+      },
+      "sharesOffered": 1535867422,
+      "sharesBid": 513178393,
+      "estimatedIssueValueCr": 1996.63,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active",
+      "fetchedAt": "2026-12-11T19:22:44.161Z"
     }
   ]
 }
