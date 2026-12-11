@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-08'
+export const WATCH_CHECKED_AT = '2026-12-11'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,88 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-internal-grievance-redress-draft-2026',
+    title: 'RBI proposes a stronger bank and NBFC complaint-handling framework: feedback closes 1 January',
+    summary: 'Eight draft amendments propose a more consistent complaint lifecycle across commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban and rural co-operative banks, and NBFCs. The proposals focus on accountability, easier complaint lodging and tracking, resolution quality and timeliness, disclosures, prevention and support for vulnerable customers. They are drafts, not new operative customer entitlements.',
+    category: 'Banking',
+    checkedAt: '2026-12-11',
+    publishedAt: '2026-12-11',
+    announcementDate: '2026-12-11',
+    eventDate: '2027-01-01',
+    dateLabel: 'Public feedback deadline',
+    statusLabel: 'Implementation date unconfirmed',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187',
+    sourceLabel: 'RBI Press Release 2026-2027/1709: draft amendments on Internal Grievance Redress Mechanism',
+    sourceLocation: 'RBI press release dated 11 December 2026: proposed complaint lifecycle framework, eight regulated-entity categories, policy focus areas and public-feedback channels and deadline.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256', label: 'Draft Seventh Amendment Directions for Commercial Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5257', label: 'Draft Seventh Amendment Directions for Small Finance Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5258', label: 'Fourth Amendment Directions for Payments Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5259', label: 'Draft Seventh Amendment Directions for Local Area Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5260', label: 'Draft Seventh Amendment Directions for Regional Rural Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5261', label: 'Draft Seventh Amendment Directions for Urban Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5262', label: 'Draft Seventh Amendment Directions for Rural Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5263', label: 'Fifth Amendment Directions for NBFCs' },
+      { url: 'https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx?Id=3407', label: 'Current Reserve Bank–Integrated Ombudsman Scheme, 2026 explainer' }
+    ],
+    audience: 'Customers of the eight categories of RBI-regulated entities named in the draft release: commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban co-operative banks, rural co-operative banks and NBFCs. The proposals are entity-category specific; this is not a claim that every financial service provider is covered.',
+    facts: [
+      'RBI announced the draft amendments on 11 December 2026. The drafts propose to strengthen and consolidate the internal complaint-handling lifecycle from complaint lodgement through resolution and closure.',
+      'RBI describes the proposed framework as focusing on governance and accountability; ease of lodging and tracking complaints; quality and timeliness of resolution; transparency through disclosures; preventive grievance redress; and assistance to vulnerable customers.',
+      'The press release lists eight separate draft amendment directions: Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, Rural Co-operative Banks and NBFCs. Their document titles and amendment numbers differ by regulated-entity category.',
+      'The public-feedback deadline stated by RBI is 1 January 2027. RBI says regulated entities, members of the public and other stakeholders may submit feedback through the corresponding Connect 2 Regulate document link or by email to prd1.cepd@rbi.org.in, using the specified draft-title subject line.',
+      'These are consultation drafts. The 11 December press release does not announce a commencement date for the proposed amendments and does not establish a new customer complaint deadline, compensation amount, guaranteed resolution time or automatic refund.',
+      'The Reserve Bank–Integrated Ombudsman Scheme, 2026 is a separate existing alternate grievance mechanism effective from 1 July 2026. The new draft announcement does not state that the current Scheme is suspended or replaced.'
+    ],
+    actions: [
+      'If you are responding to the consultation, open the draft for the exact regulated-entity category relevant to your comment and submit feedback by 1 January 2027 through the matching Connect 2 Regulate link or the email route specified in RBI’s press release.',
+      'If you already have a complaint with a bank or NBFC, continue using the entity’s currently published complaint channels and retain the complaint reference, dates, replies and supporting records. Do not wait for these draft amendments to take effect.',
+      'For an unresolved eligible complaint, check the current Reserve Bank–Integrated Ombudsman Scheme, 2026 and its coverage and filing conditions separately; do not assume the draft announcement changes the present route.',
+      'Before relying on any proposed new tracking, disclosure or resolution feature, wait for final directions and the relevant regulated entity’s implementation notice.'
+    ],
+    limits: 'Announcement date: 11 December 2026. Independent source check: 11 December 2026. Public-feedback deadline: 1 January 2027. No effective date is stated in the press release for the proposed amendments. The RBI release summarises the policy focus and lists eight entity-specific draft documents; it does not establish a single identical operational rule for every category. The drafts are not current operative customer entitlements. No new complaint time limit, compensation, refund, escalation outcome or guaranteed resolution period is inferred. Existing RB-IOS 2026 remains a separate current mechanism; its coverage and conditions must be checked independently.'
+  },
+  {
+    slug: 'rbi-rural-cooperative-bank-housing-loan-tenor-moratorium-april-2027',
+    title: 'RBI finalises rural co-operative bank housing-loan rules: tenor and moratorium limits from April 2027',
+    summary: 'RBI’s final directions apply to State Co-operative Banks and Central Co-operative Banks from 1 April 2027. For RCBs with deposits up to ₹1,000 crore, housing-loan tenor cannot exceed 20 years including any moratorium; a construction moratorium may run only until completion, capped at 24 months from first disbursement. Larger RCBs set tenor under Board-approved policies. No moratorium is allowed for buying a completed home.',
+    category: 'Banking',
+    checkedAt: '2026-12-11',
+    publishedAt: '2026-12-11',
+    announcementDate: '2026-12-10',
+    eventDate: '2027-04-01',
+    dateLabel: 'Final Directions take effect',
+    source: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0',
+    sourceLabel: 'RBI/2026-27/329, Rural Co-operative Banks – Credit Facilities Amendment Directions, 2026',
+    sourceLocation: 'RBI notification dated 10 December 2026, amended paragraph 64: tenor and construction-moratorium rules for housing loans; paragraph 68A: repair/addition/alteration finance; paragraph 4: commencement on 1 April 2027.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0', label: 'RBI/2026-27/328, Rural Co-operative Banks – Concentration Risk Management Directions, 2026: scope, housing exposure limits and commencement' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173', label: 'RBI press release 2026-2027/1695, 10 December 2026: finalisation following August consultation and summary of changes' },
+      { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0', label: 'RBI/2026-27/330: repeal of the 2025 concentration-risk directions from 1 April 2027' }
+    ],
+    audience: 'People considering or servicing housing loans from State Co-operative Banks (StCBs) or Central Co-operative Banks (CCBs), including borrowers financing an under-construction home. These Directions do not define the housing-loan terms of commercial banks, small finance banks, urban co-operative banks or every institution informally described as a rural bank.',
+    facts: [
+      'RBI issued the final Directions and the related credit-facilities amendment on 10 December 2026 after consulting on draft directions issued on 6 August 2026. The final rules take effect on 1 April 2027; they are not yet operative on the 11 December 2026 check date.',
+      'The Concentration Risk Management Directions define the covered rural co-operative banks as State Co-operative Banks and Central Co-operative Banks under the NABARD Act. Do not assume the rules apply to an Urban Co-operative Bank or a Primary Agricultural Credit Society merely because it is a co-operative institution.',
+      'For a covered RCB whose deposits were up to ₹1,000 crore on 31 March of the preceding financial year, the housing-loan tenor cannot exceed 20 years, including any moratorium. A moratorium may run until construction is completed, but cannot exceed 24 months from the first disbursement.',
+      'For other covered RCBs, the bank may determine housing-loan tenor, including moratorium periods, under its Board-approved policy. The 20-year ceiling stated for RCBs with deposits up to ₹1,000 crore should not be presented as a universal ceiling for every RCB.',
+      'The final amendment says a moratorium may be allowed only for housing loans for under-construction houses. It expressly rules out a moratorium for loans to acquire completed houses.',
+      'The bank’s credit policy must include risk-management and pricing strategies that consider the borrower’s life expectancy and the long duration of housing-loan exposure. Instalments must be fixed realistically with regard to repayment capacity.',
+      'The amendment also inserts a provision for need-based finance for repairs, additions and alterations, subject to the bank’s security requirements, cost assessment and relevant exposure limits. This is not an unconditional right to obtain a top-up or unsecured repair loan.',
+      'The related concentration-risk Directions set a 15% aggregate credit-exposure ceiling for the RCB real-estate sector and contain separate borrower-level limits for unsecured advances. Those bank-level prudential ceilings are not a promise that an individual borrower will receive a particular loan amount.'
+    ],
+    actions: [
+      'If you are comparing a housing loan from a State or Central Co-operative Bank, ask the lender whether it is an RCB covered by these Directions and what deposit-size category it falls into for the relevant preceding 31 March.',
+      'For an under-construction property, ask the bank to state the permitted moratorium period, its first-disbursement reference date and the construction-completion condition in the sanction terms.',
+      'For a completed home, do not assume a payment holiday or construction moratorium will be available under these rules.',
+      'If you already have a sanctioned loan, do not assume the new Directions automatically rewrite your existing repayment schedule. Ask the bank how it will treat your specific sanction and disbursement dates under the final rules and any applicable transition provisions.',
+      'For repairs or additions, obtain a written product quotation and security/valuation requirements from the bank; the new paragraph permits need-based finance subject to safeguards, not automatic approval.'
+    ],
+    limits: 'Announcement date: 10 December 2026. Independently checked: 11 December 2026. Effective date: 1 April 2027. The 20-year maximum including moratorium applies to covered RCBs with deposits up to ₹1,000 crore as at 31 March of the preceding financial year. Other covered RCBs use Board-approved policies for tenor and moratorium. Construction moratorium is limited to under-construction homes and no more than 24 months from first disbursement; completed-home acquisition loans cannot receive a moratorium. Coverage is limited to State Co-operative Banks and Central Co-operative Banks as defined by the NABARD Act. These are prudential directions to lenders, not an offer, guaranteed approval, rate cap or automatic amendment to an individual loan contract. Borrower-specific sanction terms, bank policy and applicable transition treatment must be checked with the lender.'
+  },
+
+
   {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
