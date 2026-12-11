@@ -12,6 +12,46 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-rural-cooperative-bank-housing-loan-tenor-moratorium-april-2027',
+    title: 'RBI finalises rural co-operative bank housing-loan rules: tenor and moratorium limits from April 2027',
+    summary: 'RBI’s final directions apply to State Co-operative Banks and Central Co-operative Banks from 1 April 2027. For RCBs with deposits up to ₹1,000 crore, housing-loan tenor cannot exceed 20 years including any moratorium; a construction moratorium may run only until completion, capped at 24 months from first disbursement. Larger RCBs set tenor under Board-approved policies. No moratorium is allowed for buying a completed home.',
+    category: 'Banking',
+    checkedAt: '2026-12-11',
+    publishedAt: '2026-12-11',
+    announcementDate: '2026-12-10',
+    eventDate: '2027-04-01',
+    dateLabel: 'Final Directions take effect',
+    source: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0',
+    sourceLabel: 'RBI/2026-27/329, Rural Co-operative Banks – Credit Facilities Amendment Directions, 2026',
+    sourceLocation: 'RBI notification dated 10 December 2026, amended paragraph 64: tenor and construction-moratorium rules for housing loans; paragraph 68A: repair/addition/alteration finance; paragraph 4: commencement on 1 April 2027.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0', label: 'RBI/2026-27/328, Rural Co-operative Banks – Concentration Risk Management Directions, 2026: scope, housing exposure limits and commencement' },
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173', label: 'RBI press release 2026-2027/1695, 10 December 2026: finalisation following August consultation and summary of changes' },
+      { url: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0', label: 'RBI/2026-27/330: repeal of the 2025 concentration-risk directions from 1 April 2027' }
+    ],
+    audience: 'People considering or servicing housing loans from State Co-operative Banks (StCBs) or Central Co-operative Banks (CCBs), including borrowers financing an under-construction home. These Directions do not define the housing-loan terms of commercial banks, small finance banks, urban co-operative banks or every institution informally described as a rural bank.',
+    facts: [
+      'RBI issued the final Directions and the related credit-facilities amendment on 10 December 2026 after consulting on draft directions issued on 6 August 2026. The final rules take effect on 1 April 2027; they are not yet operative on the 11 December 2026 check date.',
+      'The Concentration Risk Management Directions define the covered rural co-operative banks as State Co-operative Banks and Central Co-operative Banks under the NABARD Act. Do not assume the rules apply to an Urban Co-operative Bank or a Primary Agricultural Credit Society merely because it is a co-operative institution.',
+      'For a covered RCB whose deposits were up to ₹1,000 crore on 31 March of the preceding financial year, the housing-loan tenor cannot exceed 20 years, including any moratorium. A moratorium may run until construction is completed, but cannot exceed 24 months from the first disbursement.',
+      'For other covered RCBs, the bank may determine housing-loan tenor, including moratorium periods, under its Board-approved policy. The 20-year ceiling stated for RCBs with deposits up to ₹1,000 crore should not be presented as a universal ceiling for every RCB.',
+      'The final amendment says a moratorium may be allowed only for housing loans for under-construction houses. It expressly rules out a moratorium for loans to acquire completed houses.',
+      'The bank’s credit policy must include risk-management and pricing strategies that consider the borrower’s life expectancy and the long duration of housing-loan exposure. Instalments must be fixed realistically with regard to repayment capacity.',
+      'The amendment also inserts a provision for need-based finance for repairs, additions and alterations, subject to the bank’s security requirements, cost assessment and relevant exposure limits. This is not an unconditional right to obtain a top-up or unsecured repair loan.',
+      'The related concentration-risk Directions set a 15% aggregate credit-exposure ceiling for the RCB real-estate sector and contain separate borrower-level limits for unsecured advances. Those bank-level prudential ceilings are not a promise that an individual borrower will receive a particular loan amount.'
+    ],
+    actions: [
+      'If you are comparing a housing loan from a State or Central Co-operative Bank, ask the lender whether it is an RCB covered by these Directions and what deposit-size category it falls into for the relevant preceding 31 March.',
+      'For an under-construction property, ask the bank to state the permitted moratorium period, its first-disbursement reference date and the construction-completion condition in the sanction terms.',
+      'For a completed home, do not assume a payment holiday or construction moratorium will be available under these rules.',
+      'If you already have a sanctioned loan, do not assume the new Directions automatically rewrite your existing repayment schedule. Ask the bank how it will treat your specific sanction and disbursement dates under the final rules and any applicable transition provisions.',
+      'For repairs or additions, obtain a written product quotation and security/valuation requirements from the bank; the new paragraph permits need-based finance subject to safeguards, not automatic approval.'
+    ],
+    limits: 'Announcement date: 10 December 2026. Independently checked: 11 December 2026. Effective date: 1 April 2027. The 20-year maximum including moratorium applies to covered RCBs with deposits up to ₹1,000 crore as at 31 March of the preceding financial year. Other covered RCBs use Board-approved policies for tenor and moratorium. Construction moratorium is limited to under-construction homes and no more than 24 months from first disbursement; completed-home acquisition loans cannot receive a moratorium. Coverage is limited to State Co-operative Banks and Central Co-operative Banks as defined by the NABARD Act. These are prudential directions to lenders, not an offer, guaranteed approval, rate cap or automatic amendment to an individual loan contract. Borrower-specific sanction terms, bank policy and applicable transition treatment must be checked with the lender.'
+  },
+
+
+  {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
     summary: 'From 7 January 2027, ICICI Bank says it will discontinue SMS alerts for electronic banking transactions of ₹500 and below. Email alerts for all electronic banking transactions, regardless of amount, will continue. Customers should check that their email ID is current in the bank’s records.',
