@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-08'
+export const WATCH_CHECKED_AT = '2026-12-11'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,48 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'rbi-internal-grievance-redress-draft-2026',
+    title: 'RBI proposes a stronger bank and NBFC complaint-handling framework: feedback closes 1 January',
+    summary: 'Eight draft amendments propose a more consistent complaint lifecycle across commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban and rural co-operative banks, and NBFCs. The proposals focus on accountability, easier complaint lodging and tracking, resolution quality and timeliness, disclosures, prevention and support for vulnerable customers. They are drafts, not new operative customer entitlements.',
+    category: 'Banking',
+    checkedAt: '2026-12-11',
+    publishedAt: '2026-12-11',
+    announcementDate: '2026-12-11',
+    eventDate: '2027-01-01',
+    dateLabel: 'Public feedback deadline',
+    statusLabel: 'Implementation date unconfirmed',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187',
+    sourceLabel: 'RBI Press Release 2026-2027/1709: draft amendments on Internal Grievance Redress Mechanism',
+    sourceLocation: 'RBI press release dated 11 December 2026: proposed complaint lifecycle framework, eight regulated-entity categories, policy focus areas and public-feedback channels and deadline.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256', label: 'Draft Seventh Amendment Directions for Commercial Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5257', label: 'Draft Seventh Amendment Directions for Small Finance Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5258', label: 'Fourth Amendment Directions for Payments Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5259', label: 'Draft Seventh Amendment Directions for Local Area Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5260', label: 'Draft Seventh Amendment Directions for Regional Rural Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5261', label: 'Draft Seventh Amendment Directions for Urban Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5262', label: 'Draft Seventh Amendment Directions for Rural Co-operative Banks' },
+      { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5263', label: 'Fifth Amendment Directions for NBFCs' },
+      { url: 'https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx?Id=3407', label: 'Current Reserve Bank–Integrated Ombudsman Scheme, 2026 explainer' }
+    ],
+    audience: 'Customers of the eight categories of RBI-regulated entities named in the draft release: commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban co-operative banks, rural co-operative banks and NBFCs. The proposals are entity-category specific; this is not a claim that every financial service provider is covered.',
+    facts: [
+      'RBI announced the draft amendments on 11 December 2026. The drafts propose to strengthen and consolidate the internal complaint-handling lifecycle from complaint lodgement through resolution and closure.',
+      'RBI describes the proposed framework as focusing on governance and accountability; ease of lodging and tracking complaints; quality and timeliness of resolution; transparency through disclosures; preventive grievance redress; and assistance to vulnerable customers.',
+      'The press release lists eight separate draft amendment directions: Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, Rural Co-operative Banks and NBFCs. Their document titles and amendment numbers differ by regulated-entity category.',
+      'The public-feedback deadline stated by RBI is 1 January 2027. RBI says regulated entities, members of the public and other stakeholders may submit feedback through the corresponding Connect 2 Regulate document link or by email to prd1.cepd@rbi.org.in, using the specified draft-title subject line.',
+      'These are consultation drafts. The 11 December press release does not announce a commencement date for the proposed amendments and does not establish a new customer complaint deadline, compensation amount, guaranteed resolution time or automatic refund.',
+      'The Reserve Bank–Integrated Ombudsman Scheme, 2026 is a separate existing alternate grievance mechanism effective from 1 July 2026. The new draft announcement does not state that the current Scheme is suspended or replaced.'
+    ],
+    actions: [
+      'If you are responding to the consultation, open the draft for the exact regulated-entity category relevant to your comment and submit feedback by 1 January 2027 through the matching Connect 2 Regulate link or the email route specified in RBI’s press release.',
+      'If you already have a complaint with a bank or NBFC, continue using the entity’s currently published complaint channels and retain the complaint reference, dates, replies and supporting records. Do not wait for these draft amendments to take effect.',
+      'For an unresolved eligible complaint, check the current Reserve Bank–Integrated Ombudsman Scheme, 2026 and its coverage and filing conditions separately; do not assume the draft announcement changes the present route.',
+      'Before relying on any proposed new tracking, disclosure or resolution feature, wait for final directions and the relevant regulated entity’s implementation notice.'
+    ],
+    limits: 'Announcement date: 11 December 2026. Independent source check: 11 December 2026. Public-feedback deadline: 1 January 2027. No effective date is stated in the press release for the proposed amendments. The RBI release summarises the policy focus and lists eight entity-specific draft documents; it does not establish a single identical operational rule for every category. The drafts are not current operative customer entitlements. No new complaint time limit, compensation, refund, escalation outcome or guaranteed resolution period is inferred. Existing RB-IOS 2026 remains a separate current mechanism; its coverage and conditions must be checked independently.'
+  },
   {
     slug: 'rbi-rural-cooperative-bank-housing-loan-tenor-moratorium-april-2027',
     title: 'RBI finalises rural co-operative bank housing-loan rules: tenor and moratorium limits from April 2027',
