@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-08'
+export const WATCH_CHECKED_AT = '2026-12-12'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -3691,7 +3691,42 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Checked 5 December 2026. Announcement date: 4 December 2026. Premature-redemption date: 7 December 2026. RBI’s calendar request window was 6–27 November 2026 and is closed. ₹12,613 per unit applies only to SGB 2021–22 Series VIII for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote or a recommendation to redeem.'
   },
+,
 
+  {
+    slug: 'rbi-extends-loknete-rd-appa-kshirsagar-bank-directions-march-2027',
+    title: 'RBI extends restrictions on Loknete R.D. (Appa) Kshirsagar Sahakari Bank through 16 March 2027',
+    summary: 'RBI has extended its directions on the Niphad, Nashik co-operative bank for a further three months from close of business on 16 December 2026 through close of business on 16 March 2027, subject to review. All other terms remain unchanged. The extension is not an assurance about the bank’s financial position.',
+    category: 'Bank deposits',
+    checkedAt: '2026-12-12',
+    publishedAt: '2026-12-12',
+    announcementDate: '2026-12-11',
+    eventDate: '2027-03-16',
+    dateLabel: 'Extended directions end · close of business',
+    statusLabel: 'Directions extended',
+    source: 'https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64177',
+    sourceLabel: 'RBI Press Release 2026-2027/1699: extension of directions on Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad',
+    sourceLocation: 'RBI press release dated 11 December 2026, paragraphs 1–4: original direction dated 15 December 2025; prior extension to 16 December 2026; further three-month extension through close of business on 16 March 2027, subject to review; other terms unchanged; extension is not an indication that RBI is satisfied with the bank’s financial position.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61831', label: 'RBI original direction notice dated 16 December 2025: restrictions, depositor withdrawal prohibition, permitted exceptions and DICGC information' }
+    ],
+    audience: 'Depositors and account holders of Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Taluka Niphad, District Nashik, Maharashtra. This is a bank-specific direction, not a rule for other co-operative banks.',
+    facts: [
+      'RBI announced on 11 December 2026 that the directions issued to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd. will be extended for a further three months, from close of business on 16 December 2026 through close of business on 16 March 2027, subject to review.',
+      'The 11 December extension notice explicitly says all other terms and conditions of the original direction remain unchanged. It does not announce a relaxation of the restrictions or a new depositor withdrawal allowance.',
+      'RBI’s original public notice dated 16 December 2025 said the bank must not allow withdrawals from savings, current or other depositor accounts, while permitting only the specific exceptions stated in the underlying direction. It also restricted lending, investments, fresh deposits and other activities without prior written RBI approval, subject to stated exceptions.',
+      'The original notice said eligible depositors may be entitled to a DICGC deposit-insurance claim up to ₹5,00,000 in the same capacity and same right, subject to the DICGC Act, depositor willingness and due verification. This is not an assurance that every depositor or every balance will receive that amount.',
+      'RBI expressly cautioned in the 11 December 2026 extension that the extension or modification should not by itself be construed as RBI being satisfied with the bank’s financial position.',
+      'This is a separate institution from Nasik Jilha Mahila Vikas Sahakari Bank Ltd. and must not be confused with that bank’s separate ₹35,000 withdrawal cap or its March 2027 direction.'
+    ],
+    actions: [
+      'If you hold an account at this exact Niphad bank, do not assume the extension permits routine withdrawals. Ask the bank for the current copy of the RBI direction and the specific permitted exceptions applicable to your account or transaction.',
+      'If you believe you may qualify for a DICGC claim, contact the bank for the claim and verification status and consult DICGC’s official depositor information. Do not treat the ₹5 lakh statutory ceiling as an automatic payment or as confirmation of an individual claim.',
+      'Keep account statements, deposit receipts, identity and nomination records, and any communication or claim acknowledgement safely available.',
+      'Do not apply the terms of this direction to Nasik Jilha Mahila Vikas Sahakari Bank or any other co-operative bank; each institution has its own RBI order.'
+    ],
+    limits: 'Checked 12 December 2026. Latest extension announced 11 December 2026. The extension begins after close of business on 16 December 2026 and runs through close of business on 16 March 2027, subject to review. RBI says all other terms remain unchanged. The original public notice describes a prohibition on depositor withdrawals subject to exceptions in the underlying direction; the complete operative directive should be obtained from the bank/RBI before relying on any exception. DICGC cover is subject to statutory eligibility, same-capacity/same-right aggregation, willingness and verification; no automatic payout, amount for an individual depositor, processing date or claim outcome is inferred. RBI expressly says the extension is not an assurance about the bank’s financial position. This is not the separate Nasik Jilha Mahila Vikas Sahakari Bank case.'
+  },
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
