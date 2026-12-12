@@ -3691,7 +3691,6 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Checked 5 December 2026. Announcement date: 4 December 2026. Premature-redemption date: 7 December 2026. RBI’s calendar request window was 6–27 November 2026 and is closed. ₹12,613 per unit applies only to SGB 2021–22 Series VIII for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote or a recommendation to redeem.'
   },
-,
 
   {
     slug: 'rbi-extends-loknete-rd-appa-kshirsagar-bank-directions-march-2027',
