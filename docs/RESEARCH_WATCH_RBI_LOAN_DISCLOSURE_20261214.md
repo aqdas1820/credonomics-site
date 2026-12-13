@@ -10,7 +10,7 @@
 
 ## Editorial scope
 
-Added one data-driven Research Watch item describing RBI's nine entity-specific draft amendment directions on disclosure of interest rates on loans. The article uses the commercial-bank draft as a clearly labelled example and avoids treating its proposed 1 April 2027 commencement date as a final effective date for all regulated entities.
+Added two data-driven Research Watch items: (1) RBI's 8 December consultation package with nine entity-specific draft directions on loan-interest-rate disclosures; and (2) RBI's 11 December consultation package with eight entity-specific draft directions on internal grievance redress. Both are clearly labelled as drafts, with their separate feedback deadlines. The loan-disclosure article uses the commercial-bank draft as a clearly labelled example and avoids treating its proposed 1 April 2027 commencement date as a final effective date for all regulated entities.
 
 ## Primary sources
 
@@ -24,6 +24,17 @@ Added one data-driven Research Watch item describing RBI's nine entity-specific 
 - NBFCs: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5251
 - All India Financial Institutions: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5252
 - Housing Finance Companies: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5253
+
+RBI internal grievance-redress consultation (11 December 2026):
+- Press release: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187
+- Commercial Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256
+- Small Finance Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5257
+- Payments Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5258
+- Local Area Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5259
+- Regional Rural Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5260
+- Urban Co-operative Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5261
+- Rural Co-operative Banks: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5262
+- NBFCs: https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5263
 
 ## Editorial safeguards
 
