@@ -44,4 +44,16 @@ RBI internal grievance-redress consultation (11 December 2026):
 - No ranking formulas or financial product calculations changed.
 - Existing Amex November coverage was re-read. Its current entry already separates the credit-card-only eligible refund/reversal adjustment from a resulting credit-balance refund request, records the conditional ₹50,000 document note, and notes that charge cards are excluded from the late-fee change. No duplicate article was added.
 
-This is a research/PR evidence note only. It does not assert production publication or deployment.
+## Release evidence
+
+- PR: https://github.com/aqdas1820/credonomics-site/pull/264
+- Merged commit: `3b80ca252d61418772db9ff43b3587299d7cd285`
+- Merge result: successful squash merge to `main`.
+- Vercel production deployment: `dpl_72kzXBCHkQgeniLUx9veCdQN9uAt`
+- Deployed commit: `3b80ca252d61418772db9ff43b3587299d7cd285`
+- Deployment state: `READY` (14 December 2026).
+- Prebuild: 29 test files / 177 tests passed; TypeScript completed; IPO dashboard generated 41 records; search index generated 183 entries.
+- Next.js production build: compiled, generated 395 static pages, and deployment completed. Existing non-blocking lint/autoprefixer warnings were emitted.
+- Public Research Watch and December bulletin routes were re-opened after deployment; the web index still returned the pre-release 8 December snapshot during this check. The Vercel production deployment itself is READY and aliases include `www.credonomics.in` and `credonomics.in`; live rendered content refresh remains to be confirmed independently.
+- Original pre-release main / rollback SHA: `d571d6138707aa42735ce0d542e265f6e010a28b`; preserved as branch `backup/pre-rbi-loan-disclosure-20261214`.
+- No payment, authentication, customer/financial record, infrastructure, secret, paid-resource, automation-schedule or card-ranking changes were made.
