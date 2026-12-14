@@ -35,11 +35,11 @@ export type AutoCardCatalogRecord = {
 }
 
 export const autoCardCatalogMeta = {
-  "generatedAt": "2026-12-10T16:56:06.628Z",
+  "generatedAt": "2026-12-14T17:33:20.032Z",
   "sourceCount": 14,
   "successfulSources": 11,
   "failedSources": 3,
-  "recordCount": 239,
+  "recordCount": 237,
   "failedIssuers": [
     "YES BANK",
     "IndusInd Bank",
@@ -55,7 +55,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK PRIVILEGE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -96,7 +96,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Neo Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -125,7 +125,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "lounge": 0,
       "premium": 0,
       "business": 0,
-      "lifetime-free": 63,
+      "lifetime-free": 59,
       "beginner": 22,
       "low-fee": 34,
       "co-branded": 0
@@ -136,7 +136,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "detectedPercentages": [
       {
         "value": 10,
-        "context": "enefit of up to ₹300* on Utility bill payment Monthly 2 times - Flat ₹120* off on Zomato 10%* off on Blinkit and BookMyShow Lifetime free offer valid from1 st November - 31 st December 2026 Joining Fee"
+        "context": "enefit of up to ₹300* on Utility bill payment Monthly 2 times - Flat ₹120* off on Zomato 10%* off on Blinkit and BookMyShow Joining Fee: ₹0 Annual Fee: ₹0 Know More Apply Now Lifetime free Lifestyl"
       }
     ]
   },
@@ -146,7 +146,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank My Zone Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -190,7 +190,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 799,
     "joiningFee": 799,
@@ -231,7 +231,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "FLIPKART AXIS BANK Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -275,7 +275,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank REWARDS Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -316,7 +316,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HORIZON Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -359,7 +359,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo Axis Bank Premium Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -400,7 +400,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "INDIANOIL AXIS BANK Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -453,7 +453,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Select Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -491,7 +491,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Scapia Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -549,7 +549,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK MAGNUS Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 12500,
     "joiningFee": 12500,
@@ -592,7 +592,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank ACE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 499,
     "joiningFee": 499,
@@ -663,7 +663,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank RuPay Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -710,7 +710,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Google Pay Flex Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -761,7 +761,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Reserve Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 50000,
     "joiningFee": 50000,
@@ -800,7 +800,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank MY Zone Easy Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -849,7 +849,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Airtel Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -904,7 +904,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Cashback Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -966,7 +966,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Easy Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1019,7 +1019,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Privilege Easy Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 1500,
     "joiningFee": 1500,
@@ -1058,7 +1058,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Atlas Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -1098,7 +1098,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank AURA Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "annualFee": 749,
     "joiningFee": 749,
@@ -1136,7 +1136,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Axis Bank Premium Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -1190,7 +1190,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Pride Platinum Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 250,
     "joiningFee": 0,
@@ -1231,7 +1231,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Pride Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 0,
@@ -1278,7 +1278,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Flipkart Axis Bank Super Elite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1333,7 +1333,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SpiceJet Axis Bank Voyage Black Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 2000,
     "joiningFee": 2000,
@@ -1371,7 +1371,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Samsung Axis Bank Infinite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 5000,
     "joiningFee": 5000,
@@ -1419,7 +1419,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Fibe Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1473,7 +1473,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Shoppers Stop Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1514,7 +1514,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SpiceJet Axis Bank Voyage Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 750,
     "joiningFee": 750,
@@ -1556,7 +1556,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Samsung Axis Bank Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 500,
@@ -1605,7 +1605,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Miles and More Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 3500,
     "joiningFee": 3500,
@@ -1649,7 +1649,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Freecharge Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 250,
     "joiningFee": 250,
@@ -1689,7 +1689,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Freecharge Plus Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 350,
@@ -1748,7 +1748,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank Signature Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1802,7 +1802,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIC Axis Bank Platinum Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1855,7 +1855,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK VISTARA SIGNATURE Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -1894,7 +1894,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK VISTARA Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 1500,
     "joiningFee": 1500,
@@ -1932,7 +1932,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Kwik Axis Bank Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 0,
     "joiningFee": 0,
@@ -1984,7 +1984,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Axis Bank Vistara Infinite Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 10000,
     "joiningFee": 10000,
@@ -2024,7 +2024,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AXIS BANK SUPERMONEY RuPay Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 500,
     "joiningFee": 0,
@@ -2067,7 +2067,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card application made easy",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2099,7 +2099,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Choose your Credit Card",
     "sourceUrl": "https://www.axis.bank.in/cards/credit-card",
     "catalogueUrl": "https://www.axis.bank.in/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2131,7 +2131,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "CASHBACK SBI Card",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxCashbackRate": 5,
     "shoppingRate": 5,
@@ -2179,7 +2179,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo SBI Card",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "travelRate": 3,
     "categories": [
@@ -2225,7 +2225,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SimplyCLICK SBI Card",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 499,
     "renewalFee": 499,
@@ -2266,7 +2266,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SBI Card Miles Elite",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 100000,
     "renewalFee": 100000,
@@ -2307,7 +2307,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SBI Card ELITE",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 6000,
     "renewalFee": 6000,
@@ -2345,7 +2345,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SBI Card PRIME",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 11000,
     "renewalFee": 11000,
@@ -2387,7 +2387,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe SBI Card SELECT BLACK",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 1499,
     "renewalFee": 1499,
@@ -2425,7 +2425,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe SBI Card PURPLE",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2460,7 +2460,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SimplySAVE SBI Card",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 100000,
     "joiningFee": 499,
@@ -2512,7 +2512,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SBI Card MILES PRIME",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 60000,
     "renewalFee": 60000,
@@ -2553,7 +2553,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "SBI Card MILES",
     "sourceUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
     "catalogueUrl": "https://www.sbicard.com/en/personal/sbi-credit-card.page",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "annualFee": 30000,
     "renewalFee": 30000,
@@ -2593,7 +2593,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Credit Cards",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -2625,7 +2625,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Types of Credit Cards",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "fuel",
@@ -2661,7 +2661,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndianOil Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2693,7 +2693,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tata Neu Plus Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2727,7 +2727,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe HDFC Bank Ultimo Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2759,7 +2759,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "PhonePe HDFC Bank Uno Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2791,7 +2791,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Marriott Bonvoy HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2823,7 +2823,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tata Neu Infinity HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2857,7 +2857,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Shoppers Stop Black HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2891,7 +2891,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Shoppers Stop HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2925,7 +2925,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy Ornge HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2959,7 +2959,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy BLCK HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -2993,7 +2993,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HDFC Bank UPI RuPay Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "upi"
@@ -3027,7 +3027,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Swiggy HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -3061,7 +3061,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Platinum Plus Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "fuel"
@@ -3095,7 +3095,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Visa Signature Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "loungeVisits": 1,
     "categories": [
@@ -3130,7 +3130,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Diners ClubMiles Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -3164,7 +3164,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Diners Club Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -3199,7 +3199,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Signature Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -3234,7 +3234,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "InterMiles HDFC Bank Platinum Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "travel"
@@ -3269,7 +3269,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Pine Labs HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3303,7 +3303,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Regalia Activ HDFC Bank Credit Card",
     "sourceUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
     "catalogueUrl": "https://www.hdfcbank.com/personal/pay/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -3337,7 +3337,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Get the best Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/sapphiro-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 3500,
     "joiningFee": 6500,
@@ -3419,7 +3419,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Find the ideal Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/compare-cards",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3464,7 +3464,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Pre-Approved Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/pre-approved-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -3514,7 +3514,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Personal Loan Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/personal-loan-on-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3572,7 +3572,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Rewards",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/credit-card-services/rewards",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3617,7 +3617,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Experience Program",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/experience",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxRewardRate": 25,
     "travelRate": 6,
@@ -3641,13 +3641,13 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     ],
     "categoryScores": {
       "cashback": 16,
-      "fuel": 52,
+      "fuel": 44,
       "travel": 290.5,
       "shopping": 24,
       "grocery": 0,
-      "dining": 44,
+      "dining": 40,
       "utilities": 8,
-      "upi": 24,
+      "upi": 20,
       "forex": 67.08,
       "lounge": 77,
       "premium": 105,
@@ -3713,10 +3713,9 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Alumni Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
-      "low-fee",
       "co-branded"
     ],
     "categoryScores": {
@@ -3734,14 +3733,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "business": 0,
       "lifetime-free": 0,
       "beginner": 0,
-      "low-fee": 12,
-      "co-branded": 44
+      "low-fee": 0,
+      "co-branded": 32
     },
-    "detectedBenefits": [
-      "Assess your spending pattern: Identify where you spend most, such as shopping, travel, dining or fuel. Choose an ICICI Bank Credit Card that offers relevant benefits and reward points on your eligible spends.",
-      "Check fees and charges: Review the joining fee, annual fee and other applicable charges. Also check whether an annual fee waiver is available and the conditions that apply.",
-      "Read the applicable terms: Review the terms and conditions, including reward points redemption rules, spending caps, exclusions and other card-specific conditions."
-    ],
+    "detectedBenefits": [],
     "detectedPercentages": []
   },
   {
@@ -3750,7 +3745,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Types of Credit Cards in India",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -3794,9 +3789,11 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card fees and interest rates",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
+    "loungeVisits": 1,
     "categories": [
+      "lounge",
       "low-fee",
       "co-branded"
     ],
@@ -3810,17 +3807,17 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "utilities": 0,
       "upi": 0,
       "forex": 0,
-      "lounge": 0,
+      "lounge": 8,
       "premium": 0,
       "business": 0,
       "lifetime-free": 0,
       "beginner": 0,
-      "low-fee": 8,
-      "co-branded": 36
+      "low-fee": 12,
+      "co-branded": 44
     },
     "detectedBenefits": [
       "Joining Fee and Annual Fee",
-      "The Joining Fee is the initial cost of owning the Credit Card. It varies from bank to bank and also depends on the type of card. It is usually followed by an Annual Fee."
+      "The Joining Fee is the initial cost of owning the Credit Card. It varies from bank to bank and also depends on the type of Card. It is usually followed by an Annual Fee."
     ],
     "detectedPercentages": [
       {
@@ -3829,46 +3826,13 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 2.5,
-        "context": "old. If you spend beyond this limit, the bank will charge an over-the-limit fee which is ~2.50% on the amount spent beyond the credit limit. GST Goods and Service Tax (GST) is applicable on certain Credit"
+        "context": "hold. If you spend beyond this limit, the bank will charge an over-the-limit fee which is 2.50% on the amount spent beyond the credit limit. GST Goods and Services Tax (GST) is applicable on certain Credit"
       },
       {
         "value": 18,
-        "context": "n Credit Card transactions. Presently, the GST rate for banking and financial services is 18%. To know more about fees and charges please refer to the MITC - PDF (Most Important Terms and Conditions)."
+        "context": "n Credit Card transactions. Presently, the GST rate for banking and financial services is 18%. To know more about fees and charges please refer to the MITC (Most Important Terms and Conditions). You can"
       }
     ]
-  },
-  {
-    "id": "0d59a6b9485f66",
-    "issuer": "ICICI Bank",
-    "name": "Tips for secure Credit Card usage",
-    "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
-    "confidence": "low",
-    "categories": [
-      "beginner",
-      "co-branded"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 0,
-      "beginner": 39,
-      "low-fee": 0,
-      "co-branded": 32
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": []
   },
   {
     "id": "ebea267f097af7",
@@ -3876,7 +3840,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Cards: Dos and Don'ts",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "beginner",
@@ -3898,7 +3862,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       "lifetime-free": 0,
       "beginner": 43,
       "low-fee": 0,
-      "co-branded": 40
+      "co-branded": 44
     },
     "detectedBenefits": [],
     "detectedPercentages": []
@@ -3909,7 +3873,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I use my ICICI Bank Credit Card for international transactions?",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "forex"
@@ -3941,7 +3905,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I get a Loan on an ICICI Bank Credit Card?",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card/personal-loan-on-credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "shopping",
@@ -3999,7 +3963,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Advantage Blue Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4031,7 +3995,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Ascent Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4063,7 +4027,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Advantage Black Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4095,7 +4059,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Essential Credit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4127,7 +4091,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Sapphiro Business Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4159,7 +4123,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Coral Business Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4191,7 +4155,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Titanium Debit Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4223,7 +4187,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Purchase Card",
     "sourceUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
     "catalogueUrl": "https://www.icicibank.com/personal-banking/cards/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -4255,7 +4219,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "All IDFC FIRST Bank Credit Cards now come with Zero Forex Markup",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "forex"
@@ -4289,7 +4253,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "A Credit Card for Everyone",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -4326,7 +4290,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Explore our range of credit cards",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "premium",
@@ -4360,7 +4324,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Quantum+ Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/quantum-plus-credit-card?utm_source=website&utm_medium=PDPQuantum+&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 6.5,
     "maxRewardRate": 1,
@@ -4428,10 +4392,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4439,8 +4399,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4453,6 +4413,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4462,7 +4426,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "IndiGo IDFC Dual Cards",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/indigo-credit-card?utm_source=website&utm_medium=PDPIndigoIDFCFIRST&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 4999,
     "joiningFee": 4999,
@@ -4533,10 +4497,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4544,8 +4504,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4558,6 +4518,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4567,7 +4531,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Micro Enterprise Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/micro-enterprise-credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 0,
@@ -4638,10 +4602,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4649,8 +4609,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4663,6 +4623,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4672,7 +4636,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Get 100% guaranteed approval with an FD backed credit card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/quantum-plus-credit-card?utm_source=website&utm_medium=PDPQuantum+&utm_campaign=Knowmore",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 6.5,
     "maxRewardRate": 1,
@@ -4740,10 +4704,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4751,8 +4711,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4765,6 +4725,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4774,7 +4738,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Add-On Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/add-on-credit-card?utm_source=website&utm_medium=PDPAddonCC&utm_campaign=ApplyNow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 199,
     "renewalFee": 199,
@@ -4841,10 +4805,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4852,8 +4812,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4866,6 +4826,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4875,7 +4839,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "All our credit cards are UPI-ready",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/rupay-credit-card/steps-to-activate?utm_source=website&utm_medium=PDPAOCCUPIR&utm_campaign=ActivateUPI",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "maxRewardRate": 1,
@@ -4939,10 +4903,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -4950,8 +4910,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -4964,6 +4924,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -4973,7 +4937,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Apply for a credit card online",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "beginner",
@@ -5006,7 +4970,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card fees and charges",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/mitc?utm_source=website&utm_medium=PDPCCFC&utm_campaign=CheckNow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "maxRewardRate": 1,
@@ -5104,7 +5068,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Learn about Credit Card in Detail",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/first-select-vs-first-wealth-credit-card-comparison",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "feeWaiverSpend": 20000,
     "maxCashbackRate": 25,
@@ -5173,10 +5137,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -5184,8 +5144,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -5198,6 +5158,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -5207,7 +5171,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "FIRST Select vs. FIRST Wealth - Which credit card suits your financial planning?",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/first-select-vs-first-wealth-credit-card-comparison",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "feeWaiverSpend": 20000,
     "maxCashbackRate": 25,
@@ -5276,10 +5240,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -5287,8 +5247,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -5301,6 +5261,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -5310,7 +5274,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Metal credit cards: Redefining luxury for sophisticated minimalists",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/luxury-lifestyle-why-metal-credit-card-are-worth-the-hype",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 8,
     "joiningFee": 5999,
@@ -5380,10 +5344,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -5391,8 +5351,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -5405,6 +5365,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -5414,7 +5378,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Compare Credit Card Fees & Benefits",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5448,7 +5412,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Things to keep in mind when applying for a credit card online",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "low-fee",
@@ -5483,7 +5447,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Are there any EMI conversion charges on my IDFC FIRST Bank Credit Card",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5515,7 +5479,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I apply for an add-on card?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/add-on-credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 199,
     "renewalFee": 199,
@@ -5582,10 +5546,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -5593,8 +5553,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -5607,6 +5567,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -5616,7 +5580,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I pay my Credit Card bill online via NEFT?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "shopping"
@@ -5648,7 +5612,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I use my Credit Card for international transactions?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card/wow",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 750,
@@ -5718,10 +5682,6 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 1,
-        "context": "Lifetime Free IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Ashva Credit Card 1% Forex Metal ₹2,999 Mayura Credit Card Zero Forex Metal ₹5,999 Diamond Reserve Zero Forex Travel ₹3,"
-      },
-      {
-        "value": 1,
         "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       },
       {
@@ -5729,8 +5689,8 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
         "context": "e Free Hello Cashback Cashback UPI-ready FD- Backed​ FIRST EARN Virtual FD-Backed 1% Cashback FIRST SWYP EMI OfferMax ₹499 Discover Hello Cashback Credit Card Cashback for everyone, for eve"
       },
       {
-        "value": 7.25,
-        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.25% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
+        "value": 7.5,
+        "context": "& Calculators View All FCNR Interest Rates Discover Catch it before it's gone Earn up to 7.50% p.a. on Fixed Deposit Book Now Money Transfer View All Send Money to India - Wire Transfer RemitFIRST2India"
       },
       {
         "value": 7.25,
@@ -5743,6 +5703,10 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       {
         "value": 1,
         "context": "Zero Forex Travel FIRST WOW! Zero Forex Travel Lifetime Free FIRST EARN Virtual 1% Cashback ₹499 IndiGo IDFC FIRST Dual Card Travel Lifestyle ₹4,999 Zero Forex & Travel Credit Cards FIR"
+      },
+      {
+        "value": 1,
+        "context": "PI ₹199 Hello Cashback Cashback UPI-ready FD-Backed FIRST EARN Virtual FD-Backed 1% Cashback FIRST Power & Power+ Rewards UPI ₹199 FIRST WOW! Black FD-Backed Virtual Travel IndiGo IDFC"
       }
     ]
   },
@@ -5752,7 +5716,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Can I withdraw cash using my Credit Card?",
     "sourceUrl": "https://www.idfcfirstbank.com/finfirst-blogs/credit-card/key-factors-for-credit-card-cash-withdrawal",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -5784,7 +5748,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "I already have an IDFC FIRST Bank Credit Card. Can I apply for another one?",
     "sourceUrl": "https://www.idfcfirstbank.com/credit-card",
     "catalogueUrl": "https://www.idfcfirstbank.com/credit-card",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -5816,7 +5780,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Platinum Maxima Plus Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 2.8,
     "maxRewardRate": 2.8,
@@ -5876,7 +5840,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Icon Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/icon-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 6,
     "maxRewardRate": 6,
@@ -5942,7 +5906,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Benefits for Cookies Credit Card",
     "sourceUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards/cookies-credit-card",
     "catalogueUrl": "https://www.rblbank.com/personal-banking/cards/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "feeWaiverSpend": 5000,
     "maxCashbackRate": 10,
@@ -6016,44 +5980,12 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     ]
   },
   {
-    "id": "86854710aa3c80",
-    "issuer": "Kotak Mahindra Bank",
-    "name": "Get your Lifetime Free Kotak League Credit Card",
-    "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
-    "confidence": "low",
-    "categories": [
-      "lifetime-free"
-    ],
-    "categoryScores": {
-      "cashback": 0,
-      "fuel": 0,
-      "travel": 0,
-      "shopping": 0,
-      "grocery": 0,
-      "dining": 0,
-      "utilities": 0,
-      "upi": 0,
-      "forex": 0,
-      "lounge": 0,
-      "premium": 0,
-      "business": 0,
-      "lifetime-free": 59,
-      "beginner": 0,
-      "low-fee": 0,
-      "co-branded": 0
-    },
-    "detectedBenefits": [],
-    "detectedPercentages": []
-  },
-  {
     "id": "045011156a2b92",
     "issuer": "Kotak Mahindra Bank",
     "name": "Types of Credit Cards in India Offered by Kotak Mahindra Bank",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/get-movie-credit-cards.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 750,
     "joiningFee": 0,
@@ -6163,7 +6095,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Key features and benefits of Kotak bank Credit Card",
     "sourceUrl": "https://www.kotak.com/en/stories-in-focus/cards/credit-cards/what-is-a-credit-card-what-are-the-credit-card-benefits.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -6213,7 +6145,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Interest Rates & Charges",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/credit-card-services/credit-card-payments.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -6261,7 +6193,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Things to Know Before Applying for a Credit Card",
     "sourceUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards/credit-card-services/credit-card-payments.html",
     "catalogueUrl": "https://www.kotak.com/en/personal-banking/cards/credit-cards.html",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -6309,7 +6241,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Presenting AU Credit Cards, A World of Limitless Possibilities.",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -6341,7 +6273,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Zenith+ Credit Card",
     "sourceUrl": "https://www.au.bank.in/premium-banking/credit-cards/zenith-plus-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "fuelRate": 1,
     "surchargeWaiverRate": 1,
@@ -6416,7 +6348,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Ananta Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/ananta-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 2000,
     "joiningFee": 2000,
@@ -6498,11 +6430,11 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
       },
       {
         "value": 15,
-        "context": "ul transaction within 30 days of card issuance. Know More Always on Savings Earn up to 15% instant discount on Amazon Fashion every month (max cashback Rs. 500 per month) Know More Earn up to 15 % i"
+        "context": "ul transaction within 30 days of card issuance. Know More Always on Savings Earn up to 15% cashback on Amazon Fashion every month (max cashback Rs. 500 per month) Know More Earn up to 15 % instant d"
       },
       {
         "value": 15,
-        "context": "unt on Amazon Fashion every month (max cashback Rs. 500 per month) Know More Earn up to 15 % instant discount on Dining with District App every month max cashback Rs. 500 per month Know More Earn up t"
+        "context": "ack on Amazon Fashion every month (max cashback Rs. 500 per month) Know More Earn up to 15 % instant discount on Dining with District App every month max cashback Rs. 500 per month Know More Earn up t"
       },
       {
         "value": 15,
@@ -6520,7 +6452,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Laksya Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/laksya-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 1000,
     "joiningFee": 1000,
@@ -6626,7 +6558,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Tejas Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/tejas-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 500,
     "joiningFee": 500,
@@ -6732,7 +6664,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Prathama Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/prathama-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 100,
     "joiningFee": 100,
@@ -6815,7 +6747,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "LIT Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/lit-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 5,
     "fuelRate": 1,
@@ -6898,7 +6830,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "CA Metal Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/ca-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 25,
     "maxRewardRate": 25,
@@ -6977,7 +6909,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AU CS Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/au-cs-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 25,
     "maxRewardRate": 25,
@@ -7075,7 +7007,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Vetta Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/vetta-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "feeWaiverSpend": 90,
     "maxCashbackRate": 1,
@@ -7164,7 +7096,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Spont Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/au-spont-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 299,
     "renewalFee": 299,
@@ -7244,7 +7176,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "NOMO Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/nomo-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "joiningFee": 199,
     "fuelRate": 1,
@@ -7322,7 +7254,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Traverse Credit Card for NRIs",
     "sourceUrl": "https://www.au.bank.in/premium-banking/credit-cards/traverse-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 6,
     "renewalFee": 6,
@@ -7398,7 +7330,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "CheQ AU Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/cheq-au-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxRewardRate": 12,
     "diningRate": 12,
@@ -7446,7 +7378,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Paytm AU Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/paytm-au-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxRewardRate": 5,
     "travelRate": 5,
@@ -7496,7 +7428,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Altura Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards/altura-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -7532,7 +7464,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Corporate Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/commercial-credit-cards/corporate-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -7571,7 +7503,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Business Cashback Credit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/commercial-credit-cards/business-cashback-credit-card",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 1,
     "loungeVisits": 1,
@@ -7616,7 +7548,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Go through the Credit Card MITC or Key Fact Statement for details of applicable fees and charges.",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -7648,7 +7580,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any Annual fees applicable on my Credit Card?",
     "sourceUrl": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "low-fee",
@@ -7684,7 +7616,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any charge applicable for doing International transaction on Credit Card?",
     "sourceUrl": "https://www.au.bank.in/credit-cards/mitc(with-schedule-of-charges).pdf",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "forex",
@@ -7719,7 +7651,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Do I get Cashback or Reward Points for transactions done on my Add-on card?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "cashback"
@@ -7754,7 +7686,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "I have not received my monthly Credit Card statement, what can I do?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -7786,7 +7718,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Is there any exception to the kind of FDs that can be used to apply for an FD based Credit Card?",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "beginner"
@@ -7818,7 +7750,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "AU Royale Business Debit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7850,7 +7782,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Visa Business Gold Debit Card",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7882,7 +7814,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Cards",
     "sourceUrl": "https://www.au.bank.in/personal-banking/credit-cards",
     "catalogueUrl": "https://www.au.bank.in/personal-banking/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -7914,7 +7846,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit cards features",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/apple-pay/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "cashback",
@@ -7963,7 +7895,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Find the right card for you",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/compare/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "cashback",
@@ -8013,7 +7945,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC Taj Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/taj/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 110000,
     "joiningFee": 110000,
@@ -8112,7 +8044,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC TravelOne Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/travelone/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 4999,
     "joiningFee": 4999,
@@ -8210,7 +8142,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC Live+ Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/live-plus/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 999,
     "joiningFee": 999,
@@ -8317,7 +8249,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC Premier Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/premier/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 20000,
     "joiningFee": 12000,
@@ -8410,7 +8342,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC Visa Platinum Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/visa-platinum/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 0,
     "joiningFee": 0,
@@ -8478,7 +8410,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC RuPay Platinum Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-platinum-credit-card/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "maxCashbackRate": 5,
     "shoppingRate": 10,
@@ -8577,7 +8509,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "HSBC RuPay Cashback Credit Card",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 499,
     "joiningFee": 499,
@@ -8684,7 +8616,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card rewards",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/rewards/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "cashback",
@@ -8733,7 +8665,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Ultimate guide to cashback credit cards",
     "sourceUrl": "https://www.hsbc.co.in/credit-cards/",
     "catalogueUrl": "https://www.hsbc.co.in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "cashback"
@@ -8768,7 +8700,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Discover endless benefits & privileges with our range of Credit Cards",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "feeWaiverSpend": 4,
     "loungeVisits": 1,
@@ -8805,7 +8737,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Rewards Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "loungeVisits": 1,
     "categories": [
@@ -8842,7 +8774,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Standard Chartered EaseMyTrip Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxRewardRate": 20,
     "travelRate": 20,
@@ -8896,7 +8828,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Smart Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxCashbackRate": 2,
     "shoppingRate": 2,
@@ -8945,7 +8877,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Ultimate Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxCashbackRate": 5,
     "maxRewardRate": 5,
@@ -8991,7 +8923,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Platinum Rewards Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
@@ -9026,7 +8958,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Super Value Titanium Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxCashbackRate": 5,
     "maxRewardRate": 5,
@@ -9072,7 +9004,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Manhattan Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "maxCashbackRate": 5,
     "maxRewardRate": 5,
@@ -9116,7 +9048,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "DigiSmart Credit Card",
     "sourceUrl": "https://www.sc.com/in/credit-cards/",
     "catalogueUrl": "https://www.sc.com/in/credit-cards/",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "shopping"
@@ -9148,7 +9080,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Smart choices start here. Choose the Credit Card that fits you best",
     "sourceUrl": "https://www.federal.bank.in/celesta-credit-card",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "high",
     "annualFee": 3000,
     "joiningFee": 3000,
@@ -9246,7 +9178,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Instant Digital Card",
     "sourceUrl": "https://www.federal.bank.in/credit-cards",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "business"
@@ -9278,7 +9210,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit Card Bill payment",
     "sourceUrl": "https://www.federal.bank.in/credit-card-payment-options",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -9321,7 +9253,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Credit card EMI calculator",
     "sourceUrl": "https://www.federal.bank.in/credit-card-emi-calculator",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -9369,7 +9301,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "All About Federal Bank Credit Card",
     "sourceUrl": "https://www.federal.bank.in/credit-card-balance-transfer",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -9428,7 +9360,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Documents Required for Credit Card",
     "sourceUrl": "https://www.federal.bank.in/how-to-use-credit-cards-wisely",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "medium",
     "categories": [
       "travel",
@@ -9469,7 +9401,7 @@ export const autoCardCatalog: AutoCardCatalogRecord[] = [
     "name": "Best Credit Card Experience So Far",
     "sourceUrl": "https://www.federal.bank.in/credit-cards",
     "catalogueUrl": "https://www.federal.bank.in/credit-cards",
-    "fetchedAt": "2026-12-10T16:56:06.628Z",
+    "fetchedAt": "2026-12-14T17:33:20.032Z",
     "confidence": "low",
     "categories": [
       "co-branded"
