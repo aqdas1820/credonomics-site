@@ -1,72 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-11T19:22:44.161Z",
+    "generatedAt": "2026-12-14T18:59:26.099Z",
     "recordCount": 4,
     "nseCount": 4,
     "bseCount": 0,
-    "activeCount": 4,
-    "upcomingCount": 0,
+    "activeCount": 2,
+    "upcomingCount": 2,
     "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
   },
   "records": [
-    {
-      "slug": "lalbaba-engineering-ltd-821d110",
-      "companyName": "Lalbaba Engineering Limited",
-      "symbol": "LALBABA",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 400,
-        "priceBandHigh": 422,
-        "openDate": "2026-12-10",
-        "closeDate": "2026-12-14",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 1.0158943990669937,
-        "updatedAt": "2026-12-11T19:22:44.161Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=LALBABA&type=Active"
-      },
-      "sharesOffered": 16922502,
-      "sharesBid": 17191475,
-      "estimatedIssueValueCr": 714.13,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=LALBABA&type=Active",
-      "fetchedAt": "2026-12-11T19:22:44.161Z"
-    },
-    {
-      "slug": "social-worth-technologies-ltd-4cd081b",
-      "companyName": "Social Worth Technologies Limited",
-      "symbol": "FIBE",
-      "marketSegment": "mainboard",
-      "status": "open",
-      "securityType": "EQ",
-      "issue": {
-        "priceBandLow": 170,
-        "priceBandHigh": 179,
-        "openDate": "2026-12-10",
-        "closeDate": "2026-12-14",
-        "exchange": [
-          "NSE"
-        ]
-      },
-      "subscription": {
-        "total": 0.12962548097224927,
-        "updatedAt": "2026-12-11T19:22:44.161Z",
-        "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FIBE&type=Active"
-      },
-      "sharesOffered": 56524311,
-      "sharesBid": 7326991,
-      "estimatedIssueValueCr": 1011.79,
-      "marketSource": "NSE",
-      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=FIBE&type=Active",
-      "fetchedAt": "2026-12-11T19:22:44.161Z"
-    },
     {
       "slug": "atomberg-technologies-ltd-51980aa",
       "companyName": "Atomberg Technologies Limited",
@@ -84,17 +26,17 @@
         ]
       },
       "subscription": {
-        "total": 1.2808296368778984,
-        "updatedAt": "2026-12-11T19:22:44.161Z",
+        "total": 11.189316540597133,
+        "updatedAt": "2026-12-14T18:59:26.099Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active"
       },
       "sharesOffered": 57736392,
-      "sharesBid": 73950482,
+      "sharesBid": 646030766,
       "estimatedIssueValueCr": 733.25,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active",
-      "fetchedAt": "2026-12-11T19:22:44.161Z"
+      "fetchedAt": "2026-12-14T18:59:26.099Z"
     },
     {
       "slug": "oravel-stays-ltd-5edda94",
@@ -113,17 +55,63 @@
         ]
       },
       "subscription": {
-        "total": 0.33412935625116735,
-        "updatedAt": "2026-12-11T19:22:44.161Z",
+        "total": 0.5535388223111878,
+        "updatedAt": "2026-12-14T18:59:26.099Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active"
       },
       "sharesOffered": 1535867422,
-      "sharesBid": 513178393,
+      "sharesBid": 850162244,
       "estimatedIssueValueCr": 1996.63,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active",
-      "fetchedAt": "2026-12-11T19:22:44.161Z"
+      "fetchedAt": "2026-12-14T18:59:26.099Z"
+    },
+    {
+      "slug": "alps-digital-devices-ltd-d538638",
+      "companyName": "Alps Digital Devices Limited",
+      "symbol": "ADD",
+      "marketSegment": "sme",
+      "status": "upcoming",
+      "securityType": "SME",
+      "issue": {
+        "priceBandLow": 112,
+        "priceBandHigh": 118,
+        "openDate": "2026-12-15",
+        "closeDate": "2026-12-17",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "sharesOffered": 3445200,
+      "estimatedIssueValueCr": 40.65,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ADD&type=Active",
+      "fetchedAt": "2026-12-14T18:59:26.099Z"
+    },
+    {
+      "slug": "dasra-healthcare-ltd-0eb7b52",
+      "companyName": "Dasra Healthcare Limited",
+      "symbol": "DASRA",
+      "marketSegment": "sme",
+      "status": "upcoming",
+      "securityType": "SME",
+      "issue": {
+        "priceBandLow": 184,
+        "priceBandHigh": 194,
+        "openDate": "2026-12-15",
+        "closeDate": "2026-12-17",
+        "exchange": [
+          "NSE"
+        ]
+      },
+      "sharesOffered": 3750000,
+      "estimatedIssueValueCr": 72.75,
+      "marketSource": "NSE",
+      "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+      "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=DASRA&type=Active",
+      "fetchedAt": "2026-12-14T18:59:26.099Z"
     }
   ]
 }
