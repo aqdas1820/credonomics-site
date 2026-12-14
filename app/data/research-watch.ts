@@ -1620,13 +1620,14 @@ export const researchWatch: WatchItem[] = [
 {
   "slug": "rbi-draft-electronic-banking-safeguards-november-2026",
   "title": "RBI proposes payment-channel locks, customer-set limits and trusted-person checks",
-  "summary": "A 23 November draft would let bank customers disable digital-payment channels, set transaction and beneficiary limits, and use an account-wide Stop Switch. A voluntary Trusted Person Mechanism would add approval for certain high-value transfers; these are proposals, not current rules.",
+  "summary": "RBI’s 23 November draft would let bank customers disable digital-payment channels, set transaction and beneficiary limits, and use an account-wide Stop Switch. The public-comment deadline is 14 December 2026; a same-day recheck found no final directions in the reviewed RBI materials, so these remain proposals, not current rules.",
   "category": "Banking",
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-12-14",
   "publishedAt": "2026-11-23",
   "announcementDate": "2026-11-23",
   "eventDate": "2026-12-14",
-  "dateLabel": "RBI public comments due",
+  "dateLabel": "RBI public-comment deadline (14 December 2026)",
+  "updateNote": "Rechecked 14 December: the consultation’s stated feedback deadline is today. RBI’s press release specifies the date but no time-of-day cutoff. The RBI press-release register and linked draft package were checked again; no final directions superseding this consultation were identified in the reviewed materials. Do not treat proposed controls as live bank features.",
   "source": "https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64026",
   "sourceLabel": "RBI: Draft Amendment Directions for Preventive Safeguards for Electronic Banking Transactions",
   "sourceLocation": "Press Release 2026-2027/1548, paragraphs 1–3; supporting draft clauses are linked below across all seven bank categories.",
@@ -1666,7 +1667,7 @@ export const researchWatch: WatchItem[] = [
   ],
   "audience": "Customers of commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban co-operative banks and rural co-operative banks. Card controls would cover the relevant debit, credit and prepaid cards issued by those banks, subject to the stated PPI exceptions.",
   "facts": [
-    "RBI issued seven draft Amendment Directions on 23 November 2026, following feedback on its 9 April 2026 discussion paper. The drafts are open for comments from regulated entities, the public and other stakeholders through 14 December 2026. They are proposals, not final directions currently in force.",
+    "RBI issued seven draft Amendment Directions on 23 November 2026, following feedback on its 9 April 2026 discussion paper. The stated public-comment deadline is 14 December 2026. The RBI press-release register and linked draft package were rechecked on 14 December; no final directions superseding this consultation were identified in the reviewed materials. The drafts remain proposals, not final directions currently in force.",
     "For digital payment channels other than cards, the drafts would require banks to let customers disable one or more channels and later re-enable them with authentication. Optional customer-set controls would include per-transaction, per-beneficiary and daily limits for each channel, an aggregate daily limit across all digital payment channels, and time windows during which selected channels remain disabled.",
     "For debit, credit and prepaid cards, the drafts would require on/off controls and transaction-limit settings for domestic and international use at PoS, ATMs, online and contactless points, within the overall card limit set by the issuer. The card-specific clauses expressly exclude Gift PPI cards and Transit PPI cards.",
     "The proposed account-wide Stop Switch would immediately disable customer-initiated outward debits. It would not stop ongoing recurring mandates or standing instructions, lien marking, or bank-initiated debits to recover due charges or loan instalments. Inward credits would continue. While active, the draft would also prevent new customer-initiated debits, new payment mandates, new standing instructions and registration of UPI on new third-party payment applications.",
@@ -1682,7 +1683,7 @@ export const researchWatch: WatchItem[] = [
     "When comparing the proposal with your own account, check which of the seven bank categories applies and read that bank-category draft. The commencement clauses and some existing security-control references differ across categories.",
     "If you experience an unauthorised transaction now, use your bank's existing 24x7 fraud-reporting channel and preserve the complaint acknowledgement. Do not wait for this draft to become final or treat it as an automatic refund or compensation rule."
   ],
-  "limits": "Checked 23 November 2026. Announcement date: 23 November 2026. Public-comment deadline: 14 December 2026. This is a draft consultation, not an operative rule. Proposed commencement dates are 1 January 2027 for specified parts of the expanded negligence definition and 1 July 2027 (or earlier bank adoption) for the main controls and TPM, with clause references differing by bank category. The Stop Switch has explicit recurring-mandate, standing-instruction, lien and bank-recovery exceptions. TPM is voluntary and excludes linked-UPI payments, merchant payments and specified recurring payments. Gift PPI and Transit PPI cards are excluded from the card-specific clauses. The draft does not create an automatic refund, compensation or liability outcome for every fraudulent transaction; individual claims remain subject to the applicable final framework and facts."
+  "limits": "Announcement date: 23 November 2026. Independent recheck: 14 December 2026. Public-comment deadline date: 14 December 2026; RBI’s press release does not specify an intraday cutoff. The RBI press-release register and linked draft package were rechecked, and no final directions superseding this consultation were identified in the reviewed materials. This remains a draft consultation, not an operative rule. Proposed commencement dates are 1 January 2027 for specified parts of the expanded negligence definition and 1 July 2027 (or earlier bank adoption) for the main controls and TPM, with clause references differing by bank category. The Stop Switch has explicit recurring-mandate, standing-instruction, lien and bank-recovery exceptions. TPM is voluntary and excludes linked-UPI payments, merchant payments and specified recurring payments. Gift PPI and Transit PPI cards are excluded from the card-specific clauses. The draft does not create an automatic refund, compensation or liability outcome for every fraudulent transaction; individual claims remain subject to the applicable final framework and facts."
 },
 {
   "slug": "sgb-2021-22-series-i-premature-redemption-price-november-2026",
