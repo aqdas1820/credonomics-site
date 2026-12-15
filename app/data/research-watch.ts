@@ -3781,7 +3781,6 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 11 December 2026. Independent check: 14 December 2026. Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
   },
-,
 {
   "slug": "canara-bank-sms-alert-thresholds-january-2027",
   "title": "Canara Bank sets different SMS-alert thresholds for credits and debits from 1 January",
