@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-14'
+export const WATCH_CHECKED_AT = '2026-12-15'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -1622,11 +1622,12 @@ export const researchWatch: WatchItem[] = [
   "title": "RBI proposes payment-channel locks, customer-set limits and trusted-person checks",
   "summary": "A 23 November draft would let bank customers disable digital-payment channels, set transaction and beneficiary limits, and use an account-wide Stop Switch. A voluntary Trusted Person Mechanism would add approval for certain high-value transfers; these are proposals, not current rules.",
   "category": "Banking",
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-12-15",
   "publishedAt": "2026-11-23",
   "announcementDate": "2026-11-23",
   "eventDate": "2026-12-14",
-  "dateLabel": "RBI public comments due",
+  "dateLabel": "RBI public comments deadline passed",
+  "statusLabel": "Deadline passed",
   "source": "https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64026",
   "sourceLabel": "RBI: Draft Amendment Directions for Preventive Safeguards for Electronic Banking Transactions",
   "sourceLocation": "Press Release 2026-2027/1548, paragraphs 1–3; supporting draft clauses are linked below across all seven bank categories.",
@@ -3780,7 +3781,65 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 11 December 2026. Independent check: 14 December 2026. Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
   },
-
+,
+{
+  "slug": "canara-bank-sms-alert-thresholds-january-2027",
+  "title": "Canara Bank sets different SMS-alert thresholds for credits and debits from 1 January",
+  "summary": "From 1 January 2027, Canara Bank says instant SMS alerts for electronic banking transactions will be sent only for credits above ₹500 and debits above ₹200. Email notifications for all digital transactions continue where an email ID is registered and updated.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "announcementDate": "2026-12-01",
+  "eventDate": "2027-01-01",
+  "dateLabel": "Issuer-notified SMS-alert thresholds take effect",
+  "source": "https://www.canarabank.bank.in/what-s-new",
+  "sourceLabel": "Canara Bank official What's New notice, updated 1 December 2026",
+  "sourceLocation": "Canara Bank's official What's New page: customer notice immediately above the latest press-release links; specifies effective 01.01.2027, credit transactions above ₹500, debit transactions above ₹200, and continued email notifications for all digital transactions where an email ID is registered and updated.",
+  "audience": "Canara Bank customers who use SMS alerts to monitor electronic banking credits and debits.",
+  "facts": [
+    "Canara Bank's official notice, marked updated on 1 December 2026, says the revised alert policy takes effect on 1 January 2027.",
+    "From that date, instant SMS alerts will be sent only for credit transactions strictly above ₹500 and debit transactions strictly above ₹200. The two thresholds are different; the wording does not include transactions equal to the stated amounts.",
+    "Email notifications continue for all digital transactions where an email ID is registered and updated with the bank.",
+    "The notice concerns transaction-alert delivery. It does not say that the underlying transactions, payment channels, OTPs or every other bank communication are being discontinued."
+  ],
+  "actions": [
+    "Before 1 January 2027, check that your email ID is registered and updated with Canara Bank if you rely on electronic transaction notifications.",
+    "From the effective date, do not assume an SMS will arrive for a credit of ₹500 or less or a debit of ₹200 or less; use the bank's email notifications and account records as appropriate.",
+    "Keep the different credit and debit thresholds separate when reviewing alerts."
+  ],
+  "limits": "Independent check: 15 December 2026. The issuer page labels the notice updated 1 December 2026; it does not separately state the original announcement date. Effective date: 1 January 2027. Threshold wording is 'above', not 'at or above'. Email notifications are conditional on an email ID being registered and updated. The notice does not establish that OTPs, authentication messages or all other SMS categories stop, nor does it promise an alternative real-time channel for transactions below the thresholds."
+},
+{
+  "slug": "airtel-payments-bank-sms-alerts-january-2027",
+  "title": "Airtel Payments Bank to stop SMS alerts for transactions of ₹500 and below from 1 January",
+  "summary": "Airtel Payments Bank's current Savings Account and Wallet terms both state that from 1 January 2027 instant SMS alerts will be sent only for transactions above ₹500. For transactions of ₹500 or below, the bank may use in-app, push or other channels under its internal policies; email alerts apply where a verified email address is registered.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "eventDate": "2027-01-01",
+  "dateLabel": "Issuer terms' SMS-alert change takes effect",
+  "source": "https://www.airtelpayments.bank.in/static/terms-conditions/savings-account",
+  "sourceLabel": "Airtel Payments Bank Savings Account terms, clause 2.30; read with Wallet terms",
+  "sourceLocation": "Savings Account terms, clause 2.30 (transaction alerts), lines 500–503 in the current published document; Wallet terms, detailed clause 5, lines 369–370. Both specify the same 1 January 2027 effective date and ₹500 threshold. Savings Account terms state email alerts for verified registered addresses.",
+  "additionalSources": [
+    {
+      "url": "https://www.airtelpayments.bank.in/static/terms-conditions/wallet",
+      "label": "Airtel Payments Bank Wallet terms, detailed clause 5: same SMS threshold and email condition"
+    }
+  ],
+  "audience": "Airtel Payments Bank Savings Account and Wallet customers who rely on SMS transaction alerts.",
+  "facts": [
+    "The current Savings Account terms, clause 2.30, and the Wallet terms, detailed clause 5, both state that the change takes effect on 1 January 2027.",
+    "From that date, the bank says it will send instant SMS alerts for transactions exceeding ₹500; SMS alerts will not be sent for transactions of ₹500 or below.",
+    "For transactions at or below ₹500, the bank may provide alerts through in-app notifications, push notifications or other available channels, in accordance with its internal policies. The wording is discretionary and does not guarantee a push or in-app alert for every such transaction.",
+    "Email alerts are stated for customers with a verified email address registered with the bank.",
+    "The savings-account and wallet documents independently contain the same threshold. This summary is limited to those two product terms and does not extend the claim to other Airtel Payments Bank products."
+  ],
+  "actions": [
+    "Before 1 January 2027, check that the email address registered with Airtel Payments Bank is verified and accessible if you want to continue receiving email transaction alerts.",
+    "From the effective date, do not rely on SMS alerts for transactions of ₹500 or below in the covered Savings Account or Wallet products.",
+    "Check the app and account or wallet transaction history as well; alternative low-value alerts depend on the bank's internal policies."
+  ],
+  "limits": "Independent check: 15 December 2026. The current terms state the effective date as 1 January 2027 but do not separately identify the announcement/publication date of the amendment. The threshold is strictly 'exceeding ₹500'; transactions of exactly ₹500 are included in the no-SMS group. Alternative channels are discretionary, not guaranteed. Email alerts require a verified registered email address. The change is confined here to Savings Account and Wallet terms; it does not establish the status of OTPs, authentication messages or other products/communications, and it does not create any refund or compensation entitlement."
+}
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
