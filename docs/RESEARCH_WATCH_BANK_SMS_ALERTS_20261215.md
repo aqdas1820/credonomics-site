@@ -4,7 +4,7 @@
 - Original production main SHA: `c837a417f78b11c7b77a17c3e0cd2bb4fb84655c`.
 - Rollback reference: `backup/pre-sms-alert-updates-20261215`.
 - Feature branch: `research-watch/bank-sms-alert-thresholds-20261215`.
-- Data commit: `fdff7b7ac10e8aea2e226db0ccfcd0a98b6747bd`.
+- Data commit: `93a39702d86b89b46be4b672e81aeb6735756dcc` (array-separator type error corrected after first preview check).
 
 ## Candidate additions
 
