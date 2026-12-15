@@ -4,7 +4,7 @@
 - Original production main SHA: `c837a417f78b11c7b77a17c3e0cd2bb4fb84655c`.
 - Rollback reference: `backup/pre-sms-alert-updates-20261215`.
 - Feature branch: `research-watch/bank-sms-alert-thresholds-20261215`.
-- Data commit: `93a39702d86b89b46be4b672e81aeb6735756dcc` (array-separator type error corrected after first preview check).
+- Data commit: `769b53dd827a85c57bef32fa18e479172fc5c0b5`.
 
 ## Candidate additions
 
@@ -43,3 +43,17 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Research Watch task `6adc4a968f4881919162894e39d400bc` remains paused. Its latest recorded result is 29 October 2026 and the run-history response indicates additional historical records beyond the returned page.
 - Unit tests, TypeScript, generated search index and production build must pass before merge.
 - Production publication evidence must be appended after successful deployment, including final merge/deployment SHA, READY state and public route/source-link verification.
+
+
+## Additional RBI borrower update
+
+### Rural co-operative bank housing loans
+- RBI Circular 2026-27/329, issued 10 December 2026: https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13784
+- Independent check: 15 December 2026.
+- Effective date: 1 April 2027.
+- RCBs with deposits up to ₹1,000 crore (as at 31 March of the preceding financial year): housing-loan tenor maximum 20 years including moratorium; under-construction moratorium up to completion but not beyond 24 months from first disbursement.
+- Other RCBs: tenors including moratorium under Board-approved policies.
+- No moratorium for acquisition of completed homes.
+- Paragraph 68A also permits repair/addition/alteration finance subject to security and exposure rules.
+- No retroactive effect on existing loans is asserted.
+- Related RCB concentration-risk repeal: https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13785
