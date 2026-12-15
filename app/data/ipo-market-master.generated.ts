@@ -4,13 +4,13 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-14T18:59:26.099Z",
+  "generatedAt": "2026-12-15T22:56:41.074Z",
   "recordCount": 4,
   "nseCount": 4,
   "bseCount": 0,
   "activeCount": 2,
   "upcomingCount": 2,
-  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
+  "sourceStatus": "NSE unavailable · BSE SME unavailable · BSE mainboard 0 · preserved previous"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
