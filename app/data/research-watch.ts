@@ -3838,6 +3838,47 @@ export const researchWatch: WatchItem[] = [
     "Check the app and account or wallet transaction history as well; alternative low-value alerts depend on the bank's internal policies."
   ],
   "limits": "Independent check: 15 December 2026. The current terms state the effective date as 1 January 2027 but do not separately identify the announcement/publication date of the amendment. The threshold is strictly 'exceeding ₹500'; transactions of exactly ₹500 are included in the no-SMS group. Alternative channels are discretionary, not guaranteed. Email alerts require a verified registered email address. The change is confined here to Savings Account and Wallet terms; it does not establish the status of OTPs, authentication messages or other products/communications, and it does not create any refund or compensation entitlement."
+},
+{
+  "slug": "rbi-rural-cooperative-housing-loan-tenor-april-2027",
+  "title": "RBI revises rural co-operative bank housing-loan tenor and moratorium rules from April 2027",
+  "summary": "RBI's 10 December amendment, effective 1 April 2027, sets a maximum 20-year housing-loan tenor including moratorium for rural co-operative banks with deposits up to ₹1,000 crore. Larger RCBs may set tenors under Board-approved policies. Moratorium is limited to under-construction homes; completed-home purchases are excluded.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "announcementDate": "2026-12-10",
+  "eventDate": "2027-04-01",
+  "dateLabel": "RBI amendment directions take effect",
+  "source": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13784",
+  "sourceLabel": "RBI/2026-27/329: Rural Co-operative Banks – Credit Facilities Amendment Directions, 2026",
+  "sourceLocation": "RBI Circular dated 10 December 2026, paragraphs 3(1)(i)–(vii) and 4: revised housing-loan tenor and moratorium rules, new permission for repairs/additions/alterations finance, and commencement on 1 April 2027.",
+  "additionalSources": [
+    {
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13785",
+      "label": "RBI/2026-27/330: Rural Co-operative Banks – Concentration Risk Management Repeal Directions, 2026; related framework repeal takes effect 1 April 2027"
+    },
+    {
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx",
+      "label": "RBI official December 2026 circular index"
+    }
+  ],
+  "audience": "People applying for housing finance from rural co-operative banks, especially borrowers buying under-construction homes, and existing RCB housing-loan customers checking whether a future sanction or policy change applies to them.",
+  "facts": [
+    "RBI issued the amendment on 10 December 2026. Paragraph 4 says the amendments come into force on 1 April 2027; they are not yet effective on the 15 December 2026 check date.",
+    "For a rural co-operative bank whose deposits were up to ₹1,000 crore as at 31 March of the preceding financial year, housing-loan tenor must not exceed 20 years, including any moratorium period.",
+    "For those RCBs, a moratorium on an under-construction home loan may run up to completion of construction, but cannot exceed 24 months from the first disbursement.",
+    "Other RCBs may determine housing-loan tenors, including moratorium periods, under their Board-approved policies; the 20-year cap described for the up-to-₹1,000-crore category should not be applied to all RCBs.",
+    "A moratorium may be allowed only for housing loans for under-construction houses. RBI expressly says it shall not be allowed for loans to acquire completed houses.",
+    "The amendment also permits RCBs to extend additional finance for repairs, additions or alterations to a house/flat already financed by them, and need-based secured or otherwise appropriately secured finance for repairs or alterations to homes whether owner-occupied or tenant-occupied. The bank must assess the work and security under the amended directions.",
+    "The circular cross-refers to the 2026 Rural Co-operative Banks – Concentration Risk Management Directions for exposure limits. This summary does not reproduce or infer those separate limits."
+  ],
+  "actions": [
+    "If you plan to take an RCB housing loan on or after 1 April 2027, ask the bank which deposit-size category it falls into and request the applicable Board-approved policy and sanction terms.",
+    "For an under-construction property, confirm the permitted moratorium period and how it is counted from first disbursement; do not assume it can exceed 24 months for an RCB in the up-to-₹1,000-crore category.",
+    "For a completed home purchase, do not assume an EMI moratorium will be available under these amended RCB directions.",
+    "If you already have an RCB housing loan, ask the lender whether and how the amended provisions apply to your existing sanction; the circular does not state that existing loan tenors or EMIs automatically change.",
+    "If you need repair or alteration finance, ask the RCB about the security and exposure requirements under paragraph 68A and its applicable policy."
+  ],
+  "limits": "Announcement/circular date: 10 December 2026. Independent check: 15 December 2026. Effective date: 1 April 2027. The 20-year maximum applies to RCBs with deposits up to ₹1,000 crore as at 31 March of the preceding financial year and includes any moratorium. Other RCBs use Board-approved policies. Moratorium is limited to under-construction housing loans and, for the up-to-₹1,000-crore category, cannot exceed 24 months from first disbursement; completed-home acquisition loans are excluded. The circular does not specify retroactive treatment of already-sanctioned loans, so no automatic change to existing EMIs, tenors or contracts is claimed. Repair/alteration lending remains subject to security, valuation, exposure and bank-policy conditions; the separate concentration-risk limits are not restated here."
 }
 ]
 
