@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-14'
+export const WATCH_CHECKED_AT = '2026-12-15'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -1622,11 +1622,12 @@ export const researchWatch: WatchItem[] = [
   "title": "RBI proposes payment-channel locks, customer-set limits and trusted-person checks",
   "summary": "A 23 November draft would let bank customers disable digital-payment channels, set transaction and beneficiary limits, and use an account-wide Stop Switch. A voluntary Trusted Person Mechanism would add approval for certain high-value transfers; these are proposals, not current rules.",
   "category": "Banking",
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-12-15",
   "publishedAt": "2026-11-23",
   "announcementDate": "2026-11-23",
   "eventDate": "2026-12-14",
-  "dateLabel": "RBI public comments due",
+  "dateLabel": "RBI public comments deadline passed",
+  "statusLabel": "Deadline passed",
   "source": "https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64026",
   "sourceLabel": "RBI: Draft Amendment Directions for Preventive Safeguards for Electronic Banking Transactions",
   "sourceLocation": "Press Release 2026-2027/1548, paragraphs 1–3; supporting draft clauses are linked below across all seven bank categories.",
@@ -3780,7 +3781,105 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 11 December 2026. Independent check: 14 December 2026. Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
   },
-
+{
+  "slug": "canara-bank-sms-alert-thresholds-january-2027",
+  "title": "Canara Bank sets different SMS-alert thresholds for credits and debits from 1 January",
+  "summary": "From 1 January 2027, Canara Bank says instant SMS alerts for electronic banking transactions will be sent only for credits above ₹500 and debits above ₹200. Email notifications for all digital transactions continue where an email ID is registered and updated.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "announcementDate": "2026-12-01",
+  "eventDate": "2027-01-01",
+  "dateLabel": "Issuer-notified SMS-alert thresholds take effect",
+  "source": "https://www.canarabank.bank.in/what-s-new",
+  "sourceLabel": "Canara Bank official What's New notice, updated 1 December 2026",
+  "sourceLocation": "Canara Bank's official What's New page: customer notice immediately above the latest press-release links; specifies effective 01.01.2027, credit transactions above ₹500, debit transactions above ₹200, and continued email notifications for all digital transactions where an email ID is registered and updated.",
+  "audience": "Canara Bank customers who use SMS alerts to monitor electronic banking credits and debits.",
+  "facts": [
+    "Canara Bank's official notice, marked updated on 1 December 2026, says the revised alert policy takes effect on 1 January 2027.",
+    "From that date, instant SMS alerts will be sent only for credit transactions strictly above ₹500 and debit transactions strictly above ₹200. The two thresholds are different; the wording does not include transactions equal to the stated amounts.",
+    "Email notifications continue for all digital transactions where an email ID is registered and updated with the bank.",
+    "The notice concerns transaction-alert delivery. It does not say that the underlying transactions, payment channels, OTPs or every other bank communication are being discontinued."
+  ],
+  "actions": [
+    "Before 1 January 2027, check that your email ID is registered and updated with Canara Bank if you rely on electronic transaction notifications.",
+    "From the effective date, do not assume an SMS will arrive for a credit of ₹500 or less or a debit of ₹200 or less; use the bank's email notifications and account records as appropriate.",
+    "Keep the different credit and debit thresholds separate when reviewing alerts."
+  ],
+  "limits": "Independent check: 15 December 2026. The issuer page labels the notice updated 1 December 2026; it does not separately state the original announcement date. Effective date: 1 January 2027. Threshold wording is 'above', not 'at or above'. Email notifications are conditional on an email ID being registered and updated. The notice does not establish that OTPs, authentication messages or all other SMS categories stop, nor does it promise an alternative real-time channel for transactions below the thresholds."
+},
+{
+  "slug": "airtel-payments-bank-sms-alerts-january-2027",
+  "title": "Airtel Payments Bank to stop SMS alerts for transactions of ₹500 and below from 1 January",
+  "summary": "Airtel Payments Bank's current Savings Account and Wallet terms both state that from 1 January 2027 instant SMS alerts will be sent only for transactions above ₹500. For transactions of ₹500 or below, the bank may use in-app, push or other channels under its internal policies; email alerts apply where a verified email address is registered.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "eventDate": "2027-01-01",
+  "dateLabel": "Issuer terms' SMS-alert change takes effect",
+  "source": "https://www.airtelpayments.bank.in/static/terms-conditions/savings-account",
+  "sourceLabel": "Airtel Payments Bank Savings Account terms, clause 2.30; read with Wallet terms",
+  "sourceLocation": "Savings Account terms, clause 2.30 (transaction alerts), lines 500–503 in the current published document; Wallet terms, detailed clause 5, lines 369–370. Both specify the same 1 January 2027 effective date and ₹500 threshold. Savings Account terms state email alerts for verified registered addresses.",
+  "additionalSources": [
+    {
+      "url": "https://www.airtelpayments.bank.in/static/terms-conditions/wallet",
+      "label": "Airtel Payments Bank Wallet terms, detailed clause 5: same SMS threshold and email condition"
+    }
+  ],
+  "audience": "Airtel Payments Bank Savings Account and Wallet customers who rely on SMS transaction alerts.",
+  "facts": [
+    "The current Savings Account terms, clause 2.30, and the Wallet terms, detailed clause 5, both state that the change takes effect on 1 January 2027.",
+    "From that date, the bank says it will send instant SMS alerts for transactions exceeding ₹500; SMS alerts will not be sent for transactions of ₹500 or below.",
+    "For transactions at or below ₹500, the bank may provide alerts through in-app notifications, push notifications or other available channels, in accordance with its internal policies. The wording is discretionary and does not guarantee a push or in-app alert for every such transaction.",
+    "Email alerts are stated for customers with a verified email address registered with the bank.",
+    "The savings-account and wallet documents independently contain the same threshold. This summary is limited to those two product terms and does not extend the claim to other Airtel Payments Bank products."
+  ],
+  "actions": [
+    "Before 1 January 2027, check that the email address registered with Airtel Payments Bank is verified and accessible if you want to continue receiving email transaction alerts.",
+    "From the effective date, do not rely on SMS alerts for transactions of ₹500 or below in the covered Savings Account or Wallet products.",
+    "Check the app and account or wallet transaction history as well; alternative low-value alerts depend on the bank's internal policies."
+  ],
+  "limits": "Independent check: 15 December 2026. The current terms state the effective date as 1 January 2027 but do not separately identify the announcement/publication date of the amendment. The threshold is strictly 'exceeding ₹500'; transactions of exactly ₹500 are included in the no-SMS group. Alternative channels are discretionary, not guaranteed. Email alerts require a verified registered email address. The change is confined here to Savings Account and Wallet terms; it does not establish the status of OTPs, authentication messages or other products/communications, and it does not create any refund or compensation entitlement."
+},
+{
+  "slug": "rbi-rural-cooperative-housing-loan-tenor-april-2027",
+  "title": "RBI revises rural co-operative bank housing-loan tenor and moratorium rules from April 2027",
+  "summary": "RBI's 10 December amendment, effective 1 April 2027, sets a maximum 20-year housing-loan tenor including moratorium for rural co-operative banks with deposits up to ₹1,000 crore. Larger RCBs may set tenors under Board-approved policies. Moratorium is limited to under-construction homes; completed-home purchases are excluded.",
+  "category": "Banking",
+  "checkedAt": "2026-12-15",
+  "announcementDate": "2026-12-10",
+  "eventDate": "2027-04-01",
+  "dateLabel": "RBI amendment directions take effect",
+  "source": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13784",
+  "sourceLabel": "RBI/2026-27/329: Rural Co-operative Banks – Credit Facilities Amendment Directions, 2026",
+  "sourceLocation": "RBI Circular dated 10 December 2026, paragraphs 3(1)(i)–(vii) and 4: revised housing-loan tenor and moratorium rules, new permission for repairs/additions/alterations finance, and commencement on 1 April 2027.",
+  "additionalSources": [
+    {
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13785",
+      "label": "RBI/2026-27/330: Rural Co-operative Banks – Concentration Risk Management Repeal Directions, 2026; related framework repeal takes effect 1 April 2027"
+    },
+    {
+      "url": "https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx",
+      "label": "RBI official December 2026 circular index"
+    }
+  ],
+  "audience": "People applying for housing finance from rural co-operative banks, especially borrowers buying under-construction homes, and existing RCB housing-loan customers checking whether a future sanction or policy change applies to them.",
+  "facts": [
+    "RBI issued the amendment on 10 December 2026. Paragraph 4 says the amendments come into force on 1 April 2027; they are not yet effective on the 15 December 2026 check date.",
+    "For a rural co-operative bank whose deposits were up to ₹1,000 crore as at 31 March of the preceding financial year, housing-loan tenor must not exceed 20 years, including any moratorium period.",
+    "For those RCBs, a moratorium on an under-construction home loan may run up to completion of construction, but cannot exceed 24 months from the first disbursement.",
+    "Other RCBs may determine housing-loan tenors, including moratorium periods, under their Board-approved policies; the 20-year cap described for the up-to-₹1,000-crore category should not be applied to all RCBs.",
+    "A moratorium may be allowed only for housing loans for under-construction houses. RBI expressly says it shall not be allowed for loans to acquire completed houses.",
+    "The amendment also permits RCBs to extend additional finance for repairs, additions or alterations to a house/flat already financed by them, and need-based secured or otherwise appropriately secured finance for repairs or alterations to homes whether owner-occupied or tenant-occupied. The bank must assess the work and security under the amended directions.",
+    "The circular cross-refers to the 2026 Rural Co-operative Banks – Concentration Risk Management Directions for exposure limits. This summary does not reproduce or infer those separate limits."
+  ],
+  "actions": [
+    "If you plan to take an RCB housing loan on or after 1 April 2027, ask the bank which deposit-size category it falls into and request the applicable Board-approved policy and sanction terms.",
+    "For an under-construction property, confirm the permitted moratorium period and how it is counted from first disbursement; do not assume it can exceed 24 months for an RCB in the up-to-₹1,000-crore category.",
+    "For a completed home purchase, do not assume an EMI moratorium will be available under these amended RCB directions.",
+    "If you already have an RCB housing loan, ask the lender whether and how the amended provisions apply to your existing sanction; the circular does not state that existing loan tenors or EMIs automatically change.",
+    "If you need repair or alteration finance, ask the RCB about the security and exposure requirements under paragraph 68A and its applicable policy."
+  ],
+  "limits": "Announcement/circular date: 10 December 2026. Independent check: 15 December 2026. Effective date: 1 April 2027. The 20-year maximum applies to RCBs with deposits up to ₹1,000 crore as at 31 March of the preceding financial year and includes any moratorium. Other RCBs use Board-approved policies. Moratorium is limited to under-construction housing loans and, for the up-to-₹1,000-crore category, cannot exceed 24 months from first disbursement; completed-home acquisition loans are excluded. The circular does not specify retroactive treatment of already-sanctioned loans, so no automatic change to existing EMIs, tenors or contracts is claimed. Repair/alteration lending remains subject to security, valuation, exposure and bank-policy conditions; the separate concentration-risk limits are not restated here."
+}
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
