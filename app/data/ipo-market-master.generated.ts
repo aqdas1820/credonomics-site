@@ -4,80 +4,22 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-15T22:56:41.074Z",
+  "generatedAt": "2026-12-16T14:14:22.047Z",
   "recordCount": 4,
   "nseCount": 4,
   "bseCount": 0,
-  "activeCount": 2,
-  "upcomingCount": 2,
-  "sourceStatus": "NSE unavailable · BSE SME unavailable · BSE mainboard 0 · preserved previous"
+  "activeCount": 4,
+  "upcomingCount": 0,
+  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "atomberg-technologies-ltd-51980aa",
-    "companyName": "Atomberg Technologies Limited",
-    "symbol": "ATOMBERG",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 120,
-      "priceBandHigh": 127,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 11.189316540597133,
-      "updatedAt": "2026-12-14T18:59:26.099Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active"
-    },
-    "sharesOffered": 57736392,
-    "sharesBid": 646030766,
-    "estimatedIssueValueCr": 733.25,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ATOMBERG&type=Active",
-    "fetchedAt": "2026-12-14T18:59:26.099Z"
-  },
-  {
-    "slug": "oravel-stays-ltd-5edda94",
-    "companyName": "Oravel Stays Limited",
-    "symbol": "PRISMOYO",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 12,
-      "priceBandHigh": 13,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 0.5535388223111878,
-      "updatedAt": "2026-12-14T18:59:26.099Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active"
-    },
-    "sharesOffered": 1535867422,
-    "sharesBid": 850162244,
-    "estimatedIssueValueCr": 1996.63,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=PRISMOYO&type=Active",
-    "fetchedAt": "2026-12-14T18:59:26.099Z"
-  },
   {
     "slug": "alps-digital-devices-ltd-d538638",
     "companyName": "Alps Digital Devices Limited",
     "symbol": "ADD",
     "marketSegment": "sme",
-    "status": "upcoming",
+    "status": "open",
     "securityType": "SME",
     "issue": {
       "priceBandLow": 112,
@@ -88,19 +30,25 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
         "NSE"
       ]
     },
+    "subscription": {
+      "total": 1.46,
+      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ADD&type=Active"
+    },
     "sharesOffered": 3445200,
+    "sharesBid": 5030400,
     "estimatedIssueValueCr": 40.65,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ADD&type=Active",
-    "fetchedAt": "2026-12-14T18:59:26.099Z"
+    "fetchedAt": "2026-12-16T14:14:22.047Z"
   },
   {
     "slug": "dasra-healthcare-ltd-0eb7b52",
     "companyName": "Dasra Healthcare Limited",
     "symbol": "DASRA",
     "marketSegment": "sme",
-    "status": "upcoming",
+    "status": "open",
     "securityType": "SME",
     "issue": {
       "priceBandLow": 184,
@@ -111,11 +59,75 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
         "NSE"
       ]
     },
+    "subscription": {
+      "total": 0.46,
+      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=DASRA&type=Active"
+    },
     "sharesOffered": 3750000,
+    "sharesBid": 1714200,
     "estimatedIssueValueCr": 72.75,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=DASRA&type=Active",
-    "fetchedAt": "2026-12-14T18:59:26.099Z"
+    "fetchedAt": "2026-12-16T14:14:22.047Z"
+  },
+  {
+    "slug": "sillverton-industries-ltd-8fead61",
+    "companyName": "Sillverton Industries Limited",
+    "symbol": "SILLVERTON",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 68,
+      "priceBandHigh": 72,
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.9009889810262774,
+      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SILLVERTON&type=Active"
+    },
+    "sharesOffered": 42367648,
+    "sharesBid": 38172784,
+    "estimatedIssueValueCr": 305.05,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SILLVERTON&type=Active",
+    "fetchedAt": "2026-12-16T14:14:22.047Z"
+  },
+  {
+    "slug": "svatantra-microfin-ltd-fc5b7db",
+    "companyName": "Svatantra Microfin Limited",
+    "symbol": "SVATANTRA",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 104,
+      "priceBandHigh": 110,
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.12180705180723707,
+      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SVATANTRA&type=Active"
+    },
+    "sharesOffered": 142828578,
+    "sharesBid": 17397528,
+    "estimatedIssueValueCr": 1571.11,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SVATANTRA&type=Active",
+    "fetchedAt": "2026-12-16T14:14:22.047Z"
   }
 ]
