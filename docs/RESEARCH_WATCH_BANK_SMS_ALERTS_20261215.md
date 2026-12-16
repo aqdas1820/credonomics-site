@@ -57,3 +57,20 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Paragraph 68A also permits repair/addition/alteration finance subject to security and exposure rules.
 - No retroactive effect on existing loans is asserted.
 - Related RCB concentration-risk repeal: https://www.rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13785
+
+## Production publication evidence — 17 December 2026
+
+- Editorial publication batch: Canara Bank SMS thresholds; Airtel Payments Bank Savings Account and Wallet SMS thresholds; RBI rural co-operative bank housing-loan tenor/moratorium amendment.
+- Independent source-check date for these findings: 15 December 2026.
+- RBI circular announcement date: 10 December 2026; effective date: 1 April 2027.
+- Canara notice last-updated date: 1 December 2026; stated effective date: 1 January 2027; original announcement date not separately stated.
+- Airtel current terms checked: 15 December 2026; stated effective date: 1 January 2027; amendment announcement date not separately stated.
+- PR: https://github.com/aqdas1820/credonomics-site/pull/267 (merged).
+- Production merge/deployment commit: `786fb949fadcc3e9dab9c1ea87916d20f789feb9`.
+- Vercel deployment: `dpl_EVVrET81DxbVQieuFdiKwU3afcWM`; production state READY, target production, branch main; aliases include `www.credonomics.in` and `credonomics.in`; no alias error.
+- Vercel commit status: success.
+- Pre-merge main SHA: `80652dbd45d67e405c41fb2f2c85b83c4e41e588`.
+- Rollback reference: `backup/pre-publication-main-20261216`.
+- Build/test evidence recorded in the merged release workflow: 177 unit tests across 29 test files passed; TypeScript and preview checks passed. Production Vercel deployment reached READY.
+- Public verification limitation: the public-site crawler still returned a 14 December Research Watch snapshot for homepage, Research Watch and December bulletin. The Vercel production deployment itself is READY on the expected commit and owns both production aliases, but crawler-visible rendered-content freshness and direct sitemap retrieval were not independently confirmed in this run. Do not interpret crawler staleness as proof that the new content is absent; recheck the live routes directly.
+- No payment, authentication, customer/financial-record, infrastructure, secret or paid-resource changes. No automation schedules or ranking formulas changed. Daily 10 AM report remains untouched.
