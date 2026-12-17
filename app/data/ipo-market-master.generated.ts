@@ -4,13 +4,13 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-16T14:14:22.047Z",
-  "recordCount": 4,
-  "nseCount": 4,
+  "generatedAt": "2026-12-17T09:40:51.012Z",
+  "recordCount": 9,
+  "nseCount": 9,
   "bseCount": 0,
-  "activeCount": 4,
+  "activeCount": 9,
   "upcomingCount": 0,
-  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
+  "sourceStatus": "NSE API 9 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
@@ -31,17 +31,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 1.46,
-      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "total": 9.75,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ADD&type=Active"
     },
     "sharesOffered": 3445200,
-    "sharesBid": 5030400,
+    "sharesBid": 33596400,
     "estimatedIssueValueCr": 40.65,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ADD&type=Active",
-    "fetchedAt": "2026-12-16T14:14:22.047Z"
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
   },
   {
     "slug": "dasra-healthcare-ltd-0eb7b52",
@@ -60,17 +60,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.46,
-      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "total": 1.76,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=DASRA&type=Active"
     },
     "sharesOffered": 3750000,
-    "sharesBid": 1714200,
+    "sharesBid": 6615000,
     "estimatedIssueValueCr": 72.75,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=DASRA&type=Active",
-    "fetchedAt": "2026-12-16T14:14:22.047Z"
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
   },
   {
     "slug": "sillverton-industries-ltd-8fead61",
@@ -89,17 +89,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.9009889810262774,
-      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "total": 1.3778592571388433,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SILLVERTON&type=Active"
     },
     "sharesOffered": 42367648,
-    "sharesBid": 38172784,
+    "sharesBid": 58376656,
     "estimatedIssueValueCr": 305.05,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SILLVERTON&type=Active",
-    "fetchedAt": "2026-12-16T14:14:22.047Z"
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
   },
   {
     "slug": "svatantra-microfin-ltd-fc5b7db",
@@ -118,16 +118,161 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.12180705180723707,
-      "updatedAt": "2026-12-16T14:14:22.047Z",
+      "total": 0.16878431709934127,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SVATANTRA&type=Active"
     },
     "sharesOffered": 142828578,
-    "sharesBid": 17397528,
+    "sharesBid": 24107224,
     "estimatedIssueValueCr": 1571.11,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SVATANTRA&type=Active",
-    "fetchedAt": "2026-12-16T14:14:22.047Z"
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
+  },
+  {
+    "slug": "appl-containers-ltd-8824640",
+    "companyName": "APPL Containers Limited",
+    "symbol": "APPLCONTNR",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 774,
+      "priceBandHigh": 819,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 1.1279473583826054,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=APPLCONTNR&type=Active"
+    },
+    "sharesOffered": 2621500,
+    "sharesBid": 2956914,
+    "estimatedIssueValueCr": 214.7,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=APPLCONTNR&type=Active",
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
+  },
+  {
+    "slug": "carlsberg-india-ltd-de7a302",
+    "companyName": "Carlsberg India Limited",
+    "symbol": "CARLINDIA",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 404,
+      "priceBandHigh": 425,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.41823553389171436,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=CARLINDIA&type=Active"
+    },
+    "sharesOffered": 60493222,
+    "sharesBid": 25300415,
+    "estimatedIssueValueCr": 2570.96,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=CARLINDIA&type=Active",
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
+  },
+  {
+    "slug": "harit-industries-ltd-ddc5f71",
+    "companyName": "Harit Industries Limited",
+    "symbol": "HARITIND",
+    "marketSegment": "sme",
+    "status": "open",
+    "securityType": "SME",
+    "issue": {
+      "priceBandLow": 114,
+      "priceBandHigh": 120,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.93,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=HARITIND&type=Active"
+    },
+    "sharesOffered": 6139200,
+    "sharesBid": 5734800,
+    "estimatedIssueValueCr": 73.67,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=HARITIND&type=Active",
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
+  },
+  {
+    "slug": "hotel-polo-towers-ltd-44490ee",
+    "companyName": "Hotel Polo Towers Limited",
+    "symbol": "HOTELPOLO",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 255,
+      "priceBandHigh": 268,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.038463269328139094,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=HOTELPOLO&type=Active"
+    },
+    "sharesOffered": 11154928,
+    "sharesBid": 429055,
+    "estimatedIssueValueCr": 298.95,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=HOTELPOLO&type=Active",
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
+  },
+  {
+    "slug": "ujin-pharma-ltd-0d3e799",
+    "companyName": "Ujin Pharma Limited",
+    "symbol": "UJINPHARMA",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 145,
+      "priceBandHigh": 153,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.190285230919336,
+      "updatedAt": "2026-12-17T09:40:51.012Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=UJINPHARMA&type=Active"
+    },
+    "sharesOffered": 13405980,
+    "sharesBid": 2550960,
+    "estimatedIssueValueCr": 205.11,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=UJINPHARMA&type=Active",
+    "fetchedAt": "2026-12-17T09:40:51.012Z"
   }
 ]
