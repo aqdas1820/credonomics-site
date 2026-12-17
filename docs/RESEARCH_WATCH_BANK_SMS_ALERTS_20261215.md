@@ -74,3 +74,24 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Build/test evidence recorded in the merged release workflow: 177 unit tests across 29 test files passed; TypeScript and preview checks passed. Production Vercel deployment reached READY.
 - Public verification limitation: the public-site crawler still returned a 14 December Research Watch snapshot for homepage, Research Watch and December bulletin. The Vercel production deployment itself is READY on the expected commit and owns both production aliases, but crawler-visible rendered-content freshness and direct sitemap retrieval were not independently confirmed in this run. Do not interpret crawler staleness as proof that the new content is absent; recheck the live routes directly.
 - No payment, authentication, customer/financial-record, infrastructure, secret or paid-resource changes. No automation schedules or ranking formulas changed. Daily 10 AM report remains untouched.
+
+
+## Research Watch correction — Ujjivan SFB rate schedule recheck — 17 December 2026
+
+- Existing publication corrected in place: `ujjivan-sfb-fd-rd-rates-effective-19-november-2026` superseded by `ujjivan-sfb-fd-rd-rates-effective-11-december-2026`; no duplicate item added.
+- Current primary issuer source independently checked: https://www.ujjivansfb.bank.in/interest-rates
+- Supporting official issuer pages: https://www.ujjivansfb.bank.in/personal/deposits/latest-fixed-deposit-interest-rates and https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits
+- Current schedule effective date: 11 December 2026. Separate announcement date: not stated by the issuer. Independent recheck date: 17 December 2026.
+- Domestic FD below ₹3 crore, 3 years 1 day–3 years 6 months: 8.20% p.a.; eligible resident senior-citizen addition 0.50%, making 8.70% for that exact category/tenure.
+- Platina: 8.30% for 3 years 1 day–3 years 6 months, deposit above ₹1 crore and below ₹3 crore; non-callable, no part/pre-closure or auto-renewal, and no senior-citizen addition.
+- NRO and NRE schedules are distinct and do not receive senior-citizen additions; RD rate and eligibility are separately stated.
+- Previous November 19 schedule in the existing article was superseded. The corrected article does not generalise the headline rate to every tenure or product and does not assert a guaranteed return or recommend a deposit.
+- Source check also found no additional publication-worthy consumer effect from the RBI commercial-bank credit-card amendment dated 27 April 2026: it is a scheduled paragraph-reference update effective 1 April 2027, while the more-than-three-days trigger and charging only on the outstanding amount were already present in the current RBI card directions. No separate article was created to avoid presenting an unchanged consumer rule as new.
+- Current Research Watch task `6adc4a968f4881919162894e39d400bc` remains paused; its latest recorded research result is 29 October 2026. The visible run-history response reports additional records beyond the returned page, so historical coverage is not complete.
+- Pre-change main SHA: `c828eadc733c2d3f6aca5d37016155ad9d55d538`.
+- Rollback reference created from that exact SHA: `backup/pre-ujjivan-rate-refresh-20261217`.
+- Feature branch: `research-watch/ujjivan-fd-rate-recheck-20261217`.
+- Application change is limited to the existing Research Watch data item. No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules are changed. The separate daily 10 AM report is untouched.
+- Unit tests, TypeScript, production build, PR merge and production READY/public-route verification are pending this branch's CI and deployment; do not mark the correction live until those checks complete.
+
+- Initial Vercel preview for the first data commit ran all 177 unit tests across 29 files successfully, then TypeScript caught a missing comma at the Ujjivan object boundary. This was an editorial patch syntax error, not an application test failure. The boundary was corrected in a follow-up feature-branch commit; rerun the full preview pipeline before merge.

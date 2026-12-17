@@ -1453,35 +1453,40 @@ export const researchWatch: WatchItem[] = [
   ]
 },
 {
-  slug: 'ujjivan-sfb-fd-rd-rates-effective-19-november-2026',
-  title: 'Ujjivan SFB FD and RD rates from 19 November: up to 8.20% on Platina',
-  summary: 'The bank’s published schedule lists 8.10% for selected domestic/NRO/NRE FDs and RDs, and 8.20% for a separate ₹1–<₹3 crore non-callable Platina FD. Senior-citizen additions differ by product.',
+  slug: 'ujjivan-sfb-fd-rd-rates-effective-11-december-2026',
+  title: 'Ujjivan SFB revises FD and RD rates from 11 December: up to 8.70% for resident seniors',
+  summary: 'The bank’s current schedule, effective 11 December 2026, lists 8.20% for the 3-year-1-day to 3-year-6-month domestic FD band, plus 0.50% for eligible resident seniors. The separate ₹1–<₹3 crore Platina FD lists 8.30% but is non-callable and has no senior-citizen add-on.',
   category: 'Bank deposits',
-  checkedAt: '2026-11-25',
-  publishedAt: '2026-11-25',
-  eventDate: '2026-11-19',
-  dateLabel: 'Retail deposit rate schedule effective',
+  checkedAt: '2026-12-17',
+  publishedAt: '2026-12-17',
+  eventDate: '2026-12-11',
+  dateLabel: 'Revised deposit rate schedule effective',
   source: 'https://www.ujjivansfb.bank.in/interest-rates',
-  sourceLabel: 'Ujjivan Small Finance Bank: official interest-rates page',
-  sourceLocation: 'Interest Rates page sections: Platina Fixed Deposit, Domestic Fixed Deposits and Sampoorna Nidhi, NRO Term Deposits, Recurring Deposits and Sampoorna Lakshya, NRE Term Deposits, and Tax Saver FD. The page shows a published date of 19 November 2026 and states that each schedule is effective from 19 November 2026; it does not state a separate announcement date.',
-  audience: 'Resident customers comparing domestic FDs or RDs, NRO/NRE depositors and customers reviewing the separate Platina FD. The regular domestic/NRO/NRE schedules are for deposits below ₹3 crore; Platina is above ₹1 crore and below ₹3 crore.',
+  sourceLabel: 'Ujjivan Small Finance Bank: official interest-rates page, schedules effective 11 December 2026',
+  sourceLocation: 'Official interest-rates page sections: Platina Fixed Deposit, Domestic Fixed Deposits and Sampoorna Nidhi, NRO Term Deposits, Recurring Deposits and Sampoorna Lakshya, NRE Term Deposits and Tax Saver FD. The page states that applicable rates depend on the date and time funds are received.',
+  additionalSources: [
+    { url: 'https://www.ujjivansfb.bank.in/personal/deposits/latest-fixed-deposit-interest-rates', label: 'Ujjivan SFB latest FD interest-rate page with the 11 December 2026 schedule' },
+    { url: 'https://www.ujjivansfb.bank.in/personal/deposits/regular-fixed-deposits', label: 'Ujjivan SFB Regular Fixed Deposit product page and tenure-wise rates' }
+  ],
+  audience: 'Customers comparing Ujjivan SFB domestic fixed deposits, recurring deposits, NRO/NRE term deposits and the separate Platina product. Regular domestic/NRO/NRE schedules are for deposits below ₹3 crore; Platina applies to deposits above ₹1 crore and below ₹3 crore.',
   facts: [
-    'The bank’s official interest-rates page shows a published date of 19 November 2026 and says the domestic, NRO, NRE, RD, Platina and Tax Saver schedules are effective from 19 November 2026. It does not state a separate announcement date.',
-    'For domestic fixed deposits below ₹3 crore, the page lists 8.10% p.a. for 3 years 1 day to 3 years 6 months. Eligible resident senior citizens receive an additional 0.50%, making the listed rate 8.60% for that tenor.',
-    'The NRO term-deposit table lists the same 8.10% p.a. for 3 years 1 day to 3 years 6 months, but no senior-citizen additional rate.',
-    'The NRE term-deposit table lists 8.10% p.a. for 3 years 1 day to 3 years 6 months. NRE deposits have a minimum tenure of 1 year; the page says no interest is paid on closure within 1 year and no penalty is levied. For a partial withdrawal within 1 year, no interest is paid on the amount partially withdrawn and no penalty is levied. No senior-citizen additional rate applies.',
-    'Recurring deposits list 8.10% p.a. for 39–42 months. A resident senior citizen named as primary holder receives an additional 0.50% on eligible recurring deposits.',
-    'Platina is a separate non-callable deposit for amounts above ₹1 crore and below ₹3 crore. The page lists 8.20% p.a. for 3 years 1 day to 3 years 6 months, says part closure and pre-closure are unavailable, auto-renewal is unavailable, and no senior-citizen additional rate applies.',
-    'The Tax Saver FD table lists 7.20% p.a. for 5 years. The bank states that rates are subject to periodic changes and the applicable rate is based on the date and time the funds are received.'
+    'The bank’s current official interest-rates page states that the revised schedules are effective from 11 December 2026. The page does not separately identify an announcement date. This entry was independently rechecked on 17 December 2026.',
+    'For domestic fixed deposits below ₹3 crore, the bank lists 8.20% p.a. for 3 years 1 day to 3 years 6 months. Eligible resident senior citizens receive an additional 0.50%, giving a listed rate of 8.70% p.a. for that exact tenure band.',
+    'The domestic FD table lists other tenures separately: 7.55% for 2 years, 7.25% for 2 years 1 day to 3 years, 7.20% for more than 3 years 6 months to 5 years, and 7.30% for 5 years 1 day. The 8.20% headline is not available across all tenures.',
+    'The separate Platina domestic and non-resident FD table lists 8.30% p.a. for 3 years 1 day to 3 years 6 months. Platina requires a deposit above ₹1 crore and below ₹3 crore, is non-callable, does not allow part/pre-closure or auto-renewal, and does not receive the senior-citizen additional rate.',
+    'The NRO schedule lists 8.20% for the same 3-year-1-day to 3-year-6-month band and states that no additional senior-citizen rate applies. The NRE schedule also lists 8.20% for that band, with a one-year minimum tenure and no senior-citizen additional rate.',
+    'The recurring-deposit schedule lists 8.20% for 39–42 months. An additional 0.50% is listed for an eligible resident senior citizen named as the primary holder.',
+    'The Tax Saver FD table lists 7.20% for five years. The bank says applicable rates depend on the date and time the funds are received and may change periodically.',
+    'The bank’s regular FD page describes callable deposits and states a 1% penalty for withdrawals within six months. This differs materially from Platina’s non-callable terms.'
   ],
   actions: [
-    'Match the exact depositor category and tenor before comparing the headline rate; 8.10% applies only to the listed 3-year-1-day to 3-year-6-month band.',
-    'Check the senior-citizen addition by product: it is listed for eligible domestic FDs and resident senior RDs, not for NRO, NRE or Platina deposits.',
-    'For NRE deposits, note the one-year minimum and the no-interest/no-penalty treatment for closure within one year; partial withdrawal has a separate no-interest rule for the withdrawn amount.',
-    'Treat Platina as a separate ₹1 crore to below ₹3 crore non-callable product; confirm that no part/pre-closure and no auto-renewal are acceptable before comparing its rate.',
-    'Confirm the live rate in writing on the booking date; the bank says the applicable rate depends on the date and time the funds are received.'
+    'Before booking, match the exact product, depositor category, deposit amount and tenure against the bank’s live schedule; do not compare only the headline 8.20% or 8.70% figure.',
+    'For resident senior-citizen domestic FDs, confirm that the 0.50% additional rate applies to the selected product and tenure.',
+    'Do not treat the 8.30% Platina rate as a regular retail FD offer: it is for deposits above ₹1 crore and below ₹3 crore, is non-callable and has no senior-citizen add-on.',
+    'For NRO and NRE deposits, check their separate schedules and the absence of senior-citizen additions. NRE deposits have a one-year minimum and distinct early/partial-withdrawal treatment.',
+    'Confirm the applicable rate and premature-withdrawal terms with the bank at booking; the bank says the rate is based on the date and time it receives the funds.'
   ],
-  limits: 'Checked 25 November 2026. The bank page shows a published date of 19 November 2026 and an effective date of 19 November 2026; no separate announcement date is stated. The 8.10% domestic/NRO/NRE and RD rates apply only to specified tenors; the 8.20% Platina rate applies only to 3 years 1 day to 3 years 6 months and deposits above ₹1 crore but below ₹3 crore. Regular domestic/NRO/NRE schedules are for deposits below ₹3 crore. Senior-citizen additions differ by product. NRE early-closure and partial-withdrawal rules are stated separately. Rates may change and depend on the date/time funds are received. No prior-rate comparison or deposit recommendation is asserted.'
+  limits: 'Checked 17 December 2026. The bank’s current official schedule states an effective date of 11 December 2026; a separate announcement date is not stated. The 8.20% domestic rate applies only to deposits below ₹3 crore in the 3-year-1-day to 3-year-6-month band; eligible resident senior citizens receive an additional 0.50%. The 8.30% Platina rate is a separate non-callable product for deposits above ₹1 crore and below ₹3 crore and has no senior-citizen addition. NRO and NRE terms are separately stated and do not receive the senior-citizen addition. RD rates and eligibility differ from FD terms. The five-year Tax Saver FD rate is separately listed at 7.20%. Rates can change and depend on the date/time funds are received. No return comparison, deposit recommendation or claim about DICGC cover beyond the bank’s published disclosures is made.'
 },
 {
   slug: "sebi-ipo-prelisting-premium-investor-advisory-november-2026",
