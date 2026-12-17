@@ -1487,7 +1487,7 @@ export const researchWatch: WatchItem[] = [
     'Confirm the applicable rate and premature-withdrawal terms with the bank at booking; the bank says the rate is based on the date and time it receives the funds.'
   ],
   limits: 'Checked 17 December 2026. The bank’s current official schedule states an effective date of 11 December 2026; a separate announcement date is not stated. The 8.20% domestic rate applies only to deposits below ₹3 crore in the 3-year-1-day to 3-year-6-month band; eligible resident senior citizens receive an additional 0.50%. The 8.30% Platina rate is a separate non-callable product for deposits above ₹1 crore and below ₹3 crore and has no senior-citizen addition. NRO and NRE terms are separately stated and do not receive the senior-citizen addition. RD rates and eligibility differ from FD terms. The five-year Tax Saver FD rate is separately listed at 7.20%. Rates can change and depend on the date/time funds are received. No return comparison, deposit recommendation or claim about DICGC cover beyond the bank’s published disclosures is made.'
-}
+},
 {
   slug: "sebi-ipo-prelisting-premium-investor-advisory-november-2026",
   title: "SEBI warns investors not to rely on unofficial IPO pre-listing premiums",
