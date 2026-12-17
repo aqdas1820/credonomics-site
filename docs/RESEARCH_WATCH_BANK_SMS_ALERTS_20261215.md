@@ -93,3 +93,5 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Feature branch: `research-watch/ujjivan-fd-rate-recheck-20261217`.
 - Application change is limited to the existing Research Watch data item. No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules are changed. The separate daily 10 AM report is untouched.
 - Unit tests, TypeScript, production build, PR merge and production READY/public-route verification are pending this branch's CI and deployment; do not mark the correction live until those checks complete.
+
+- Initial Vercel preview for the first data commit ran all 177 unit tests across 29 files successfully, then TypeScript caught a missing comma at the Ujjivan object boundary. This was an editorial patch syntax error, not an application test failure. The boundary was corrected in a follow-up feature-branch commit; rerun the full preview pipeline before merge.
