@@ -2,14 +2,25 @@
 import type { IpoDiscoveryRecord } from './ipo-types'
 
 export const ipoDiscoveryMeta = {
-  "generatedAt": "2026-12-17T09:41:03.057Z",
+  "generatedAt": "2026-12-18T09:28:21.450Z",
   "source": "SEBI Public Issues",
   "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
-  "recordCount": 41,
+  "recordCount": 42,
   "note": "Discovery layer only. Financial ranking requires separately normalized offer-document data."
 } as const
 
 export const ipoDiscovery: IpoDiscoveryRecord[] = [
+  {
+    "id": "inox-air-products-limited-addendum-ba297d",
+    "companyName": "Inox Air Products Limited",
+    "filingTitle": "Inox Air Products Limited - Addendum to DRHP",
+    "filingDate": "2026-12-17",
+    "documentStage": "addendum",
+    "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/inox-air-products-limited-addendum-to-drhp_106339.html",
+    "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
+    "firstSeen": "2026-12-18T09:28:21.450Z",
+    "lastSeen": "2026-12-18T09:28:21.450Z"
+  },
   {
     "id": "neolite-zkw-lightings-limited-corrigendum-8edc85",
     "companyName": "NEOLITE ZKW LIGHTINGS LIMITED",
@@ -19,7 +30,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/neolite-zkw-lightings-limited-corrigendum-to-drhp_106288.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-15T22:56:52.562Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "phonepe-limited-corrigendum-5da679",
@@ -30,7 +41,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-09T16:28:44.660Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "master-chains-n-jewels-limited-addendum-e65243",
@@ -41,7 +52,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/master-chains-n-jewels-limited-addendum-to-drhp_103301.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-27T12:06:29.624Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "pride-hotels-limited-addendum-7bb675",
@@ -52,7 +63,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-23T12:22:55.024Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "chartered-speed-limited-addendum-to-the-drhp-addendum-f3e670",
@@ -63,7 +74,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-19T11:31:07.437Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "eldorado-agritech-limited-addendum-9f1ce7",
@@ -74,7 +85,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-19T11:31:07.437Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "learnfluence-education-limited-addendum-9a3266",
@@ -85,7 +96,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/learnfluence-education-limited-addendum-to-drhp_105776.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-16T11:04:56.126Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "sillverton-industries-limited-addendum-f3e9d2",
@@ -96,7 +107,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sillverton-industries-limited-addendum-to-drhp_105681.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-09T11:23:38.094Z",
-    "lastSeen": "2026-12-17T09:41:03.057Z"
+    "lastSeen": "2026-12-18T09:28:21.450Z"
   },
   {
     "id": "oravel-stays-limited-addendum-8fc2a4",
