@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-15'
+export const WATCH_CHECKED_AT = '2026-12-19'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -3885,6 +3885,40 @@ export const researchWatch: WatchItem[] = [
   ],
   "limits": "Announcement/circular date: 10 December 2026. Independent check: 15 December 2026. Effective date: 1 April 2027. The 20-year maximum applies to RCBs with deposits up to ₹1,000 crore as at 31 March of the preceding financial year and includes any moratorium. Other RCBs use Board-approved policies. Moratorium is limited to under-construction housing loans and, for the up-to-₹1,000-crore category, cannot exceed 24 months from first disbursement; completed-home acquisition loans are excluded. The circular does not specify retroactive treatment of already-sanctioned loans, so no automatic change to existing EMIs, tenors or contracts is claimed. Repair/alteration lending remains subject to security, valuation, exposure and bank-policy conditions; the separate concentration-risk limits are not restated here."
 }
+  ,{
+    slug: 'rbi-business-correspondent-customer-protections-april-2027',
+    title: 'RBI sets clearer customer safeguards for bank Business Correspondent outlets from April 2027',
+    summary: 'RBI’s 15 December 2026 Commercial Banks Branch Authorisation amendment takes effect on 1 April 2027. It formalises two Business Correspondent service structures and requires bank identification, fee and grievance disclosures, transaction acknowledgements and customer-protection controls. The bank remains responsible for services delivered through its BCs.',
+    category: 'Banking',
+    checkedAt: '2026-12-19',
+    publishedAt: '2026-12-19',
+    announcementDate: '2026-12-15',
+    eventDate: '2027-04-01',
+    dateLabel: 'Commercial-bank Business Correspondent amendments take effect',
+    source: 'https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0',
+    sourceLabel: 'RBI/2026-27/332: Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026',
+    sourceLocation: 'RBI notification dated 15 December 2026, paragraphs 4, 87A–87ZB, especially 87J–87N, 87T–87U and 87Y–87ZA.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64201', label: 'RBI press release 2026-2027/1723: final Branch Authorisation amendments issued on 15 December 2026' }
+    ],
+    audience: 'Customers using banking services through Business Correspondent (BC) outlets or touchpoints of commercial banks, including small-value cash, account, KYC, pension and grievance services. The detailed customer protections summarised here are from the Commercial Banks direction; RBI issued separate amendments for other bank categories.',
+    facts: [
+      'RBI announced the final amendment directions on 15 December 2026. The Commercial Banks amendment states that it takes effect on 1 April 2027; it is not yet operative on the 19 December 2026 check date.',
+      'The amendment distinguishes a fixed-point Business Correspondent Banking Outlet (BC-BO) from a Business Correspondent Banking Touchpoint (BC-BT). A BC-BO must provide bank-authorised services for at least four hours a day on at least five days a week, subject to the stated exceptional-circumstance and holiday provisions. BC-BT services are narrower and must be initiated, authenticated, processed and recorded through an end-to-end digital process.',
+      'The bank must ensure that a BC service location displays the bank’s name and that the BC is an authorised service-delivery arrangement. BC-BT disclosures must also identify the BC/sub-agent, the bank’s base-branch contacts, RBI Ombudsman contacts, applicable fees, grievance process and working hours.',
+      'The bank remains responsible for the conduct of activities undertaken through its BCs and sub-agents. Transactions must be integrated with the bank’s systems, accounted for in real time, and customers must receive immediate transaction notification or verification through a visual, audio, slip or other permitted means.',
+      'The bank must ensure receipts are issued for cash and any fee collected on its behalf. A bank may collect reasonable service charges transparently and account for them in its books; the BC or sub-agent is not permitted to collect its own service charges from customers.',
+      'Banks must maintain a grievance-redress mechanism for BC-related services and publish the process and response timeframe. A customer may approach the RBI Ombudsman if the bank rejects the complaint wholly or partly and the customer is dissatisfied, or if no reply is received within 30 days after the bank receives the complaint.',
+      'The amendment also requires customer-protection and continuity arrangements, including public introduction of BCs before operations, bank-approved products/processes, separation of customer data where an entity serves multiple banks, and alternative service arrangements if a BC-BO stops operating.'
+    ],
+    actions: [
+      'From 1 April 2027, check that a BC service point clearly identifies the bank it represents and displays the relevant services, fees and grievance contacts. For a BC-BT, also check the individual BC/sub-agent and base-branch contact details.',
+      'Before handing over cash or paying a disclosed bank service charge, ask for a receipt issued on behalf of the bank and verify the transaction in the bank’s account records or notification.',
+      'Do not pay an additional fee claimed as the BC’s own charge. The direction permits transparent service charges collected by the bank, not independent BC/sub-agent service charges.',
+      'For a BC-related problem, lodge the complaint with the bank using its published grievance channel and keep the complaint reference and date. The RBI Ombudsman route described in the direction is available after an unsatisfactory wholly/partly rejected reply or no reply within 30 days.'
+    ],
+    limits: 'Announcement date: 15 December 2026. Independent check: 19 December 2026. Effective date: 1 April 2027. This summary covers the Commercial Banks amendment (RBI/2026-27/332), not the separately issued directions for Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks or Rural Co-operative Banks. The rules do not guarantee that a bank will open a new BC point in a particular locality, make every service available at every touchpoint, or eliminate bank-approved service charges. BC-BO and BC-BT have different permitted service scopes. Existing arrangements must be aligned by commencement; this does not mean every current BC point closes or changes location. The customer’s bank remains the responsible regulated entity.'
+  }
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
