@@ -3953,6 +3953,37 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 18 December 2026. Independent check: 19 December 2026. Effective date: 8 April 2027. The code applies to the specified SEBI-regulated entities and advertisements within the circular’s scope; it should not be generalised to every influencer post, every financial product or every non-SEBI-regulated advertiser. A specific warning prescribed by SEBI for an entity takes precedence over the generic wording where applicable. The circular changes advertising disclosures and oversight; it does not guarantee investment performance, validate an advertised product, create a refund right, or replace the need to read offer documents and assess risk.'
   }
+  ,{
+    slug: 'quant-mutual-fund-exit-load-revisions-effective-18-december-2026',
+    title: 'quant Mutual Fund revises exit loads for Small Cap, Mid Cap and Infrastructure Funds',
+    summary: 'quant Mutual Fund’s 15 December notice changes exit loads prospectively from 18 December 2026 for three schemes. Small Cap: 1% within 3 months instead of 1 year; Mid Cap: 1% within 3 months instead of 0.5%; Infrastructure: 1% within 15 days instead of 0.5% within 3 months. The notice says the revised loads apply to prospective investments made on or after the effective date.',
+    category: 'Mutual funds',
+    checkedAt: '2026-12-20',
+    publishedAt: '2026-12-20',
+    announcementDate: '2026-12-15',
+    eventDate: '2026-12-18',
+    dateLabel: 'Revised exit loads effective for prospective investments',
+    source: 'https://www.quantmutual.com/Admin/Addendum/33-2026-Notice_cum_Addendum_Change_in_Exit_Load.pdf',
+    sourceLabel: 'quant Mutual Fund Notice-cum-Addendum No. 33/2026: Change in Exit Load of the Scheme',
+    sourceLocation: 'Official one-page AMC addendum dated 15 December 2026; table on page 1 compares existing and revised loads and paragraph immediately below states prospective application to investments made on or after 18 December 2026.',
+    audience: 'Existing and prospective investors in quant Small Cap Fund, quant Mid Cap Fund and quant Infrastructure Fund, including investors using SIP or STP who may make fresh allotments on or after 18 December 2026.',
+    facts: [
+      'quant Mutual Fund dated Notice-cum-Addendum No. 33/2026 on 15 December 2026. It states that the revised exit loads take effect on 18 December 2026. This independent recheck was completed on 20 December 2026.',
+      'quant Small Cap Fund: the 1% exit load previously applied to redemptions or switch-outs within one year of allotment. The revised 1% load applies within three months of allotment. The notice says the load applies irrespective of investment amount.',
+      'quant Mid Cap Fund: the exit load for redemptions or switch-outs within three months rises from 0.5% to 1%, irrespective of investment amount.',
+      'quant Infrastructure Fund: the 0.5% load that previously applied within three months is replaced by a 1% load within 15 days of allotment, irrespective of investment amount.',
+      'The addendum expressly includes redemptions and switch-outs, including SIP and STP, and says the revisions apply to prospective investments made on or after 18 December 2026.',
+      'The addendum says all other scheme provisions, terms and conditions remain unchanged. It does not announce a change to NAV, portfolio holdings, benchmark, investment objective or scheme risk classification.'
+    ],
+    actions: [
+      'If you are considering a fresh investment in one of these three schemes on or after 18 December 2026, read the revised exit-load paragraph in the current SID/KIM before placing the order.',
+      'For SIP or STP investors, check the allotment date of each instalment and confirm with the AMC/RTA how the prospective-investment wording is applied to the specific units you plan to redeem or switch.',
+      'Before redeeming or switching, review the allotment date and the applicable scheme document for each lot; do not assume every unit in an account has the same exit-load window.',
+      'Do not treat this notice as a reason by itself to buy, sell or switch a fund. Compare the scheme documents and your own circumstances independently.'
+    ],
+    limits: 'Announcement/addendum date: 15 December 2026. Independent check: 20 December 2026. Effective date: 18 December 2026. The AMC expressly limits the revised exit loads to prospective investments made on or after the effective date. The notice does not spell out every platform/RTA lot-display or switch-processing scenario; investors should verify the allotment date and treatment of each lot with the AMC/RTA and current SID/KIM. The 1% loads are conditional on redemption/switch-out within the stated period and are not an annual fee. No blanket devaluation, change to existing units, NAV impact, tax treatment, or investment recommendation is inferred. Other scheme terms remain unchanged.'
+  }
+
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
