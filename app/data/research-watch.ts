@@ -3919,6 +3919,40 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 15 December 2026. Independent check: 19 December 2026. Effective date: 1 April 2027. This summary covers the Commercial Banks amendment (RBI/2026-27/332), not the separately issued directions for Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks or Rural Co-operative Banks. The rules do not guarantee that a bank will open a new BC point in a particular locality, make every service available at every touchpoint, or eliminate bank-approved service charges. BC-BO and BC-BT have different permitted service scopes. Existing arrangements must be aligned by commencement; this does not mean every current BC point closes or changes location. The customer’s bank remains the responsible regulated entity.'
   }
+  ,{
+    slug: 'sebi-common-advertisement-code-april-2027',
+    title: 'SEBI standardises investment-ad warnings and celebrity disclosures from 8 April 2027',
+    summary: 'SEBI’s 18 December 2026 Common Advertisement Code applies to specified regulated entities including stock brokers, depositories, investment advisers, research analysts, online bond platforms, portfolio managers and mutual funds/AMCs. From 8 April 2027, it sets common risk and registration disclaimers, minimum prominence rules, post-issue reporting for non-celebrity ads and prior approval for celebrity ads.',
+    category: 'Markets',
+    checkedAt: '2026-12-19',
+    publishedAt: '2026-12-19',
+    announcementDate: '2026-12-18',
+    eventDate: '2027-04-08',
+    dateLabel: 'Common Advertisement Code takes effect',
+    source: 'https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html',
+    sourceLabel: 'SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026: Common Advertisement Code for Specified SEBI Regulated Entities',
+    sourceLocation: 'SEBI circular dated 18 December 2026, paragraphs 1–17; official five-page circular PDF, especially paragraphs 2–8 and 15.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf', label: 'SEBI official five-page circular PDF: Common Advertisement Code' }
+    ],
+    audience: 'Retail investors and consumers who encounter advertisements issued by SEBI-specified regulated entities: stock brokers, depository participants, investment advisers, research analysts, online bond platform providers, portfolio managers and mutual funds/asset management companies.',
+    facts: [
+      'SEBI issued the circular on 18 December 2026. It says the Common Advertisement Code (CAC) was notified in the Official Gazette as Chapter IIID under the SEBI (Intermediaries) Regulations, 2008 and comes into force on 8 April 2027.',
+      'The specified entities include stock brokers, depository participants, investment advisers, research analysts, online bond platform providers, portfolio managers and mutual funds/asset management companies. Supervisory bodies differ by entity: stock exchanges for stock brokers and OBPPs, depositories for DPs, IAASB for investment advisers, RAASB for research analysts, AMFI for mutual funds/AMCs and APMI for portfolio managers.',
+      'All advertisements must carry the standard market-risk warning in legible, reasonably prominent text. Where SEBI has not prescribed a more specific warning for an entity, the circular gives the standard wording: “Investment in securities market are subject to market risks. Read all relevant documents carefully before investing.”',
+      'All advertisements must also carry the disclaimer that SEBI registration, membership/admission/enlistment/registration/association with a supervisory body and NISM certification do not guarantee the regulated entity’s performance or assure returns to investors. The circular says the prescribed standard warnings/disclaimers cannot have words added or deleted.',
+      'Warnings and disclaimers must be reasonably prominent and proportionate to the remaining advertisement, with a minimum font size of 10. For audio-visual advertisements, the warning must be audible and understandable; the circular gives the 17-word standard warning running for at least six seconds as an example.',
+      'Advertisements featuring celebrities require prior approval from the relevant supervisory body before issue. The celebrity disclaimer must clarify that the appearance is for brand promotion only and is not investment advice, a recommendation or an endorsement of a specific product, service or investment outcome.',
+      'Other advertisements must be reported by the regulated entity to its supervisory body within three working days after issue. The supervisory body is to review and provide comments, observations or directions, if any, within four working days after reporting.'
+    ],
+    actions: [
+      'From 8 April 2027, when you see an investment-related advertisement from a covered entity, read the risk warning and registration/performance disclaimer rather than treating registration or certification as a promise of returns.',
+      'Treat a celebrity appearance as brand promotion only; the circular expressly says it is not investment advice or an endorsement of a specific product, service or outcome.',
+      'Before acting on an advertised investment, independently read the relevant scheme, product and risk documents and verify the entity’s current registration through the appropriate official regulator or supervisory-body source.',
+      'No immediate account change or customer application is required by this circular; it primarily changes advertising and supervisory compliance requirements from the effective date.'
+    ],
+    limits: 'Announcement date: 18 December 2026. Independent check: 19 December 2026. Effective date: 8 April 2027. The code applies to the specified SEBI-regulated entities and advertisements within the circular’s scope; it should not be generalised to every influencer post, every financial product or every non-SEBI-regulated advertiser. A specific warning prescribed by SEBI for an entity takes precedence over the generic wording where applicable. The circular changes advertising disclosures and oversight; it does not guarantee investment performance, validate an advertised product, create a refund right, or replace the need to read offer documents and assess risk.'
+  }
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
