@@ -154,3 +154,30 @@ The pending-verification note in the earlier quant section above is superseded b
 - Rollback reference created from that SHA: `backup/pre-axis-magnus-20261220`.
 - Candidate is prepared in shared Research Watch data only; no card/fund ranking formula or customer/payment/authentication/infrastructure/secret/paid-resource data changed. No automation schedule changed; daily 10 AM report preserved.
 - Unit tests, TypeScript, production build, merge and public verification are pending. This is not yet a live publication.
+
+
+## Research Watch candidate — RBI commercial-bank mis-selling and dark-pattern safeguards — 21 December 2026
+
+- RBI amendment: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485
+- Circular: RBI/2026-27/115, DOR.MCS.REC.No.94/01-01-032/2026-27.
+- Announcement date: 15 June 2026; independent recheck: 21 December 2026; effective date: 1 January 2027.
+- Scope: commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks. Do not generalise to excluded bank categories.
+- Material customer safeguards: explicit product-specific consent; default “No / I do not agree”; upfront key-fee, risk, financial-commitment and exit disclosures; clear third-party-provider role; opt-in promotional communications; simple unsubscribe; published DSA/DMA list; no compulsory third-party bundling except the stated risk-mitigation/voluntary-package exceptions; no dark patterns; suitability checks; complaint/compensation provisions for established mis-selling.
+- Refund wording is conditional on mis-selling being established; no individual refund eligibility or complaint-process outcome is inferred.
+- Feature branch: `research-watch/rbi-bank-mis-selling-protections-20261221`.
+- Pre-change main SHA: `3e0fcc66d6289b338bbdc7426be8685d8c81a187`.
+- Rollback reference to be created from that exact SHA before merge.
+- Editorial change is confined to shared Research Watch data and release evidence. No ranking formulas, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM report preserved.
+- Unit tests, TypeScript, production build, PR merge and public-route/source-link verification are pending. Do not mark live until exact-head checks and production READY are confirmed.
+
+## Axis MAGNUS publication — production verification pending — 21 December 2026
+
+- PR #271: https://github.com/aqdas1820/credonomics-site/pull/271 (merged).
+- Feature branch: `research-watch/axis-magnus-terms-20261220`; reviewed head: `7e3f548605249ce499757e9d482213ad05a8d94d`.
+- Squash merge commit: `3e0fcc66d6289b338bbdc7426be8685d8c81a187`.
+- Pre-change main SHA: `b16dd0dacbc60bea8b112f089ab690916922a22a`.
+- Rollback reference: `backup/pre-axis-magnus-20261220`.
+- Vercel preview deployment for exact reviewed head: `dpl_ANt2VKZJUeJ7AmjYtxv2wfSnvEg5`, READY; Next.js build completed. The configured build command begins with `npm test && npm run typecheck` followed by data generation and production build.
+- Production deployment for merge commit: `dpl_CjRVEGQYcgwJgV7kmCjWR3ZfTsWr`, BUILDING at the time of this record. Public Research Watch and December bulletin crawler snapshots still show 19 December content, so the Axis article is not yet independently confirmed live.
+- Primary issuer notice: https://cugrendrer.axisbank.com/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf
+- Do not record successful production publication until Vercel reports READY on the merge SHA and the public article, index, bulletin, homepage and issuer link are verified.
