@@ -113,3 +113,25 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Data change is confined to the shared Research Watch editorial data; generated homepage/bulletin/article/search-index/sitemap output is expected from established build patterns.
 - No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM report preserved.
 - Unit tests, TypeScript, production build, merge, deployment and public-route/source-link checks remain pending. Do not mark this update live until verified.
+
+
+## Superseding production publication evidence — quant exit-load update — 20 December 2026
+
+The pending-verification note in the earlier quant section above is superseded by this completed release record.
+
+- PR: https://github.com/aqdas1820/credonomics-site/pull/270 (merged).
+- Feature branch: `research-watch/quant-exit-load-recheck-20261220`.
+- PR head: `a2619693e7062c0e31d3ff586149f715237616b0`.
+- Production merge/deployment commit: `162a1f0903bc7271b1c5d3b9913ddd8833520a00`.
+- Pre-change main SHA: `a1e0e4260ae6e5cd3ca4b362b0dc65065f91bc37`.
+- Rollback reference: `backup/pre-quant-exit-load-20261220`.
+- Vercel production deployment: `dpl_29tCSDUV6j12SDw1WMRMrLThZhHB`; state READY; target production; Git source `main` at the merge/deployment commit above; aliases include `www.credonomics.in` and `credonomics.in`; aliasError is null.
+- Preview verification reported 177/177 unit tests across 29 files passed, TypeScript passed, and the Next.js production build passed.
+- Public route verified: https://www.credonomics.in/research/watch/quant-mutual-fund-exit-load-revisions-effective-18-december-2026
+- Public index verified: https://www.credonomics.in/research/watch — item appears as checked 20 December 2026.
+- Public December bulletin verified: https://www.credonomics.in/updates/2026-12 — item appears as checked 20 December 2026.
+- Public homepage verified: https://www.credonomics.in/ — Research Watch latest-check date displays 20 December 2026. The homepage's visible featured subset did not independently show the quant item in the crawler output; the dedicated Research Watch and December bulletin do show it.
+- Primary source URL verified from the live article: https://www.quantmutual.com/Admin/Addendum/33-2026-Notice_cum_Addendum_Change_in_Exit_Load.pdf
+- Source document checked directly: Notice-cum-Addendum No. 33/2026 dated 15 December 2026, effective 18 December 2026; revised exit loads apply prospectively to investments made on/after the effective date.
+- GitHub Actions workflow-run lookup for the merge commit returned no runs; build/test evidence above is from the completed Vercel preview verification, not a claimed GitHub Actions run.
+- No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM report remains preserved.
