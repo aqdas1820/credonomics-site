@@ -3984,6 +3984,37 @@ export const researchWatch: WatchItem[] = [
     limits: 'Announcement/addendum date: 15 December 2026. Independent check: 20 December 2026. Effective date: 18 December 2026. The AMC expressly limits the revised exit loads to prospective investments made on or after the effective date. The notice does not spell out every platform/RTA lot-display or switch-processing scenario; investors should verify the allotment date and treatment of each lot with the AMC/RTA and current SID/KIM. The 1% loads are conditional on redemption/switch-out within the stated period and are not an annual fee. No blanket devaluation, change to existing units, NAV impact, tax treatment, or investment recommendation is inferred. Other scheme terms remain unchanged.'
   }
 
+  ,{
+    slug: 'axis-magnus-credit-card-reward-pooling-and-fee-changes-2027',
+    title: 'Axis Bank MAGNUS: revised rewards from January and new fee-waiver rules from July 2027',
+    summary: 'Axis Bank’s current MAGNUS-only notice schedules three changes: from 1 January 2027, 24 EDGE REWARD Points per ₹200 on eligible monthly spend above ₹1.5 lakh, subject to a 20,000-point cap and a credit-limit-linked spend ceiling; from 1 April, MAGNUS points cannot be pooled with points from other Axis cards/products; from 1 July, the annual fee becomes ₹15,000 plus tax, with specified ₹30 lakh Total Relationship Value or Burgundy Salary Program waiver conditions.',
+    category: 'Credit cards',
+    checkedAt: '2026-12-20',
+    publishedAt: '2026-12-20',
+    eventDate: '2027-01-01',
+    dateLabel: 'First change effective; further changes on 1 April and 1 July 2027',
+    source: 'https://cugrendrer.axisbank.com/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf',
+    sourceLabel: 'Axis Bank: Important updates to your MAGNUS Credit Card',
+    sourceLocation: 'Official Axis Bank-hosted notice: January 2027 accelerated-reward terms and Travel EDGE cap on page 1; April 2027 point-pooling restriction and July 2027 fee/waiver conditions on page 2.',
+    audience: 'Holders and prospective applicants of the Axis Bank MAGNUS Credit Card. This notice is for MAGNUS only; do not apply it to MAGNUS for Burgundy or other Axis cards.',
+    facts: [
+      'The current Axis Bank-hosted MAGNUS notice was independently checked on 20 December 2026. The document does not separately state its original announcement/publication date; the three effective dates are stated separately below.',
+      'From 1 January 2027, eligible MAGNUS spend up to ₹1.5 lakh per calendar month earns 12 EDGE REWARD Points per ₹200. Eligible spend above ₹1.5 lakh earns 24 points per ₹200, subject to a monthly accelerated-reward cap of 20,000 points or eligible spend up to the assigned credit limit plus an additional ₹1.5 lakh, whichever is lower. Spend beyond that applicable ceiling earns 12 points per ₹200.',
+      'Travel EDGE bookings continue to earn 5X (60 EDGE REWARD Points per ₹200) up to ₹50,000 cumulatively in a calendar month; thereafter the rate is 12 points per ₹200.',
+      'From 1 April 2027, EDGE REWARD Points earned on the MAGNUS card cannot be clubbed with points earned on any other Axis Bank card or product for redemption or miles transfer. Each card/product balance must use its respective conversion ratio.',
+      'From 1 July 2027, the MAGNUS annual fee becomes ₹15,000 plus applicable taxes. The notice describes a waiver for customers maintaining at least ₹30 lakh Total Relationship Value with Axis Bank for at least 9 of the 12 months preceding the card-membership-year fee levy.',
+      'For customers issued MAGNUS under the Axis Bank Salary Program, the notice describes a separate waiver route through an eligible Burgundy Salary Account and regular salary credits for at least 9 of the preceding 12 months, subject to the program eligibility criteria.',
+      'The notice says TRV is aggregated at individual Customer ID level and includes specified liability and investment relationships; demat holdings are excluded, and investments must be through Axis Bank. The notice does not extend these changes to MAGNUS for Burgundy.'
+    ],
+    actions: [
+      'If you hold MAGNUS, review eligible calendar-month spend and the assigned credit-limit-linked ceiling before relying on the 24-points rate from 1 January 2027; the 20,000 accelerated-point cap is not an uncapped rate.',
+      'If you combine points across multiple Axis cards today, plan for separate MAGNUS and other-card point balances from 1 April 2027 and check the applicable redemption or miles-transfer ratio for each balance.',
+      'Before a fee-renewal date on or after 1 July 2027, check whether your individual Customer ID-level TRV meets the ₹30 lakh/9-of-12-month condition or whether the separate Burgundy Salary Program route applies to you.',
+      'Check the issuer’s latest MAGNUS terms before making a card decision; do not assume these conditions apply to MAGNUS for Burgundy or other Axis variants.'
+    ],
+    limits: 'Independent check: 20 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
+  }
+
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
