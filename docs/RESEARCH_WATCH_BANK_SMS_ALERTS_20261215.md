@@ -95,3 +95,21 @@ Official RBI notice: https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?
 - Unit tests, TypeScript, production build, PR merge and production READY/public-route verification are pending this branch's CI and deployment; do not mark the correction live until those checks complete.
 
 - Initial Vercel preview for the first data commit ran all 177 unit tests across 29 files successfully, then TypeScript caught a missing comma at the Ujjivan object boundary. This was an editorial patch syntax error, not an application test failure. The boundary was corrected in a follow-up feature-branch commit; rerun the full preview pipeline before merge.
+
+
+## New verified mutual-fund exit-load update — 20 December 2026
+
+### quant Mutual Fund: three scheme exit-load revisions
+- Official AMC notice-cum-addendum dated 15 December 2026: https://www.quantmutual.com/Admin/Addendum/33-2026-Notice_cum_Addendum_Change_in_Exit_Load.pdf
+- Independent check date: 20 December 2026; effective date: 18 December 2026.
+- quant Small Cap Fund: 1% within 3 months of allotment, replacing 1% within 1 year.
+- quant Mid Cap Fund: 1% within 3 months, replacing 0.5% within 3 months.
+- quant Infrastructure Fund: 1% within 15 days, replacing 0.5% within 3 months.
+- Notice includes redemptions/switch-outs, including SIP/STP, irrespective of investment amount. Revised loads apply to prospective investments made on or after 18 December 2026.
+- No blanket change to older units is inferred. Investors should check each lot's allotment date and confirm platform/RTA treatment against the current SID/KIM.
+- Feature branch: `research-watch/quant-exit-load-recheck-20261220`.
+- Exact pre-change main SHA: `a1e0e4260ae6e5cd3ca4b362b0dc65065f91bc37`.
+- Rollback reference created from that SHA: `backup/pre-quant-exit-load-20261220`.
+- Data change is confined to the shared Research Watch editorial data; generated homepage/bulletin/article/search-index/sitemap output is expected from established build patterns.
+- No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM report preserved.
+- Unit tests, TypeScript, production build, merge, deployment and public-route/source-link checks remain pending. Do not mark this update live until verified.
