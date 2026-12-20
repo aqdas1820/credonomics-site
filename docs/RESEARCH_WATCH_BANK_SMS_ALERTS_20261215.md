@@ -135,3 +135,22 @@ The pending-verification note in the earlier quant section above is superseded b
 - Source document checked directly: Notice-cum-Addendum No. 33/2026 dated 15 December 2026, effective 18 December 2026; revised exit loads apply prospectively to investments made on/after the effective date.
 - GitHub Actions workflow-run lookup for the merge commit returned no runs; build/test evidence above is from the completed Vercel preview verification, not a claimed GitHub Actions run.
 - No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM report remains preserved.
+
+
+## New verified cardholder update candidate — Axis Bank MAGNUS — 20 December 2026
+
+- Official issuer-hosted notice: https://cugrendrer.axisbank.com/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf
+- Independent check date: 20 December 2026.
+- Original announcement/publication date: not separately stated in the notice; do not infer one from a crawler timestamp.
+- Scope: Axis Bank MAGNUS Credit Card only. Do not apply to MAGNUS for Burgundy or other Axis cards.
+- 1 January 2027: eligible spend up to ₹1.5 lakh/calendar month earns 12 EDGE REWARD Points per ₹200; eligible spend above ₹1.5 lakh earns 24 per ₹200 subject to a 20,000 accelerated-point cap or a credit-limit-linked eligible-spend ceiling (assigned credit limit + ₹1.5 lakh), whichever is lower; spend beyond the applicable ceiling earns 12 per ₹200.
+- Travel EDGE bookings retain 5X (60 points/₹200) up to ₹50,000 cumulative bookings per calendar month, then 12 points/₹200.
+- 1 April 2027: MAGNUS points cannot be clubbed with points from other Axis cards/products for redemption or miles transfer.
+- 1 July 2027: annual fee becomes ₹15,000 plus applicable taxes. Waiver route: at least ₹30 lakh TRV with Axis Bank for at least 9 of the 12 months preceding the card-membership-year fee levy, or the separately described eligible Burgundy Salary Account + regular salary-credit route for at least 9 of 12 months.
+- TRV is aggregated at individual Customer ID level; specified liabilities and investments through Axis Bank count; demat is excluded. Issuer's full TRV and salary-program conditions apply.
+- Partner changes/conversion ratios remain subject to the issuer's existing rewards/miles terms. No rupee valuation or ranking formula change is made.
+- Feature branch: `research-watch/axis-magnus-terms-20261220`.
+- Exact pre-change main SHA: `b16dd0dacbc60bea8b112f089ab690916922a22a`.
+- Rollback reference created from that SHA: `backup/pre-axis-magnus-20261220`.
+- Candidate is prepared in shared Research Watch data only; no card/fund ranking formula or customer/payment/authentication/infrastructure/secret/paid-resource data changed. No automation schedule changed; daily 10 AM report preserved.
+- Unit tests, TypeScript, production build, merge and public verification are pending. This is not yet a live publication.
