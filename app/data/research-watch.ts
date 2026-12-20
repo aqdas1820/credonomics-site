@@ -4014,7 +4014,48 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Independent check: 20 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
   }
-
+,
+  {
+    "slug": "rbi-commercial-bank-mis-selling-dark-patterns-consent-january-2027",
+    "title": "RBI strengthens safeguards against bank mis-selling, compulsory bundling and dark patterns from 1 January 2027",
+    "summary": "RBI’s 15 June 2026 amendment for covered commercial banks takes effect on 1 January 2027. It requires explicit, product-specific consent; a default ‘No / I do not agree’ choice; upfront key-fee, risk and exit disclosures; restrictions on compulsory third-party bundling and dark patterns; and stronger rules for bank sales agents, complaints and mis-selling. The directions do not apply identically to every bank category.",
+    "category": "Banking",
+    "checkedAt": "2026-12-21",
+    "publishedAt": "2026-12-21",
+    "announcementDate": "2026-06-15",
+    "eventDate": "2027-01-01",
+    "dateLabel": "Commercial-bank customer-protection amendments take effect",
+    "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485",
+    "sourceLabel": "RBI/2026-27/115: Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Second Amendment Directions, 2026",
+    "sourceLocation": "RBI notification dated 15 June 2026; paragraphs 3–4, 85A–85ZA and Annex IIA. Effective date stated in paragraph 3(2).",
+    "additionalSources": [
+      {
+        "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13483",
+        "label": "RBI Commercial Banks - Responsible Business Conduct Directions, 2025, as amended"
+      }
+    ],
+    "audience": "Customers of commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks, especially people offered loans, insurance, investments or other third-party financial products through a bank, its sales agents, website or app.",
+    "facts": [
+      "RBI issued the amendment on 15 June 2026 and states that it takes effect on 1 January 2027. Independent source check: 21 December 2026. This is a future effective date as at the check date.",
+      "The amendment defines explicit consent as a specific, informed and unambiguous choice. A bank must obtain explicit consent before offering or selling its own or third-party financial products/services. If one form covers multiple products, each must be clearly listed and the customer must be able to select only the desired products. The bank must preserve the consent record until one year after the relevant contractual agreement ends.",
+      "Before consent, the bank must prominently disclose key features including fees/charges, interest rate, risks, financial commitment, lock-in and exit terms/penalties. Where a regulator prescribes a format such as a Key Facts Statement or Most Important Terms and Conditions, the prescribed format must be used.",
+      "A digital consent flow must be designed so the user cannot consent without going through applicable terms and conditions. The default consent choice must be 'No' / 'I do not agree'.",
+      "Banks must not advertise or market a third-party product/service as their own. They must clarify their role, disclose relevant fees and charges, show terms at points of sale/digital channels, and send promotional communications only where the customer has given explicit consent. Unsubscribing must be easy and simple.",
+      "A bank must publish and keep current a list of engaged Direct Selling Agents/Direct Marketing Agents, including identity/type, address, engagement period and products/services handled; the list must be updated within seven calendar days after a change. Sales representatives inside bank premises must be distinguishable from bank employees.",
+      "The amendment prohibits compulsory bundling of a third-party product with a bank product. If a third-party product is required as a risk mitigant for the bank's own product, the customer must be allowed to choose any provider. Voluntary packages and genuinely complimentary products without additional direct or indirect customer cost are not treated as compulsory bundling.",
+      "Banks and their DSAs/DMAs must not deploy dark patterns in user interfaces. The amendment gives examples relevant to banking, including false urgency, basket sneaking, confirm shaming, forced action, subscription traps, interface interference, bait-and-switch, drip pricing, disguised advertisements, nagging and trick wording.",
+      "For products not designated suitable for all customers under the bank's policy, the bank must assess suitability and appropriateness against product features, risks, time horizon, complexity and fees, as well as the individual's age, income, financial literacy and risk tolerance.",
+      "If mis-selling is established, the amendment says the bank must refund the entire amount paid for purchase of that product/service and also compensate for loss arising from mis-selling under its approved policy. The complaint timeline is the timeline set by the relevant financial-sector regulator; where none is specified, the amendment states 30 days from receipt of the signed terms/contract copy."
+    ],
+    "actions": [
+      "When a bank offers an add-on product with a loan, deposit or other service, ask whether it is optional and whether the main product is available separately. Do not assume every bundled offer is prohibited: the amendment contains a specific risk-mitigation exception and permits voluntary or genuinely complimentary packages.",
+      "Before agreeing to more than one product, check that each is separately identified and that you can select only the product(s) you actually want. Review fees, interest, risks, lock-in and exit penalties before giving consent.",
+      "On a bank website or app, check the terms before confirming a product. From 1 January 2027, the prescribed default consent option is 'No / I do not agree'; do not treat a preselected add-on as your affirmative choice.",
+      "If a bank sales agent or third-party representative approaches you, check the bank's published agent list and ask for clear identification. Bank representatives and agents are expected to disclose charges and provide product terms.",
+      "If you believe a product was mis-sold, keep the signed terms, consent records and communications and use the bank's grievance channel. The applicable complaint window depends on the product regulator; the RBI amendment's 30-day period applies where that regulator has not specified a timeline."
+    ],
+    "limits": "Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope: commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; separate directions may apply to excluded categories. The amendment does not prohibit every product package: voluntary packages and products offered without additional direct or indirect customer cost are excepted, and a risk-mitigation product may be required if the customer can choose any provider. A refund is not automatic for every disputed sale: the text makes the remedy conditional on mis-selling being established and refers to the bank's approved policy for compensation for loss. This article does not determine whether an individual sale qualifies, prescribe a complaint process beyond the stated rule, or promise a particular outcome."
+  }
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
