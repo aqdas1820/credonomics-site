@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-20'
+export const WATCH_CHECKED_AT = '2026-12-21'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -4013,8 +4013,44 @@ export const researchWatch: WatchItem[] = [
       'Check the issuer’s latest MAGNUS terms before making a card decision; do not assume these conditions apply to MAGNUS for Burgundy or other Axis variants.'
     ],
     limits: 'Independent check: 20 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
-  }
-
+  },
+  {
+    slug: 'rbi-commercial-bank-mis-selling-dark-patterns-january-2027',
+    title: "RBI’s new bank sales safeguards: consent, bundling and dark patterns from January",
+    summary: "From 1 January 2027, covered commercial banks must use explicit product-specific consent, a default ‘No / I do not agree’ in digital flows, clearer disclosures and controls against mis-selling and dark patterns. The rules do not apply identically to excluded bank categories.",
+    category: 'Banking',
+    checkedAt: '2026-12-21',
+    publishedAt: '2026-12-21',
+    announcementDate: '2026-06-15',
+    eventDate: '2027-01-01',
+    dateLabel: 'Directions take effect',
+    source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485',
+    sourceLabel: 'RBI/2026-27/115 — Commercial Banks (Responsible Business Conduct) Second Amendment Directions, 2026',
+    sourceLocation: 'Paragraphs 85A–85ZA and Annex IIA: policy, DSA/DMA engagement, consent, disclosures, marketing, suitability, mis-selling, feedback, complaints and conditional compensation.',
+    audience: 'Customers of commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks, especially customers offered loans, deposits, insurance, investments or other financial products through a bank, its sales agents, website or app.',
+    facts: [
+      'RBI issued these directions on 15 June 2026; they take effect on 1 January 2027. Independent source check: 21 December 2026.',
+      'A bank must obtain explicit, recorded consent before offering or selling its own or a third-party financial product/service. Where one form covers multiple products, each must be listed separately and the customer must be able to select only the desired product(s). Consent records must be preserved until one year after the related contractual agreement ends.',
+      'Before consent, the bank must prominently disclose key features such as fees/charges, interest rate, risks, financial commitment, lock-in and exit terms/penalties. Prescribed formats such as a Key Facts Statement or Most Important Terms and Conditions must be used where applicable.',
+      'A digital consent flow must take the customer through applicable terms and conditions; the default consent choice must be “No” / “I do not agree”.',
+      'Banks must clarify when a product is supplied by a third party rather than market it as their own. Terms must be prominent at physical and digital points of sale. Promotional messages about financial products require explicit opt-in consent, and unsubscribing must be easy.',
+      'Banks using Direct Selling Agents/Direct Marketing Agents must publish an up-to-date list showing agent details, engagement period and products handled, and update it within seven calendar days after a change. Agents and third-party representatives on bank premises must be distinguishable from bank employees.',
+      'Compulsory bundling of a third-party product with a bank product is prohibited. A risk-mitigation product may still be required if the customer can choose any provider. Voluntary packages and genuinely complimentary products with no additional direct or indirect customer cost are not treated as compulsory bundling.',
+      'Banks and their DSAs/DMAs must not deploy dark patterns in user interfaces. RBI’s illustrative list includes false urgency, basket sneaking, confirm shaming, forced action, subscription traps, interface interference, bait-and-switch, drip pricing, disguised advertisements, nagging and trick wording.',
+      'For products not designated suitable for all customers under the bank’s policy, the bank must assess suitability and appropriateness against product features, risks, time horizon, complexity and fees, and the customer’s age, income, financial literacy and risk tolerance.',
+      'Banks must send an acknowledgement after receiving a product application and provide the customer a copy of the signed terms/agreement after sale. Product documents for the bank’s own products must also be available in the regional language or a language the customer understands.',
+      'The bank must seek customer feedback within 30 days of sale. A complaint about mis-selling must be lodged within the timeline specified by the relevant financial-sector regulator; where none is specified, RBI’s direction states 30 days from receipt of the signed terms/agreement.',
+      'Only where mis-selling is established does the direction require refund of the entire amount paid for the product/service and cancellation intimation wherever applicable; compensation for loss is under the bank’s approved policy.'
+    ],
+    actions: [
+      'When a bank offers an add-on with a loan, deposit or other service, ask whether it is optional and whether the main product can be taken separately. Do not assume every package is prohibited: the direction expressly preserves risk-mitigation, voluntary-package and genuinely complimentary exceptions.',
+      'Before signing or tapping consent, check each product separately and review its fees, interest, risks, financial commitment, lock-in and exit penalties.',
+      'For a digital application from 1 January 2027, check that the consent default is “No / I do not agree” and actively select only the products you want.',
+      'If a sales agent approaches you, check the bank’s published DSA/DMA list and ask the representative to identify themselves. Retain the product terms, consent record and application acknowledgement.',
+      'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
+    ],
+    limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
+  },
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
