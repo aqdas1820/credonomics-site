@@ -4013,8 +4013,7 @@ export const researchWatch: WatchItem[] = [
       'Check the issuer’s latest MAGNUS terms before making a card decision; do not assume these conditions apply to MAGNUS for Burgundy or other Axis variants.'
     ],
     limits: 'Independent check: 20 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
-  }
-
+  },
   {
     slug: 'rbi-commercial-bank-mis-selling-dark-patterns-january-2027',
     title: "RBI’s new bank sales safeguards: consent, bundling and dark patterns from January",
@@ -4052,10 +4051,6 @@ export const researchWatch: WatchItem[] = [
       'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
     ],
     limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
-    additionalSources: [
-      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485', label: 'Full RBI notification and Annex IIA: illustrative bank dark patterns' },
-      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388', label: 'RBI April 2026 credit-card amendment: separate rule, not part of this mis-selling direction' }
-    ]
   },
 ]
 
