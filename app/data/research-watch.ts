@@ -4024,7 +4024,6 @@ export const researchWatch: WatchItem[] = [
     announcementDate: '2026-06-15',
     eventDate: '2027-01-01',
     dateLabel: 'Directions take effect',
-    statusLabel: 'Upcoming at check',
     source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485',
     sourceLabel: 'RBI/2026-27/115 — Commercial Banks (Responsible Business Conduct) Second Amendment Directions, 2026',
     sourceLocation: 'Paragraphs 85A–85ZA and Annex IIA: policy, DSA/DMA engagement, consent, disclosures, marketing, suitability, mis-selling, feedback, complaints and conditional compensation.',
