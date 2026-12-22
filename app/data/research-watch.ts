@@ -4050,7 +4050,7 @@ export const researchWatch: WatchItem[] = [
       'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
     ],
     limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
-  },,
+  },
   {
     slug: 'sebi-ipo-grey-market-premium-investor-caution-december-2026',
     title: 'SEBI cautions IPO investors against relying on grey-market premium and GMP-linked transactions',
