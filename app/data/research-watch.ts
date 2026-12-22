@@ -4051,7 +4051,7 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
   },
-  ,{
+  {
     slug: 'sebi-fractional-real-estate-platform-warning-december-2026',
     title: 'SEBI cautions investors about unregulated fractional real-estate platforms',
     summary: 'SEBI’s 21 December 2026 public notice warns that certain platforms offering fractional real-estate interests through shares, units or digital tokens are outside SEBI’s REIT framework. Disputes with those unregulated platforms do not have access to SEBI’s investor grievance redressal mechanisms. SEBI distinguishes them from registered REITs and SM-REITs.',
