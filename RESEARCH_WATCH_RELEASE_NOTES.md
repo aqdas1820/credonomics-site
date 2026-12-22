@@ -11,3 +11,12 @@
 - **Rollback reference:** backup/pre-npci-p2m-effective-20261223
 - **Feature branch:** research-watch/npci-p2m-effective-date-20261223
 - **Publication evidence:** Pending PR review, required checks, merge, and production verification. Append the final merge commit, Vercel deployment ID/status, public article/bulletin verification, and source-link check after a successful release. Do not treat this preparation record as proof of publication.
+
+## 2026-12-23 — SEBI caution on IPO grey-market premium
+
+- **Change:** Added a consumer-facing investor advisory using SEBI Press Release No. 75/2026 dated 23 November 2026 and the follow-up SEBI advisory dated 16 December 2026.
+- **Consumer scope:** Explains that GMP is unofficial and unverified; investors should not treat it as a listing-price or return indicator and should avoid GMP-linked transactions. Distinguishes the lack of SEBI/exchange investor-protection and grievance mechanisms for GMP-linked disputes from ordinary regulated IPO applications.
+- **Regulatory scope limitation:** The 16 December advisory is addressed to MIIs, SEBI-registered intermediaries, other SEBI-regulated entities and associated persons. It is not described as a blanket ban on every independent website. No refund, compensation or listing-price prediction is inferred.
+- **Primary sources:** https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf ; https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf
+- **Checked:** 23 December 2026.
+- **Publication evidence:** Pending PR checks, merge and production verification.
