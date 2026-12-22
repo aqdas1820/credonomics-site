@@ -4080,7 +4080,7 @@ export const researchWatch: WatchItem[] = [
     actions: [
       'Do not assume that the phrase “fractional ownership” means an offer is regulated by SEBI. The regulator says the unregulated platforms covered by this notice do not have access to SEBI’s grievance redressal mechanisms.',
       'Treat promises of regular income or capital appreciation as claims, not guarantees. Do not rely on marketing language alone to establish regulatory status or investor protection.',
-      'If a platform cannot clearly explain which legal entity and regulatory framework govern the offer, avoid treating its claims of regulation or investor protection as established.
+      'If a platform cannot clearly explain which legal entity and regulatory framework govern the offer, avoid treating its claims of regulation or investor protection as established.'
     ],
     limits: 'Announcement and notice date: 21 December 2026. Independent check: 22 December 2026. The press release does not prescribe a future commencement date; it is a public caution issued on 21 December. SEBI refers to “certain” platforms and to offers outside the REIT Regulations; this notice does not establish that every fractional real-estate structure is unlawful, fraudulent or unregulated. It does not name individual platforms, adjudicate any specific offer, guarantee the safety or returns of registered REITs/SM-REITs, or make real estate investment risk-free. Registration should be checked for the exact legal vehicle and current status; SEBI grievance recourse described in the notice is unavailable for the unregulated platforms it covers. No refund entitlement or remedy is inferred.'
   }
