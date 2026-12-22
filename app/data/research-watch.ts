@@ -1941,7 +1941,7 @@ export const researchWatch: WatchItem[] = [
     slug: 'npci-upi-p2m-dispute-routing-december-2026',
     title: 'UPI merchant disputes: NPCI changes bank routing from 23 December; timelines stay unchanged',
     summary: 'NPCI’s revised routing for most applicable UPI person-to-merchant disputes is now effective in URCS, UDIR and MyUPI from 23 December. Listed exceptions remain with the beneficiary bank; existing resolution timelines and customer compensation are unchanged.',
-    category: 'Banking', checkedAt: '2026-12-23', publishedAt: '2026-11-20', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
+    category: 'Banking', checkedAt: '2026-12-23', publishedAt: '2026-11-20', updateNote: 'Rechecked on 23 December 2026: NPCI’s scheduled implementation date has arrived. The notice states that the revised routing applies in URCS from today and is also implemented in UDIR and MyUPI.', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
     source: 'https://www.npci.org.in/uploads/UPI_URCS_OC_241_Revision_of_dispute_routing_logic_for_UPI_P2_M_transactions_in_URCS_1c6c076393.pdf',
     sourceLabel: 'NPCI: UPI Operating Circular 241/2026–27 — revision of dispute routing for UPI P2M transactions',
     sourceLocation: 'Pages 1–3: revised Payee PSP routing, timed-out transaction categories, unchanged dispute processes and implementation date; Annexures I–II: Payee PSP and beneficiary-bank routing lists.',
