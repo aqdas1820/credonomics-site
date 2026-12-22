@@ -4050,6 +4050,40 @@ export const researchWatch: WatchItem[] = [
       'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
     ],
     limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
+  },,
+  {
+    slug: 'sebi-ipo-grey-market-premium-investor-caution-december-2026',
+    title: 'SEBI cautions IPO investors against relying on grey-market premium and GMP-linked transactions',
+    summary: 'SEBI says unofficial IPO grey-market premium is unverified and can create misleading listing-price expectations. Investors should not treat GMP as an indicator of listing price or expected returns; disputes over GMP-linked transactions fall outside SEBI and exchange investor-protection and grievance channels.',
+    category: 'Markets',
+    checkedAt: '2026-12-23',
+    publishedAt: '2026-12-23',
+    announcementDate: '2026-11-23',
+    eventDate: '2026-11-23',
+    dateLabel: 'SEBI investor caution issued',
+    statusLabel: 'Investor advisory',
+    source: 'https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf',
+    sourceLabel: 'SEBI Press Release No. 75/2026: caution on unofficial pre-listing premium / IPO grey-market premium',
+    sourceLocation: 'Two-page SEBI press release dated 23 November 2026: investor caution, GMP-linked transaction risks, and unavailable investor-protection / grievance mechanisms.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf', label: 'SEBI Advisory HO/49/14/17(50)2026-CFD-POD1/I/28018/2026 dated 16 December 2026: restrictions advised for MIIs, SEBI-registered intermediaries and other SEBI-regulated entities' },
+      { url: 'https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html', label: 'SEBI official listing for the 16 December 2026 GMP advisory' }
+    ],
+    audience: 'Retail investors reviewing IPO information, especially people encountering unofficial GMP figures, listing-gain claims or invitations to trade in pre-listing shares outside recognised exchange mechanisms.',
+    facts: [
+      'SEBI Press Release No. 75/2026, dated 23 November 2026, cautions investors that IPO grey-market premium is unofficial and unregulated. GMP figures may be unverified or unauthenticated and can create misleading expectations about a likely listing price or potential returns.',
+      'SEBI advises investors not to treat GMP as an indicator of listing price or expected returns, and to refrain from GMP-linked transactions because they fall outside the regulatory framework.',
+      'For disputes arising from or relating to GMP transactions, SEBI says investor-protection benefits under SEBI or stock-exchange jurisdiction and the exchange/depository Online Dispute Resolution mechanism are not available. This statement concerns GMP-linked transactions; it does not remove ordinary protections for transactions conducted through regulated IPO channels.',
+      'SEBI’s separate 16 December 2026 advisory is addressed to Market Infrastructure Institutions, SEBI-registered intermediaries and regulated entities. It advises those entities and persons acting on their behalf not to publish or disseminate GMP, not to associate with third-party GMP publishers through links, feeds, widgets or content-sharing, and to maintain internal controls.',
+      'The 16 December advisory is directed to the specified regulated entities and associated persons. It should not be described as a blanket statutory ban on every independent website or as a new consumer refund or compensation rule.'
+    ],
+    actions: [
+      'Do not use an unofficial GMP figure as a forecast of an IPO’s listing price, listing gain or investment return.',
+      'Avoid GMP-linked pre-listing transactions. SEBI says these fall outside its regulatory framework and the stated investor grievance and ODR protections are unavailable for disputes about them.',
+      'For an IPO application or securities transaction, use the issuer’s offer documents and recognised exchange information, and transact through SEBI-registered intermediaries and authorised platforms.',
+      'Treat claims of guaranteed listing gains or assured returns with caution; the SEBI notice identifies such claims as a source of misleading expectations.'
+    ],
+    limits: 'Announcement date: 23 November 2026 (SEBI Press Release No. 75/2026). Follow-up advisory date: 16 December 2026. Independent check: 23 December 2026. The investor caution concerns unofficial IPO grey-market premium and GMP-linked transactions. SEBI’s 16 December advisory is addressed to Market Infrastructure Institutions, SEBI-registered intermediaries, other SEBI-regulated entities and their associated agents, distributors, employees, representatives and service providers; it is not accurately described as a blanket ban on every independent website. The absence of SEBI/exchange investor-protection and grievance mechanisms stated in the 23 November release applies to disputes arising from or relating to GMP transactions, not to ordinary IPO applications through recognised regulated channels. The notices do not establish a new refund entitlement, compensation amount or listing-price prediction. CredoNomics’ IPO methodology already excludes GMP from its fundamental Data Score and does not generate listing-price or return forecasts; this guide adds the regulator’s consumer caution without changing that methodology.'
   },
 ]
 
