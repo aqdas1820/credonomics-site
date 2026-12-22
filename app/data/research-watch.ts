@@ -4066,9 +4066,7 @@ export const researchWatch: WatchItem[] = [
     sourceLabel: 'SEBI Press Release PR No. 84/2026: Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate',
     sourceLocation: 'Two-page SEBI press release dated 21 December 2026. Page 1 describes the unregulated offers and absence of SEBI grievance recourse; page 2 lists safeguards of SEBI-registered REITs and SM-REITs and links to the official registers.',
     additionalSources: [
-      { url: 'https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html', label: 'SEBI official press-release listing, PR No. 84/2026, dated 21 December 2026' },
-      { url: 'https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42', label: 'SEBI register of recognised REITs' },
-      { url: 'https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48', label: 'SEBI register of recognised SM-REITs' }
+      { url: 'https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html', label: 'SEBI official press-release listing, PR No. 84/2026, dated 21 December 2026' }
     ],
     audience: 'Members of the public who are offered fractional interests in commercial or other real-estate properties through online platforms, including offers structured through shares, units or digital tokens. The notice is particularly relevant where a platform implies that a real-estate product is SEBI-regulated without identifying a registered REIT or SM-REIT.',
     facts: [
@@ -4080,10 +4078,9 @@ export const researchWatch: WatchItem[] = [
       'SEBI links to separate official registers for recognised REITs and SM-REITs. A platform’s marketing language, a property-related registration or a claim of fractional ownership is not by itself proof that the investment vehicle is a SEBI-registered REIT or SM-REIT.'
     ],
     actions: [
-      'Before relying on a claim that a fractional real-estate offer is SEBI-regulated, identify the exact legal investment vehicle and verify it against the relevant SEBI REIT or SM-REIT register.',
-      'Read the legal offer documents to understand whether the interest is a listed REIT/SM-REIT unit, a share in a company or special-purpose vehicle, a token, or a direct co-ownership arrangement. These structures do not automatically carry the same regulatory status or investor protections.',
-      'Check who legally holds the property, who manages it, how it is valued, what fees and expenses are deducted, how distributions are calculated, and what contractual route exists to transfer or exit the interest.',
-      'Do not treat projected rental income, capital appreciation, waitlists or platform descriptions as guarantees. Verify the underlying documents and the status of the exact entity and product independently.'
+      'Do not assume that the phrase “fractional ownership” means an offer is regulated by SEBI. The regulator says the unregulated platforms covered by this notice do not have access to SEBI’s grievance redressal mechanisms.',
+      'Treat promises of regular income or capital appreciation as claims, not guarantees. Do not rely on marketing language alone to establish regulatory status or investor protection.',
+      'If a platform cannot clearly explain which legal entity and regulatory framework govern the offer, avoid treating its claims of regulation or investor protection as established.
     ],
     limits: 'Announcement and notice date: 21 December 2026. Independent check: 22 December 2026. The press release does not prescribe a future commencement date; it is a public caution issued on 21 December. SEBI refers to “certain” platforms and to offers outside the REIT Regulations; this notice does not establish that every fractional real-estate structure is unlawful, fraudulent or unregulated. It does not name individual platforms, adjudicate any specific offer, guarantee the safety or returns of registered REITs/SM-REITs, or make real estate investment risk-free. Registration should be checked for the exact legal vehicle and current status; SEBI grievance recourse described in the notice is unavailable for the unregulated platforms it covers. No refund entitlement or remedy is inferred.'
   }
