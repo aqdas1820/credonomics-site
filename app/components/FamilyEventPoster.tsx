@@ -4,7 +4,7 @@ import { CalendarPlus, Download, MapPin, Sparkles, Users } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import styles from './family-event-poster.module.css'
 
-const POSTER_SRC = '/event/family-financial-literacy-1jan2027.jpg'
+const POSTER_SRC = '/event/poster.jpg'
 // 1 January 2027, start of day in Asia/Kolkata (IST, UTC+05:30).
 const EVENT_START_MS = Date.parse('2027-01-01T00:00:00+05:30')
 
