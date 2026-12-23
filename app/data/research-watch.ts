@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-21'
+export const WATCH_CHECKED_AT = '2026-12-23'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -1940,14 +1940,14 @@ export const researchWatch: WatchItem[] = [
   {
     slug: 'npci-upi-p2m-dispute-routing-december-2026',
     title: 'UPI merchant disputes: NPCI changes bank routing from 23 December; timelines stay unchanged',
-    summary: 'NPCI will route most applicable UPI person-to-merchant disputes to the Payee PSP bank from 23 December. Listed exceptions remain with the beneficiary bank; existing resolution timelines and customer compensation are unchanged.',
-    category: 'Banking', checkedAt: '2026-11-20', publishedAt: '2026-11-20', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
+    summary: 'NPCI’s revised routing for most applicable UPI person-to-merchant disputes is now effective in URCS, UDIR and MyUPI from 23 December. Listed exceptions remain with the beneficiary bank; existing resolution timelines and customer compensation are unchanged.',
+    category: 'Banking', checkedAt: '2026-12-23', publishedAt: '2026-11-20', updateNote: 'Rechecked on 23 December 2026: NPCI’s scheduled implementation date has arrived. The notice states that the revised routing applies in URCS from today and is also implemented in UDIR and MyUPI.', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
     source: 'https://www.npci.org.in/uploads/UPI_URCS_OC_241_Revision_of_dispute_routing_logic_for_UPI_P2_M_transactions_in_URCS_1c6c076393.pdf',
     sourceLabel: 'NPCI: UPI Operating Circular 241/2026–27 — revision of dispute routing for UPI P2M transactions',
     sourceLocation: 'Pages 1–3: revised Payee PSP routing, timed-out transaction categories, unchanged dispute processes and implementation date; Annexures I–II: Payee PSP and beneficiary-bank routing lists.',
     audience: 'People who pay merchants using UPI and may need to raise a person-to-merchant (P2M) transaction dispute. This is a bank-side URCS routing change, not a new UPI refund or complaint entitlement.',
     facts: [
-      'NPCI circular UPI/OC No. 241/2026–27 is dated 4 November 2026 and is addressed to UPI members. It says the revised routing will be implemented in URCS from 23 December 2026.',
+      'NPCI circular UPI/OC No. 241/2026–27 is dated 4 November 2026 and is addressed to UPI members. Its implementation date of 23 December 2026 has now arrived; NPCI’s circular specifies that the revised routing applies in URCS from that date.',
       'For applicable UPI person-to-merchant disputes, the actioning/responding route moves to the Payee PSP bank instead of the Beneficiary Bank, across two-party, three-party and four-party transaction models. The circular also says the revised logic is implemented in UDIR and MyUPI.',
       'The page-1 summary names these timed-out P2M dispute families for beneficiary-bank handling: Deferred Chargeback (reason code 121), Chargeback (reason code 108), Online Refunds, Negative Good Faith Chargeback, Transaction Credit Confirmation (TCC) and Complaint Raise. The detailed annexures then assign actioning and responding banks by dispute type, reason code, transaction model and UDIR applicability; the broad labels are not blanket consumer-level routing rules.',
       'Annexures I and II contain separate Payee PSP and Beneficiary Bank tables. Online/UDIR Refund and Complaint Raise categories appear in both tables with code-specific bank roles, and the Beneficiary Bank annexure also lists TCC, representment, chargeback acceptance, complaint response and specific post-TAT good-faith / negative-chargeback / debit-adjustment entries. The circular is a member-bank routing specification; this guide does not infer which bank will handle an individual customer case from a broad label.',
@@ -1961,7 +1961,7 @@ export const researchWatch: WatchItem[] = [
       'If you raised a dispute or adjustment before 23 December 2026, NPCI says the existing routing remains applicable. The circular does not ask customers to re-file earlier disputes.',
       'Do not treat this as a promise that a merchant payment will be refunded. The circular changes member-bank dispute routing; it does not change refund eligibility or customer-facing timelines.',
     ],
-    limits: 'Checked 20 November 2026. NPCI issued the circular on 4 November and states an implementation date of 23 December 2026. Scope is UPI person-to-merchant (P2M) disputes in URCS, not person-to-person transfers. Timed-out dispute categories listed in the circular, blank Payee PSP field for IFSC/account-number transactions, and NPI (BHIM Services Limited) Payee PSP cases remain routed to the beneficiary bank. Disputes and adjustments raised before the effective date are unaffected. NPCI expressly says existing processes, RBI TATs, customer compensation and dispute-resolution timelines remain unchanged. The circular is addressed to UPI members and describes back-office routing. Page 1 gives high-level timed-out dispute families, while Annexures I and II provide code-by-code Payee PSP and Beneficiary Bank tables; Online/UDIR Refund and Complaint Raise entries appear in both annexures with different bank roles and UDIR applicability. The guide does not infer the route for an individual case from a broad dispute label. It does not establish a new consumer complaint channel, refund eligibility, refund process or additional compensation. No such entitlement is inferred.',
+    limits: 'Checked 23 December 2026. NPCI issued the circular on 4 November and its stated implementation date of 23 December 2026 has now arrived. The revised routing is effective from 23 December in URCS, UDIR and MyUPI. Scope is UPI person-to-merchant (P2M) disputes in URCS, not person-to-person transfers. Timed-out dispute categories listed in the circular, blank Payee PSP field for IFSC/account-number transactions, and NPI (BHIM Services Limited) Payee PSP cases remain routed to the beneficiary bank. Disputes and adjustments raised before the effective date are unaffected. NPCI expressly says existing processes, RBI TATs, customer compensation and dispute-resolution timelines remain unchanged. The circular is addressed to UPI members and describes back-office routing. Page 1 gives high-level timed-out dispute families, while Annexures I and II provide code-by-code Payee PSP and Beneficiary Bank tables; Online/UDIR Refund and Complaint Raise entries appear in both annexures with different bank roles and UDIR applicability. The guide does not infer the route for an individual case from a broad dispute label. It does not establish a new consumer complaint channel, refund eligibility, refund process or additional compensation. No such entitlement is inferred.',
   },
   {
     slug: 'axis-select-district-movie-offer-spend-condition-november-2026',
@@ -4050,6 +4050,40 @@ export const researchWatch: WatchItem[] = [
       'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
     ],
     limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
+  },
+  {
+    slug: 'sebi-ipo-grey-market-premium-investor-caution-december-2026',
+    title: 'SEBI cautions IPO investors against relying on grey-market premium and GMP-linked transactions',
+    summary: 'SEBI says unofficial IPO grey-market premium is unverified and can create misleading listing-price expectations. Investors should not treat GMP as an indicator of listing price or expected returns; disputes over GMP-linked transactions fall outside SEBI and exchange investor-protection and grievance channels.',
+    category: 'Markets',
+    checkedAt: '2026-12-23',
+    publishedAt: '2026-12-23',
+    announcementDate: '2026-11-23',
+    eventDate: '2026-11-23',
+    dateLabel: 'SEBI investor caution issued',
+    statusLabel: 'Investor advisory',
+    source: 'https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf',
+    sourceLabel: 'SEBI Press Release No. 75/2026: caution on unofficial pre-listing premium / IPO grey-market premium',
+    sourceLocation: 'Two-page SEBI press release dated 23 November 2026: investor caution, GMP-linked transaction risks, and unavailable investor-protection / grievance mechanisms.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf', label: 'SEBI Advisory HO/49/14/17(50)2026-CFD-POD1/I/28018/2026 dated 16 December 2026: restrictions advised for MIIs, SEBI-registered intermediaries and other SEBI-regulated entities' },
+      { url: 'https://www.sebi.gov.in/legal/advisory-guidance/dec-2026/advisory-on-publication-and-dissemination-of-information-relating-to-grey-market-premium_106308.html', label: 'SEBI official listing for the 16 December 2026 GMP advisory' }
+    ],
+    audience: 'Retail investors reviewing IPO information, especially people encountering unofficial GMP figures, listing-gain claims or invitations to trade in pre-listing shares outside recognised exchange mechanisms.',
+    facts: [
+      'SEBI Press Release No. 75/2026, dated 23 November 2026, cautions investors that IPO grey-market premium is unofficial and unregulated. GMP figures may be unverified or unauthenticated and can create misleading expectations about a likely listing price or potential returns.',
+      'SEBI advises investors not to treat GMP as an indicator of listing price or expected returns, and to refrain from GMP-linked transactions because they fall outside the regulatory framework.',
+      'For disputes arising from or relating to GMP transactions, SEBI says investor-protection benefits under SEBI or stock-exchange jurisdiction and the exchange/depository Online Dispute Resolution mechanism are not available. This statement concerns GMP-linked transactions; it does not remove ordinary protections for transactions conducted through regulated IPO channels.',
+      'SEBI’s separate 16 December 2026 advisory is addressed to Market Infrastructure Institutions, SEBI-registered intermediaries and regulated entities. It advises those entities and persons acting on their behalf not to publish or disseminate GMP, not to associate with third-party GMP publishers through links, feeds, widgets or content-sharing, and to maintain internal controls.',
+      'The 16 December advisory is directed to the specified regulated entities and associated persons. It should not be described as a blanket statutory ban on every independent website or as a new consumer refund or compensation rule.'
+    ],
+    actions: [
+      'Do not use an unofficial GMP figure as a forecast of an IPO’s listing price, listing gain or investment return.',
+      'Avoid GMP-linked pre-listing transactions. SEBI says these fall outside its regulatory framework and the stated investor grievance and ODR protections are unavailable for disputes about them.',
+      'For an IPO application or securities transaction, use the issuer’s offer documents and recognised exchange information, and transact through SEBI-registered intermediaries and authorised platforms.',
+      'Treat claims of guaranteed listing gains or assured returns with caution; the SEBI notice identifies such claims as a source of misleading expectations.'
+    ],
+    limits: 'Announcement date: 23 November 2026 (SEBI Press Release No. 75/2026). Follow-up advisory date: 16 December 2026. Independent check: 23 December 2026. The investor caution concerns unofficial IPO grey-market premium and GMP-linked transactions. SEBI’s 16 December advisory is addressed to Market Infrastructure Institutions, SEBI-registered intermediaries, other SEBI-regulated entities and their associated agents, distributors, employees, representatives and service providers; it is not accurately described as a blanket ban on every independent website. The absence of SEBI/exchange investor-protection and grievance mechanisms stated in the 23 November release applies to disputes arising from or relating to GMP transactions, not to ordinary IPO applications through recognised regulated channels. The notices do not establish a new refund entitlement, compensation amount or listing-price prediction. CredoNomics’ IPO methodology already excludes GMP from its fundamental Data Score and does not generate listing-price or return forecasts; this guide adds the regulator’s consumer caution without changing that methodology.'
   },
 ]
 
