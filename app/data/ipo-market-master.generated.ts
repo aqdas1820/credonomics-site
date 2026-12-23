@@ -4,219 +4,16 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-22T10:03:12.147Z",
-  "recordCount": 8,
-  "nseCount": 8,
+  "generatedAt": "2026-12-23T09:51:48.684Z",
+  "recordCount": 4,
+  "nseCount": 4,
   "bseCount": 0,
-  "activeCount": 8,
+  "activeCount": 4,
   "upcomingCount": 0,
-  "sourceStatus": "NSE unavailable · BSE SME unavailable · BSE mainboard 0 · preserved previous"
+  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "appl-containers-ltd-8824640",
-    "companyName": "APPL Containers Limited",
-    "symbol": "APPLCONTNR",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 774,
-      "priceBandHigh": 819,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 4.21193820331871,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=APPLCONTNR&type=Active"
-    },
-    "sharesOffered": 2621500,
-    "sharesBid": 11041596,
-    "estimatedIssueValueCr": 214.7,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=APPLCONTNR&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "carlsberg-india-ltd-de7a302",
-    "companyName": "Carlsberg India Limited",
-    "symbol": "CARLINDIA",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 404,
-      "priceBandHigh": 425,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 43.349503354276614,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=CARLINDIA&type=Active"
-    },
-    "sharesOffered": 60493222,
-    "sharesBid": 2622351130,
-    "estimatedIssueValueCr": 2570.96,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=CARLINDIA&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "harit-industries-ltd-ddc5f71",
-    "companyName": "Harit Industries Limited",
-    "symbol": "HARITIND",
-    "marketSegment": "sme",
-    "status": "open",
-    "securityType": "SME",
-    "issue": {
-      "priceBandLow": 114,
-      "priceBandHigh": 120,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 3.99,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=HARITIND&type=Active"
-    },
-    "sharesOffered": 6139200,
-    "sharesBid": 24494400,
-    "estimatedIssueValueCr": 73.67,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=HARITIND&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "hotel-polo-towers-ltd-44490ee",
-    "companyName": "Hotel Polo Towers Limited",
-    "symbol": "HOTELPOLO",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 255,
-      "priceBandHigh": 268,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 0.7923255981571553,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=HOTELPOLO&type=Active"
-    },
-    "sharesOffered": 11154928,
-    "sharesBid": 8838335,
-    "estimatedIssueValueCr": 298.95,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=HOTELPOLO&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "ujin-pharma-ltd-0d3e799",
-    "companyName": "Ujin Pharma Limited",
-    "symbol": "UJINPHARMA",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 145,
-      "priceBandHigh": 153,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 4.671360094524981,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=UJINPHARMA&type=Active"
-    },
-    "sharesOffered": 13405980,
-    "sharesBid": 62624160,
-    "estimatedIssueValueCr": 205.11,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=UJINPHARMA&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "anjali-labtech-ltd-df7e407",
-    "companyName": "Anjali Labtech Limited",
-    "symbol": "ANJALILAB",
-    "marketSegment": "mainboard",
-    "status": "open",
-    "securityType": "EQ",
-    "issue": {
-      "priceBandLow": 512,
-      "priceBandHigh": 539,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 9.074567615985625,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ANJALILAB&type=Active"
-    },
-    "sharesOffered": 15039062,
-    "sharesBid": 136472985,
-    "estimatedIssueValueCr": 810.61,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=ANJALILAB&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
-  {
-    "slug": "ndr-invit-trust-59c3a26",
-    "companyName": "NDR InvIT Trust",
-    "symbol": "NDRINVIT",
-    "marketSegment": "unknown",
-    "status": "open",
-    "securityType": "IV",
-    "issue": {
-      "priceBandLow": 144,
-      "priceBandHigh": 145,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 0.06216493177282779,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=NDRINVIT&type=Active"
-    },
-    "sharesOffered": 28645845,
-    "sharesBid": 1780767,
-    "estimatedIssueValueCr": 415.36,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=NDRINVIT&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
-  },
   {
     "slug": "eco-fuel-systems-india-ltd-e216cb0",
     "companyName": "Eco Fuel Systems (India) Limited",
@@ -234,16 +31,103 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.39,
-      "updatedAt": "2026-12-21T10:25:26.017Z",
+      "total": 3.23,
+      "updatedAt": "2026-12-23T09:51:48.684Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ECOFUEL&type=Active"
     },
     "sharesOffered": 6002400,
-    "sharesBid": 2354400,
+    "sharesBid": 19372800,
     "estimatedIssueValueCr": 64.83,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ECOFUEL&type=Active",
-    "fetchedAt": "2026-12-21T10:25:26.017Z"
+    "fetchedAt": "2026-12-23T09:51:48.684Z"
+  },
+  {
+    "slug": "krishna-buildspace-ltd-016575a",
+    "companyName": "Krishna Buildspace Limited",
+    "symbol": "KBUILD",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 129,
+      "priceBandHigh": 136,
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.5315873015873016,
+      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active"
+    },
+    "sharesOffered": 6930000,
+    "sharesBid": 3683900,
+    "estimatedIssueValueCr": 94.25,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active",
+    "fetchedAt": "2026-12-23T09:51:48.684Z"
+  },
+  {
+    "slug": "sagar-defence-engineering-ltd-7d59c3c",
+    "companyName": "Sagar Defence Engineering Limited",
+    "symbol": "SDE",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 93,
+      "priceBandHigh": 98,
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 0.13099958249305227,
+      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active"
+    },
+    "sharesOffered": 204458873,
+    "sharesBid": 26784027,
+    "estimatedIssueValueCr": 2003.7,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active",
+    "fetchedAt": "2026-12-23T09:51:48.684Z"
+  },
+  {
+    "slug": "supreet-chemicals-ltd-6764335",
+    "companyName": "Supreet Chemicals Limited",
+    "symbol": "SUPREET",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 134,
+      "priceBandHigh": 142,
+      "openDate": "2026-12-22",
+      "closeDate": "2026-12-24",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 1.1034246426854213,
+      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active"
+    },
+    "sharesOffered": 20895523,
+    "sharesBid": 23056635,
+    "estimatedIssueValueCr": 296.72,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active",
+    "fetchedAt": "2026-12-23T09:51:48.684Z"
   }
 ]
