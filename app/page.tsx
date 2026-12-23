@@ -2,6 +2,7 @@ import { mergeHomeMetadata } from './seo/site'
 import LatestReportBanner from './components/LatestReportBanner'
 import HomepageDiscovery from './components/HomepageDiscovery'
 import MonthlyResearchBrief from './components/MonthlyResearchBrief'
+import FamilyEventPoster from './components/FamilyEventPoster'
 import ResearchWatchBrief from './components/ResearchWatchBrief'
 import Link from "next/link";
 import SiteFrame from "./components/SiteFrame";
@@ -105,6 +106,7 @@ export default function HomePage() {
       <HomepageDiscovery />
       <ResearchWatchBrief />
       <MonthlyResearchBrief />
+      <FamilyEventPoster />
       <section className={styles.hero} data-cm-reveal>
         <div className={styles.heroGrid}>
           <div className={styles.heroCopy}>
