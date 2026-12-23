@@ -107,9 +107,9 @@ export default function FamilyEventPoster() {
       <div className={styles.shell}>
         <div className={styles.copy}>
           <span className={styles.eyebrow}>
-            <Sparkles size={15} aria-hidden /> FAMILY FINANCIAL LITERACY INITIATIVE
+            <i aria-hidden /> <Sparkles size={15} aria-hidden /> FAMILY FINANCIAL LITERACY INITIATIVE
           </span>
-          <h2 id="family-event-heading">New Year, New Money Habits</h2>
+          <h2 id="family-event-heading">New Year, <span>New Money Habits</span></h2>
           <p className={styles.lede}>
             A family financial literacy gathering to begin 2027 with clearer money
             decisions — saving discipline, mutual fund basics and long-term thinking,
@@ -122,8 +122,8 @@ export default function FamilyEventPoster() {
 
           <div className={styles.countdown} role="timer" aria-label="Countdown to 1 January 2027">
             {units.map((unit) => (
-              <div className={styles.unit} key={unit.label}>
-                <strong>{unit.value}</strong>
+              <div className={unit.label === 'Seconds' ? `${styles.unit} ${styles.tick}` : styles.unit} key={unit.label}>
+                <strong key={unit.value}>{unit.value}</strong>
                 <span>{unit.label}</span>
               </div>
             ))}
@@ -167,6 +167,11 @@ export default function FamilyEventPoster() {
           <p className={styles.footerLine}>
             credonomics.in&nbsp;|&nbsp;support@credonomics.in&nbsp;|&nbsp;02562455327
           </p>
+          <div className={styles.stats} aria-hidden>
+            <div className={styles.stat}><b>25–30</b><span>Family members</span></div>
+            <div className={styles.stat}><b>6</b><span>Session topics</span></div>
+            <div className={styles.stat}><b>1 Jan</b><span>New Year gathering</span></div>
+          </div>
         </div>
 
         <div
@@ -175,6 +180,7 @@ export default function FamilyEventPoster() {
           onMouseMove={handleTilt}
           onMouseLeave={resetTilt}
         >
+          <div className={styles.posterInner}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={POSTER_SRC}
@@ -184,6 +190,17 @@ export default function FamilyEventPoster() {
             loading="lazy"
           />
           <span className={styles.posterBadge}>1 Jan 2027 · Dhule</span>
+          </div>
+        </div>
+
+        <div className={styles.marquee} aria-hidden>
+          <div className={styles.marqueeTrack}>
+            {[0, 1].map((copy) => (
+              <span key={copy}>
+                {TOPICS.map((topic) => `${topic.label}  ✦  `).join('')}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </section>
