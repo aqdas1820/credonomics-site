@@ -1,7 +1,7 @@
 'use client'
 
 import { CalendarPlus, Download, MapPin, Sparkles, Users } from 'lucide-react'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import styles from './family-event-poster.module.css'
 
 const POSTER_SRC = '/event/poster.jpg'
@@ -69,7 +69,6 @@ function downloadCalendarFile() {
 export default function FamilyEventPoster() {
   const countdown = useCountdown(EVENT_START_MS)
   const [activeTopic, setActiveTopic] = useState(0)
-  const posterRef = useRef<HTMLDivElement>(null)
 
   const units = useMemo(
     () =>
@@ -88,19 +87,6 @@ export default function FamilyEventPoster() {
           ],
     [countdown],
   )
-
-  function handleTilt(event: React.MouseEvent<HTMLDivElement>) {
-    const el = posterRef.current
-    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    const rect = el.getBoundingClientRect()
-    const x = (event.clientX - rect.left) / rect.width - 0.5
-    const y = (event.clientY - rect.top) / rect.height - 0.5
-    el.style.transform = `perspective(1100px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg)`
-  }
-
-  function resetTilt() {
-    if (posterRef.current) posterRef.current.style.transform = ''
-  }
 
   return (
     <section className={styles.section} data-cm-reveal aria-labelledby="family-event-heading">
@@ -174,12 +160,7 @@ export default function FamilyEventPoster() {
           </div>
         </div>
 
-        <div
-          className={styles.posterWrap}
-          ref={posterRef}
-          onMouseMove={handleTilt}
-          onMouseLeave={resetTilt}
-        >
+        <div className={styles.posterWrap}>
           <div className={styles.posterInner}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
