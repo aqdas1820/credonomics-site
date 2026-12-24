@@ -56,8 +56,13 @@ function inView(record: PublicIpoRecord, view: View) {
   return record.status === view
 }
 
-export default function IPODashboardClient({ records, initialView = 'open' }: { records: PublicIpoRecord[]; initialView?: View }) {
-  const [view, setView] = useState<View>(initialView)
+export default function IPODashboardClient({ records, initialView }: { records: PublicIpoRecord[]; initialView?: View }) {
+  // Without an explicit ?view=, open on the first bucket that actually has
+  // issues, so IPOs that closed yesterday are not hidden behind an empty
+  // Open view with all-zero summary counts.
+  const [view, setView] = useState<View>(() => initialView
+    ?? views.find((item) => records.some((record) => inView(record, item.value)))?.value
+    ?? 'open')
   const [segment, setSegment] = useState<Segment>('all')
   const [query, setQuery] = useState('')
   const [liveRecords, setLiveRecords] = useState<PublicIpoRecord[]>([])
@@ -114,10 +119,10 @@ export default function IPODashboardClient({ records, initialView = 'open' }: { 
   }, [liveRecords, records])
 
   const stats = useMemo(() => ({
-    open: displayRecords.filter((record) => record.status === 'open').length,
+    open: displayRecords.filter((record) => inView(record, 'open')).length,
     upcoming: displayRecords.filter((record) => record.status === 'upcoming').length,
-    closingToday: displayRecords.filter((record) => record.status === 'closing_today').length,
-    recentlyListed: displayRecords.filter((record) => record.status === 'listed').length,
+    recentlyClosed: displayRecords.filter((record) => record.status === 'closed').length,
+    listed: displayRecords.filter((record) => record.status === 'listed').length,
   }), [displayRecords])
 
   const results = useMemo(() => {
@@ -147,8 +152,8 @@ export default function IPODashboardClient({ records, initialView = 'open' }: { 
       <section className={styles.stats} aria-label="IPO market summary">
         <article><span>Open</span><strong>{stats.open}</strong></article>
         <article><span>Upcoming</span><strong>{stats.upcoming}</strong></article>
-        <article><span>Closing today</span><strong>{stats.closingToday}</strong></article>
-        <article><span>Recently listed</span><strong>{stats.recentlyListed}</strong></article>
+        <article><span>Recently closed</span><strong>{stats.recentlyClosed}</strong></article>
+        <article><span>Listed</span><strong>{stats.listed}</strong></article>
       </section>
 
       <section className={styles.workspace}>
@@ -171,7 +176,7 @@ export default function IPODashboardClient({ records, initialView = 'open' }: { 
                 data-active={view === item.value}
                 onClick={() => setView(item.value)}
               >
-                {item.label}
+                {item.label} ({displayRecords.filter((record) => inView(record, item.value)).length})
               </button>
             ))}
           </nav>
@@ -264,7 +269,9 @@ export default function IPODashboardClient({ records, initialView = 'open' }: { 
         {!results.length ? (
           <div className={styles.empty}>
             <strong>No IPOs in this view.</strong>
-            <span>Try another status, segment or search term.</span>
+            <span>{displayRecords.length
+              ? `Issues are currently listed under: ${views.filter((item) => item.value !== view && displayRecords.some((record) => inView(record, item.value))).map((item) => item.label).join(', ') || 'no other status'}. Try another status, segment or search term.`
+              : 'No IPO records are available in the current source data.'}</span>
           </div>
         ) : null}
 

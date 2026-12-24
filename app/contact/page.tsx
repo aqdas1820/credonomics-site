@@ -6,7 +6,6 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'Contact',
   description: 'Official CredoNomics contact channels.',
-  alternates: { canonical: '/contact' },
 }
 
 export default function ContactPage() {
@@ -25,13 +24,13 @@ export default function ContactPage() {
             <span className={styles.iconTile}><Instagram size={21}/></span>
             <small>Official Instagram</small><h2>@credonomics.in</h2><p>Updates, educational posts and CredoNomics announcements.</p><strong>Open Instagram ↗</strong>
           </a>
-          <a className={styles.contactCard} href="mailto:hello@credonomics.in">
+          <a className={styles.contactCard} href="mailto:support@credonomics.in">
             <span className={styles.iconTile}><Mail size={21}/></span>
-            <small>Email</small><h2>hello@credonomics.in</h2><p>Research corrections, website feedback and general enquiries.</p><strong>Send email →</strong>
+            <small>Email</small><h2>support@credonomics.in</h2><p>Research corrections, website feedback, customer support and general enquiries.</p><strong>Send email →</strong>
           </a>
           <a className={styles.contactCard} href="tel:+912562455327">
             <span className={styles.iconTile}><Phone size={21}/></span>
-            <small>Phone</small><h2>02562 455327</h2><p>General CredoNomics contact number.</p><strong>Call →</strong>
+            <small>Phone</small><h2>02562455327</h2><p>General CredoNomics contact number.</p><strong>Call →</strong>
           </a>
         </div>
 
@@ -42,7 +41,7 @@ export default function ContactPage() {
             <p><strong>Registered business name:</strong> {siteIdentity.alternateName} · <strong>Business type:</strong> Sole proprietorship · Dhule, Maharashtra, India.</p>
             <p><strong>Business support email:</strong> <a href={`mailto:${siteIdentity.registeredBusinessEmail}`}>{siteIdentity.registeredBusinessEmail}</a></p>
             <p>Legal ownership and KYC documents are provided privately to regulated payment and verification partners. Sensitive personal KYC identifiers are not used as public customer-support contact data.</p>
-            <p>For customer support and payment issues, please write to <a href="mailto:support@credonomics.in">support@credonomics.in</a>. <a href="/official">See our official business identity</a>.</p>
+            <p>For customer support and payment issues, please write to the support email above. <a href="/official">See our official business identity</a>.</p>
           </div>
         </div>
       </section>

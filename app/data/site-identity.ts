@@ -5,9 +5,9 @@ export const siteIdentity = {
   domain: 'www.credonomics.in',
   description:
     'India-focused financial research platform covering equities, IPO intelligence, mutual-fund portfolio analytics, credit-card economics and transparent decision tools.',
-  email: 'hello@credonomics.in',
+  email: 'support@credonomics.in',
   registeredBusinessEmail: 'support@credonomics.in',
-  phoneDisplay: '02562 455327',
+  phoneDisplay: '02562455327',
   phoneInternational: '+91-2562-455327',
   instagram: 'https://www.instagram.com/credonomics.in/',
   instagramHandle: '@credonomics.in',

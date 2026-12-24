@@ -6,8 +6,8 @@ import styles from './research-updates.module.css'
 export default function MonthlyResearchBrief() {
   return <section className={styles.section} id="monthly-research-update" aria-labelledby="monthly-research-title">
     <span className={styles.eyebrow}>Research desk · {researchEdition.label} · Checked {researchEdition.checkedAt}</span>
-    <h2 id="monthly-research-title">This month: what changed, and what it means.</h2>
-    <p>Issuer changes, corrected card calculations and refreshed portfolio disclosures in one place. A source check this month does not imply that the issuer changed its terms this month. Effective dates and unresolved coverage remain visible.</p>
+    <h2 id="monthly-research-title">{researchEdition.label}: what changed, and what it means.</h2>
+    <p>Issuer changes, corrected card calculations and refreshed portfolio disclosures in one place. A source check in this edition does not imply that the issuer changed its terms in that month. Effective dates and unresolved coverage remain visible.</p>
     <div className={styles.stats}>
       <article><strong>{researchUpdates.filter(row => row.kind === 'Issuer change').length}</strong><span>October-effective issuer changes documented</span></article>
       <article><strong>634</strong><span>Numeric equity positions imported from six official September HDFC portfolios</span></article>

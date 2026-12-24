@@ -8,7 +8,7 @@ export default function ResearchWatchBrief({ cardId, category, month }: { cardId
   if (!items.length) return null
   return <section className={styles.brief} aria-labelledby={cardId ? 'card-watch-title' : 'research-watch-title'}>
     <div className={styles.heading}><div><span>RESEARCH WATCH · LATEST CHECK {latestCheck}</span><h2 id={cardId ? 'card-watch-title' : 'research-watch-title'}>{cardId ? 'Research updates for this card' : 'Changes worth acting on.'}</h2></div><a href="/research/watch">Open Research Watch →</a></div>
-    <p>Source-checked updates with clear dates and practical next steps. Status is a snapshot at the check date; upcoming notices are not applied to current card rankings.</p>
+    <p>Source-checked updates with clear dates and practical next steps. Status is derived from each guide’s own dates, so a closed offer or NFO window is labelled as passed; upcoming notices are not applied to current card rankings.</p>
     <div className={styles.grid}>{items.map(item => <a className={styles.card} key={item.slug} href={`/research/watch/${item.slug}`}>
       <small>{item.category} · {watchStatus(item)} · Checked {item.checkedAt}</small><h3>{item.title}</h3><p>{item.summary}</p><b>{item.dateLabel}: {item.eventDate}</b><span>Read the action guide →</span>
     </a>)}</div>

@@ -54,6 +54,7 @@ export default function SiteFooter() {
           <span><strong>Business type:</strong> Sole proprietorship</span>
           <span><strong>Registered KYC email:</strong> <a href="mailto:credonomicsinvest@gmail.com">credonomicsinvest@gmail.com</a></span>
           <span><strong>Business support email:</strong> <a href={`mailto:${siteIdentity.registeredBusinessEmail}`}>{siteIdentity.registeredBusinessEmail}</a></span>
+          <span><strong>Phone:</strong> <a href={`tel:${siteIdentity.phoneInternational}`}>{siteIdentity.phoneDisplay}</a></span>
           <Link href="/official">Business identity &amp; contact details</Link>
         </section>
 

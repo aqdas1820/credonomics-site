@@ -101,7 +101,7 @@ export default async function ResearchArticlePage({ params }: { params: Promise<
               <div>
                 <h2>Found a rule that needs clarification?</h2>
                 <p>Financial-product mechanics change. Send the current official document or source and CredoNomics can review the research framework.</p>
-                <a href={`mailto:hello@credonomics.in?subject=${encodeURIComponent('CredoNomics research correction: ' + article.title)}`}>
+                <a href={`mailto:support@credonomics.in?subject=${encodeURIComponent('CredoNomics research correction: ' + article.title)}`}>
                   Report a correction <Mail size={14} />
                 </a>
               </div>

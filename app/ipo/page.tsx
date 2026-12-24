@@ -25,7 +25,7 @@ export default async function IPOPage({ searchParams: searchParamsPromise }: { s
   const records = getPublicIpos()
   const initialView = ['open', 'upcoming', 'closed', 'listed'].includes(searchParams?.view || '')
     ? searchParams?.view as 'open' | 'upcoming' | 'closed' | 'listed'
-    : 'open'
+    : undefined
   const collectionPage = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
