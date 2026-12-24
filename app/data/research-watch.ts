@@ -11,6 +11,113 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+
+  {
+    slug: 'sgb-2021-22-series-iii-premature-redemption-price-december-2026',
+    title: 'SGB 2021–22 Series III: RBI sets ₹12,746 per unit for 8 December premature redemption',
+    summary: 'RBI set ₹12,746 per unit for SGB 2021–22 Series III due on 8 December 2026. The 7–30 November investor request window has closed; the price notice does not reopen it.',
+    category: 'Markets',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-07',
+    eventDate: '2026-12-08',
+    dateLabel: 'Premature-redemption date',
+    source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64144',
+    sourceLabel: 'RBI Press Release 2026-2027/1665: SGB 2021–22 Series III premature-redemption price notice',
+    sourceLocation: 'RBI press release dated 7 December 2026, paragraphs 1–2: tranche and issue date, 8 December premature-redemption date, ₹12,746 per-unit price and the three-business-day IBJA 999-purity gold-price basis.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63416', label: 'RBI SGB premature-redemption calendar for October 2026–March 2027, row 25: 8 December due date and 7–30 November investor request window' },
+      { url: 'https://rbidocs.rbi.org.in/rdocs/content/pdfs/SGBN12052021.pdf', label: 'Government of India SGB 2021–22 Series III issue notification dated 12 May 2021' }
+    ],
+    audience: 'Holders of SGB 2021–22 Series III, issued on 8 June 2021, who submitted a premature-redemption request for 8 December 2026 through a receiving office, NSDL, CDSL or RBI Retail Direct.',
+    facts: [
+      'RBI’s press release dated 7 December 2026 sets the premature-redemption price for SGB 2021–22 Series III due on 8 December 2026 at ₹12,746 per unit.',
+      'The announced price is based on the simple average of IBJA-published closing prices for 999-purity gold on the three preceding business days: 3, 4 and 7 December 2026. It applies to this tranche and redemption date only.',
+      'RBI’s 21 August 2026 calendar identifies SGB 2021–22 Series III as issued on 8 June 2021, with premature redemption due on 8 December 2026 and an investor request window from 7 to 30 November 2026. That request window has closed.',
+      'Premature redemption is permitted after the fifth year from issue on an interest-payment date. The 7 December price notice does not announce a fresh request window or reopen the calendar window that closed on 30 November.',
+      'The announced price does not confirm whether an individual request was accepted, the number of units accepted, the date funds will be credited or the tax treatment of a particular holding.'
+    ],
+    actions: [
+      'If you submitted a request within 7–30 November, match the Series III tranche and 8 June 2021 issue date on your holding record, retain the request acknowledgement and check the accepted unit count and redemption entry with the receiving office, NSDL, CDSL or RBI Retail Direct through which you hold the bond.',
+      'If no request was submitted by 30 November, do not treat the 7 December price announcement as reopening the request window.',
+      'Do not use ₹12,746 as a current market quote or as the redemption price for another SGB tranche; RBI’s figure is specific to SGB 2021–22 Series III for the 8 December 2026 date.'
+    ],
+    limits: 'Checked 8 December 2026. Announcement date: 7 December 2026. Premature-redemption date: 8 December 2026. RBI’s calendar request window was 7–30 November 2026 and is closed. ₹12,746 per unit applies only to SGB 2021–22 Series III for this date and is based on the specified IBJA gold-price average. The price notice does not verify an individual request, accepted units, payment-credit date or tax outcome. It does not reopen the request window and is not a current secondary-market quote or a recommendation to redeem.'
+  },
+
+
+  {
+    slug: 'nippon-overseas-existing-sip-stp-suspension-december-2026',
+    title: 'Nippon India Mutual Fund to pause instalments under existing SIPs, STPs and IDCW Transfer Plans in three overseas funds from 11 December',
+    summary: 'From close of business on 11 December 2026, instalments under existing SIPs, STPs and IDCW Transfer Plans will be temporarily suspended in Nippon India Japan Equity Fund, Taiwan Equity Fund and US Equity Opportunities Fund. Registrations remain active and are to be reactivated when the suspension is revoked.',
+    category: 'Mutual funds',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-03',
+    eventDate: '2026-12-11',
+    dateLabel: 'Existing-plan instalment suspension begins at close of business',
+    statusLabel: 'Subscription restrictions',
+    source: 'https://mf.nipponindiaim.com/InvestorServices/Addenda/92-Temporary-Suspension-of-existing-subscription-in-certain-overseas-Schemes.pdf',
+    sourceLabel: 'Nippon India Mutual Fund Notice Cum Addendum No. 92 dated 3 December 2026',
+    sourceLocation: 'Pages 1: paragraphs 1–6 identify the three schemes, reason under overseas investment limits, effective date at close of business 11 December, temporary suspension of instalments under existing SIP/STP/IDCW Transfer Plans, and continued active status of registrations.',
+    additionalSources: [
+      { url: 'https://mf.nipponindiaim.com/investor-service/quick-links/notice-addendum/', label: 'Nippon India Mutual Fund official Notice and Addendum register' },
+      { url: 'https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100345.html', label: 'SEBI Master Circular for Mutual Funds dated 20 March 2026' }
+    ],
+    audience: 'Investors with existing SIP, STP or IDCW Transfer Plan instalments in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund or Nippon India US Equity Opportunities Fund. The notice does not extend this specific new suspension to Nippon India ETF Hang Seng BeES.',
+    facts: [
+      'Nippon Life India Asset Management issued Notice Cum Addendum No. 92 dated 3 December 2026. Independent recheck: 8 December 2026. The stated effective point is close of business on 11 December 2026, so the suspension is upcoming as of the check date.',
+      'From the stated effective point, the AMC will temporarily suspend instalments under existing SIPs, STPs and IDCW Transfer Plans in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund and Nippon India US Equity Opportunities Fund.',
+      'The notice says these schemes had already suspended fresh subscriptions, including lump sums, switch-ins and fresh SIP/STP registrations, under earlier notices. The December 2026 addendum addresses instalments under existing plans; it is not merely a repeat of the earlier fresh-subscription restriction.',
+      'The AMC attributes the action to its available headroom under the mutual-fund-level overseas investment limit approaching the permissible threshold, and says the purpose is to maintain compliance with applicable overseas investment limits.',
+      'The three named schemes are Japan Equity Fund, Taiwan Equity Fund and US Equity Opportunities Fund. Nippon India ETF Hang Seng BeES is mentioned in the background as having an earlier fresh-subscription suspension, but it is not included in the three-scheme list for this new existing-plan instalment suspension.',
+      'The notice says existing SIP/STP/IDCW Transfer Plan registrations will remain active in the system and will be reactivated once the temporary suspension is revoked. It does not give a resumption date.',
+      'The notice does not state that redemptions or switch-outs are suspended, and it does not announce a scheme merger or permanent closure. This update should not be read as a blanket restriction across Nippon India Mutual Fund.'
+    ],
+    actions: [
+      'If you have an existing SIP, STP or IDCW Transfer Plan in one of the three named funds, check the AMC transaction status and your next scheduled instalment before 11 December.',
+      'Do not assume that an active registration guarantees an instalment will be processed during the suspension; the addendum says instalments are temporarily suspended while registrations remain active.',
+      'Keep the original registration and bank-mandate records. The notice says registrations are to be reactivated after the suspension is revoked, but gives no date for that revocation.',
+      'If you are considering a new investment or switch, check the current scheme-specific transaction availability and latest AMC addenda rather than assuming the older fresh-subscription restriction or this new instalment pause applies identically to every Nippon India scheme.'
+    ],
+    limits: 'Announcement date: 3 December 2026 (Notice Cum Addendum No. 92). Independent check: 8 December 2026. Effective date: close of business 11 December 2026. Applies only to instalments under existing SIPs, STPs and IDCW Transfer Plans in Nippon India Japan Equity Fund, Nippon India Taiwan Equity Fund and Nippon India US Equity Opportunities Fund. Existing registrations remain active and are to be reactivated once the suspension is revoked; no resumption date is stated. The notice references earlier fresh-subscription restrictions and mentions Nippon India ETF Hang Seng BeES only in that background; the new existing-plan suspension list names three funds and does not include Hang Seng BeES. No claim is made about redemptions, switch-outs, a permanent closure, refunds, missed-instalment compensation or automatic alternative investments.'
+  },
+  {
+    slug: 'nippon-india-mutual-fund-riskometer-revisions-december-2026',
+    title: 'Nippon India Mutual Fund revises risk-o-meters for five schemes in December',
+    summary: 'A 7 December AMC addendum revises the disclosed risk-o-meter for five named schemes: four move up one displayed category and one moves from Low to Low to Moderate. Investors should recheck the latest scheme documents rather than treating the label change as a change to every portfolio holding.',
+    category: 'Mutual funds',
+    checkedAt: '2026-12-08',
+    publishedAt: '2026-12-08',
+    announcementDate: '2026-12-07',
+    eventDate: '2026-12-07',
+    dateLabel: 'AMC risk-o-meter addendum dated 7 December',
+    statusLabel: 'Clarification checked',
+    source: 'https://mf.nipponindiaim.com/InvestorServices/Addenda/94-Riskometer.pdf',
+    sourceLabel: 'Nippon India Mutual Fund Notice Cum Addendum No. 94 dated 7 December 2026',
+    sourceLocation: 'Page 1: table listing existing and revised scheme risk-o-meter categories for five named schemes; addendum says other SID/KIM terms remain unchanged.',
+    additionalSources: [
+      { url: 'https://mf.nipponindiaim.com/investor-service/quick-links/notice-addendum/', label: 'Nippon India Mutual Fund official Notice and Addendum register' },
+      { url: 'https://www.sebi.gov.in/legal/master-circulars/mar-2026/master-circular-for-mutual-funds_100345.html', label: 'SEBI Master Circular for Mutual Funds dated 20 March 2026, including product labelling and risk-o-meter provisions' }
+    ],
+    audience: 'Existing and prospective investors comparing the risk disclosures of Nippon India Credit Risk Fund, Floating Interest Rates Fund, Medium Term Fund, Fixed Maturity Plan XLIV Series 1 and Income Plus Arbitrage Omni Fund.',
+    facts: [
+      'Nippon Life India Asset Management issued Notice Cum Addendum No. 94 dated 7 December 2026. Independent recheck: 8 December 2026. The addendum states that the risk-o-meters of the listed schemes stand revised; it does not separately specify a later commencement date.',
+      'Nippon India Credit Risk Fund (with one existing segregated portfolio) moves from Moderately High to High risk.',
+      'Nippon India Floating Interest Rates Fund moves from Low to Moderate risk.',
+      'Nippon India Medium Term Fund (with one existing segregated portfolio) moves from Moderate to Moderately High risk.',
+      'Nippon India Fixed Maturity Plan - XLIV - Series 1 moves from Low to Low to Moderate risk.',
+      'Nippon India Income Plus Arbitrage Omni Fund of Fund moves from Moderate to Moderately High risk.',
+      'The addendum says it forms an integral part of the schemes’ Scheme Information Documents and Key Information Memoranda; all other terms and conditions remain unchanged.'
+    ],
+    actions: [
+      'If you hold one of the five named schemes, compare the revised risk-o-meter with the previous label in the latest AMC factsheet and scheme documents.',
+      'When comparing schemes or reviewing an existing allocation, use the updated risk disclosure alongside the scheme objective, portfolio, duration/credit exposure and other current disclosures; do not rely on the risk label alone.',
+      'Check the exact scheme name and series before applying this update. The addendum does not change the risk label for every Nippon India scheme.'
+    ],
+    limits: 'Addendum date and independent check are 7 and 8 December 2026 respectively. The document lists five scheme-specific risk-o-meter revisions and does not state a separate future effective date. Four labels move up one displayed category; Fixed Maturity Plan XLIV Series 1 moves from Low to Low to Moderate. The addendum states that all other SID/KIM terms remain unchanged. A risk-o-meter revision is a disclosure update; this notice alone does not establish a change to investment objective, asset allocation, portfolio holdings, return expectation or guarantee. Two scheme names in the notice identify an existing segregated portfolio; that qualifier is retained.'
+  },
+
   {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
