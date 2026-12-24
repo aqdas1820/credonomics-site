@@ -3556,7 +3556,7 @@ export const researchWatch: WatchItem[] = [
       'Check expiry warnings on each statement. The usual claim window is 12 months from the statement. A billing-cycle change can move the deadline.',
       'If the card is blocked or closed, HDFC says claims and credit are not allowed while that status applies. Contact HDFC for account-specific details; the PDF does not state an alternative claim or payout route. If the bank unblocks a card at your request, allow up to 3 working days before trying to claim.',
       'If a card is reissued or its Tata Neu variant changes, allow up to 7 working days for the unclaimed-balance transfer and then up to 7 working days after the next statement for the eligible balance to appear. If the card or rewards are not visible after a registered-mobile-number or card change, use the app’s verification flow.',
-    , "Check the minimum and daily request limit displayed in the current Tata Neu app; the 100-NeuCoin and three-successful-claims-per-day figures in the 21 October HDFC PDF were not re-fetched on 24 December."],
+    "Check the minimum and daily request limit displayed in the current Tata Neu app; the 100-NeuCoin and three-successful-claims-per-day figures in the 21 October HDFC PDF were not re-fetched on 24 December."],
     limits: "Checked 24 December 2026. Tata Neu’s current official page confirms that statements generated on or after 25 November require manual claiming; statements generated earlier retain automatic transfer. Claimable NeuCoins are available within seven working days of the statement date, may be claimed within 12 months, and are credited within seven working days after a successful claim. The HDFC claim PDF dated 21 October could not be retrieved in this check; its previously recorded 100-NeuCoin minimum, three-claims-per-day limit and blocked/closed-card/reissue details are not independently reconfirmed here. Follow the live app display and current issuer instructions. No refund or alternative payout process is inferred.",
   },
   {
@@ -3582,7 +3582,7 @@ export const researchWatch: WatchItem[] = [
         url: 'https://www.sbm.bank.in/pdf/notice-board/SBM-ZET-Credit-Card-MITC.pdf',
         label: 'Exact legacy notice-board URL; rechecked 25 November 2026 at 12:19 IST and redirected to the same consolidated PDF. Earlier 11:22 IST direct fetch returned a distinct older PDF listing INR 299; retrieval behaviour differed between checks',
       },
-    , {"url":"https://www.sbm.bank.in/pdf/kfs/SBM-Bank-ZET-Credit-Card-KFS.pdf","label":"Current official SBM ZET KFS showing both 23 October 2026 effective dates"}],
+    {"url":"https://www.sbm.bank.in/pdf/kfs/SBM-Bank-ZET-Credit-Card-KFS.pdf","label":"Current official SBM ZET KFS showing both 23 October 2026 effective dates"}],
     audience: 'SBM ZET secured credit-card holders checking late-payment charges. Other SBM co-branded card variants have separate product-specific rows; this source-path discrepancy does not establish a fee for any individual account.',
     facts: [
     "The current official SBM ZET Credit Card KFS lists a late-payment fee of 5% of Total Outstanding Due, subject to a ₹50 minimum and ₹1,000 maximum, explicitly marked “With effect from 23rd Oct 2026”.",
