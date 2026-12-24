@@ -6,14 +6,14 @@ import styles from './latest-report-banner.module.css'
 
 export default function LatestReportBanner() {
   return (
-    <section className={styles.banner} aria-label="Latest research publication">
+    <section className={styles.banner} aria-label={`${latestReport.edition} research publication`}>
       <div className={styles.inner}>
         <div className={styles.icon}>
           <FileText size={20} />
         </div>
 
         <div className={styles.copy}>
-          <span>New research publication</span>
+          <span>{latestReport.edition} research publication</span>
           <strong>
             {latestReport.title} · {latestReport.edition}
           </strong>

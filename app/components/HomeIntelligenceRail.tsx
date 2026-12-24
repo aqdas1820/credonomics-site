@@ -365,7 +365,7 @@ export default function HomeIntelligenceRail() {
 
             <p>
               {data?.report
-                ? `${reportMeta} - latest publication`
+                ? (data.report.period ? `${data.report.period} publication` : 'Research publication')
                 : 'Frameworks, reports and source-aware research'}
             </p>
 

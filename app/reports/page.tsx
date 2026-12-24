@@ -47,7 +47,7 @@ export default function ReportsPage() {
         </div>
 
         <div className={styles.reportGrid}>
-          {reports.map((report, index) => (
+          {reports.map((report) => (
             <a
               className={styles.reportCard}
               href={`/reports/${report.slug}`}
@@ -77,7 +77,7 @@ export default function ReportsPage() {
 
               <div className={styles.reportCardBody}>
                 <div className={styles.reportCardTop}>
-                  <span>{index === 0 ? 'Latest publication' : report.category}</span>
+                  <span>{report.edition} publication</span>
                   <ArrowUpRight size={17} />
                 </div>
 

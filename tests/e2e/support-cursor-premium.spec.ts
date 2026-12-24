@@ -7,7 +7,7 @@ test('premium contribution popup selects amounts but never claims payment', asyn
   await expect(dialog).toBeVisible()
   await expect(dialog.getByText('Online contributions are not active yet.')).toBeVisible()
   await dialog.getByRole('button', { name: /₹500/ }).click()
-  await expect(dialog.getByRole('link', { name: /Request instructions for ₹500/ })).toHaveAttribute('href', /mailto:hello@credonomics.in/)
+  await expect(dialog.getByRole('link', { name: /Request instructions for ₹500/ })).toHaveAttribute('href', /mailto:support@credonomics.in/)
   await dialog.getByRole('button', { name: 'Maybe later' }).click()
   await expect(dialog).not.toBeVisible()
 })

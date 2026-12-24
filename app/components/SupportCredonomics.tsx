@@ -136,7 +136,7 @@ export default function SupportCredonomics() {
   const requestText = 'Hello CredoNomics Team,\n\nI would like to voluntarily contribute ₹' + amount + ' to support the development of your financial research and tools. Please share verified contribution instructions.\n\nThank you.'
   const subject = encodeURIComponent('Voluntary support for CredoNomics')
   const body = encodeURIComponent(requestText)
-  const emailHref = `mailto:hello@credonomics.in?subject=${subject}&body=${body}`
+  const emailHref = `mailto:support@credonomics.in?subject=${subject}&body=${body}`
 
   const copyRequest = async () => {
     if (!navigator.clipboard?.writeText) { setCopyState('error'); return }

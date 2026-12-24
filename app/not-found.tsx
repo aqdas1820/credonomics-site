@@ -1,5 +1,12 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import SiteFrame from './components/SiteFrame'
+
+export const metadata: Metadata = {
+  title: 'Page not found (404)',
+  description: 'The requested CredoNomics page is not available. It may have moved, been renamed, or no longer be part of the public research platform.',
+  robots: { index: false, follow: true },
+}
 
 export default function NotFound() {
   return (

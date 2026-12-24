@@ -579,7 +579,7 @@ export const researchWatch: WatchItem[] = [
     "summary": "The scheduled 1 December implementation date has arrived. PFRDA's ₹200 one-time and 0.20% annual-AUM PoP charges apply only to covered PoP-onboarded accounts; eNPS, dormant-account and 4A-scheme exceptions remain.",
     "category": "Pensions",
     "checkedAt": "2026-12-01",
-    updateNote: "1 December 2026 recheck: the date specified by PFRDA Circular 53 and the 2 November scheme-display amendment has arrived. The source documents require CRAs to apply the revised deductions from today and intermediaries to implement the display changes by today; this does not independently verify every CRA's first deduction or every platform's completed display update.",
+    updateNote: "1 December 2026 recheck: the date specified by PFRDA Circular 53 and the 2 November scheme-display amendment has arrived. The source documents require CRAs to apply the revised deductions from 1 December 2026 and intermediaries to implement the display changes by 1 December 2026; this does not independently verify every CRA's first deduction or every platform's completed display update.",
     "eventDate": "2026-12-01",
     "dateLabel": "Revised PoP charge and scheme-display implementation date",
     "source": "https://www.pfrda.org.in/documents/33652/154928/2026-53-REG-POP-09%2BE%2BSigned.pdf/53330251-20e8-846b-3e61-b6a9cbdaece0?download=true&t=1793018545971&version=1.0",
@@ -666,7 +666,7 @@ export const researchWatch: WatchItem[] = [
   title: "RBI’s 2026 card, ATM and white-label ATM Directions: ₹23 cap, free counts and PoS limits",
   summary: "Three RBI Directions issued on 27 November and effective immediately consolidate card, ATM/PoS and white-label ATM rules. White-label ATM visits count within other-bank free transaction limits, operators cannot charge customers directly, and issuing banks remain primary for failed-transaction complaints; no blanket card fee or reward change is announced.",
   category: 'Banking',
-  checkedAt: "2026-12-24",
+  checkedAt: "2026-11-29",
   publishedAt: '2026-11-27',
   announcementDate: '2026-11-27',
   eventDate: '2026-11-27',
@@ -675,7 +675,7 @@ export const researchWatch: WatchItem[] = [
   sourceLabel: 'RBI Digital Payments – Card-based Transaction Directions, 2026 (RBI/DPSS/2026-27/477), dated 27 November 2026',
   sourceLocation: "Card Directions (RBI/DPSS/2026-27/477): commencement and applicability; card-network choice; contactless AFA; 24x7 card controls; tokenisation consent, use-case controls and limits; restriction on storing actual card data; customer awareness. ATM/PoS Directions (RBI/DPSS/2026-27/478): commencement; free ATM counts; failed transactions; customer charges and alerts; metro/non-metro identification; PoS cash withdrawal; credit-card/foreign-ATM charge exception; repeal annexure. White Label ATM Operators Directions (RBI/DPSS/2026-27/479): paragraphs 12–14 (WLA visits count in other-bank free transactions; no direct customer fee), 25–26 (optional ICCW facility and limits), and 33–34 (issuing-bank complaint responsibility; existing failed-ATM TAT/compensation framework).",
   audience: "Credit, debit and prepaid-card holders; savings-bank account holders using bank ATMs or authorised white-label ATMs; and customers using cash withdrawal at participating merchant PoS terminals. White-label ATM transactions count within the other-bank ATM free-transaction allowance. Issuer-specific card tariffs, cash-advance charges and account exceptions remain separate.",
-  updateNote: "24 December 2026: the direct Notice 1378 PDF was rechecked. It still states a 30 December effective date and an optional exit window through 3 pm on 29 December for eligible existing holders whose valid applications were received by 3 pm on 18 November. Pledge, lock-in and other scheme-specific exceptions remain; no blanket exit eligibility is inferred. 29 November 2026: the earlier version relied on dated RBI FAQs and left the 2026 Directions’ issue and commencement dates unconfirmed. The full Card-based Transaction and ATM/PoS texts were read; both are dated 27 November and effective immediately. A further check of the separate White Label ATM Operators Direction confirms that WLA visits count within the other-bank monthly free-transaction allowance, WLA operators cannot charge bank customers directly, and the issuing bank has primary responsibility for failed-WLA-transaction complaints. Existing failed-ATM turnaround-time and compensation instructions apply; no new compensation amount or deadline is inferred. No blanket card fee or reward change is announced.",
+  updateNote: "29 November 2026: the earlier version relied on dated RBI FAQs and left the 2026 Directions’ issue and commencement dates unconfirmed. The full Card-based Transaction and ATM/PoS texts were read; both are dated 27 November and effective immediately. A further check of the separate White Label ATM Operators Direction confirms that WLA visits count within the other-bank monthly free-transaction allowance, WLA operators cannot charge bank customers directly, and the issuing bank has primary responsibility for failed-WLA-transaction complaints. Existing failed-ATM turnaround-time and compensation instructions apply; no new compensation amount or deadline is inferred. No blanket card fee or reward change is announced.",
   facts: [
     'RBI issued the Digital Payments – Card-based Transaction Directions, 2026 (RBI/DPSS/2026-27/477) and the Cash Withdrawal Transactions through ATMs and PoS Directions, 2026 (RBI/DPSS/2026-27/478) on 27 November 2026. Both texts state that they take effect immediately from the date of issuance. The card Direction consolidates 25 earlier circulars; the ATM/PoS Direction repeals 17 listed circulars. A separate White Label ATM Operators Direction (RBI/DPSS/2026-27/479) was also issued on 27 November.',
     'At issue or re-issue, physical and virtual cards are to be enabled only for contact-based use at ATMs and PoS devices within India. Issuers must provide cardholders with facilities to enable card-not-present transactions (domestic and international), international card-present transactions and contactless transactions, and to switch transaction types on or off and set or modify limits within the issuer’s overall card limit. The facility must be available 24x7 through one or more of mobile applications, internet banking, ATMs or IVR, with SMS/email status information when card status changes. The card-control paragraph is not mandatory for prepaid gift cards and cards used at mass-transit systems.',
@@ -1082,7 +1082,8 @@ export const researchWatch: WatchItem[] = [
   title: "HDFC Conservative Hybrid and Retirement Funds: covered-call strategy from 30 December; exit window closes 29 December",
   summary: "HDFC’s 18 November notice permits covered calls in Conservative Hybrid and three Retirement Fund plans from 30 December. Eligible existing holders may switch or redeem without exit load through 3 pm on 29 December, subject to lock-in and other exceptions.",
   category: "Mutual funds",
-  checkedAt: "2026-11-27",
+  checkedAt: "2026-12-24",
+  updateNote: "24 December 2026: the direct Notice 1378 PDF was rechecked. It still states a 30 December effective date and an optional exit window through 3 pm on 29 December for eligible existing holders whose valid applications were received by 3 pm on 18 November. Pledge, lock-in and other scheme-specific exceptions remain; no blanket exit eligibility is inferred.",
   publishedAt: "2026-11-27",
   announcementDate: "2026-11-18",
   eventDate: "2026-12-29",
@@ -1109,7 +1110,7 @@ export const researchWatch: WatchItem[] = [
     "Update payout-bank or address details at least 10 working days before the request if a change is needed. If units are held in demat form, contact your depository participant.",
     "If you have no objection to the covered-call change, the notice says no exit action is required. Read the official notice and current scheme documents rather than treating the optional window as a compulsory redemption."
   ],
-  limits: "Checked 27 November 2026. The notice date is 18 November 2026; the optional exit window is 30 November 2026 to 3:00 p.m. on 29 December 2026; the covered-call change is effective 30 December 2026. The exit option applies only to valid applications received by the Fund up to 3:00 p.m. on 18 November. HDFC Retirement Fund lock-in, pledged/encumbered-unit and frozen-folio exceptions remain. Covered calls may generate premium but do not guarantee returns or protect the full value of an underlying share-price decline. The notice says SEBI noted the proposal by email; no SEBI approval or endorsement is claimed. Tax consequences depend on the holder’s circumstances. No fund ranking, portfolio score or investment formula is changed; this is factual notice coverage, not an investment recommendation.",
+  limits: "Rechecked 24 December 2026; originally checked 27 November 2026. The notice date is 18 November 2026; the optional exit window is 30 November 2026 to 3:00 p.m. on 29 December 2026; the covered-call change is effective 30 December 2026. The exit option applies only to valid applications received by the Fund up to 3:00 p.m. on 18 November. HDFC Retirement Fund lock-in, pledged/encumbered-unit and frozen-folio exceptions remain. Covered calls may generate premium but do not guarantee returns or protect the full value of an underlying share-price decline. The notice says SEBI noted the proposal by email; no SEBI approval or endorsement is claimed. Tax consequences depend on the holder’s circumstances. No fund ranking, portfolio score or investment formula is changed; this is factual notice coverage, not an investment recommendation.",
   additionalSources: [
     {
       url: "https://www.hdfcfund.com/statutory-disclosure/form-disclosures/addenda-notices",
@@ -1693,7 +1694,7 @@ export const researchWatch: WatchItem[] = [
 {
   "slug": "sgb-2021-22-series-i-premature-redemption-price-november-2026",
   "title": "SGB 2021–22 Series I: RBI sets ₹12,612 per unit for 25 November premature redemption",
-  "summary": "RBI’s ₹12,612 per-unit price applies to today’s 25 November premature-redemption date for SGB 2021–22 Series I only. The request window closed on 16 November; the price announcement does not reopen it.",
+  "summary": "RBI’s ₹12,612 per-unit price applies to the 25 November 2026 premature-redemption date for SGB 2021–22 Series I only. The request window closed on 16 November; the price announcement does not reopen it.",
   "category": "Markets",
   "checkedAt": "2026-11-25",
   "publishedAt": "2026-11-23",
@@ -1941,7 +1942,7 @@ export const researchWatch: WatchItem[] = [
     slug: 'npci-upi-p2m-dispute-routing-december-2026',
     title: 'UPI merchant disputes: NPCI changes bank routing from 23 December; timelines stay unchanged',
     summary: 'NPCI’s revised routing for most applicable UPI person-to-merchant disputes is now effective in URCS, UDIR and MyUPI from 23 December. Listed exceptions remain with the beneficiary bank; existing resolution timelines and customer compensation are unchanged.',
-    category: 'Banking', checkedAt: '2026-12-23', publishedAt: '2026-11-20', updateNote: 'Rechecked on 23 December 2026: NPCI’s scheduled implementation date has arrived. The notice states that the revised routing applies in URCS from today and is also implemented in UDIR and MyUPI.', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
+    category: 'Banking', checkedAt: '2026-12-23', publishedAt: '2026-11-20', updateNote: 'Rechecked on 23 December 2026: NPCI’s scheduled implementation date has arrived. The notice states that the revised routing applies in URCS from 23 December 2026 and is also implemented in UDIR and MyUPI.', announcementDate: '2026-11-04', eventDate: '2026-12-23', dateLabel: 'Revised UPI dispute routing implemented',
     source: 'https://www.npci.org.in/uploads/UPI_URCS_OC_241_Revision_of_dispute_routing_logic_for_UPI_P2_M_transactions_in_URCS_1c6c076393.pdf',
     sourceLabel: 'NPCI: UPI Operating Circular 241/2026–27 — revision of dispute routing for UPI P2M transactions',
     sourceLocation: 'Pages 1–3: revised Payee PSP routing, timed-out transaction categories, unchanged dispute processes and implementation date; Annexures I–II: Payee PSP and beneficiary-bank routing lists.',
@@ -2542,10 +2543,10 @@ export const researchWatch: WatchItem[] = [
   {
     slug: 'au-zenith-plus-currency-markup-taj-december-2026',
     title: "AU Zenith+: 1 December 0% forex-markup date remains unresolved",
-    summary: "AU's current product page still shows 0.99% forex markup, while the latest retrieved 2 November MITC schedules 0% from 1 December. The linked MITC could not be re-read today, so the effective customer charge remains unconfirmed; international rewards are still advertised.",
+    summary: "AU's current product page still shows 0.99% forex markup, while the latest retrieved 2 November MITC schedules 0% from 1 December. The linked MITC could not be re-read on 1 December 2026, so the effective customer charge remains unconfirmed; international rewards are still advertised.",
     category: 'Credit cards', checkedAt: "2026-12-01", publishedAt: '2026-11-15', eventDate: '2026-12-01', dateLabel: "Scheduled 0% markup date; issuer confirmation unresolved",
     statusLabel: "Implementation date unconfirmed",
-    updateNote: "1 December 2026 recheck: AU's official product page still displays 0.99% forex markup. The latest retrieved MITC in the existing source record, version 2.23 dated 2 November, schedules 0% from today, but the linked PDF was too large for the current retrieval route and no newer MITC or issuer clarification was verified. The markup outcome remains on HOLD. The product page still advertises up to 2 Reward Points per ₹100 on international spends; no reward removal is verified.",
+    updateNote: "1 December 2026 recheck: AU's official product page still displays 0.99% forex markup. The latest retrieved MITC in the existing source record, version 2.23 dated 2 November, schedules 0% from 1 December 2026, but the linked PDF was too large for the current retrieval route and no newer MITC or issuer clarification was verified. The markup outcome remains on HOLD. The product page still advertises up to 2 Reward Points per ₹100 on international spends; no reward removal is verified.",
     source: 'https://www.au.bank.in/as/as/SOC_CC-MITC%28with-Schedule-of-Charges%29.pdf',
     sourceLabel: 'AU Small Finance Bank: Most Important Terms and Conditions, version 2.23 dated 2 November 2026',
     sourceLocation: 'Foreign-currency transaction and dynamic/static conversion markup table; Zenith+ is listed at 0% effective 1 December 2026',
@@ -3230,7 +3231,7 @@ export const researchWatch: WatchItem[] = [
     announcementDate: '2026-10-27',
     eventDate: '2026-12-01',
     dateLabel: 'Fees effective from',
-    updateNote: '1 December 2026 recheck: SBI Card’s current MITC states that both fees are effective from today. The public customer-notice index no longer exposes the earlier 27 October notice, so that announcement date is retained from the prior archived research record rather than claimed as currently listed. Transport is tested per transaction; fuel is tested against total eligible spend in the card billing cycle. The MITC example shows ₹25,000 + ₹15,000 + ₹20,000 = ₹60,000 in fuel spend and a ₹600 fee. The published rows do not specify product-specific exemptions, fee caps, reversal rules or first-cycle transition treatment.',
+    updateNote: '1 December 2026 recheck: SBI Card’s current MITC states that both fees are effective from 1 December 2026. The public customer-notice index no longer exposes the earlier 27 October notice, so that announcement date is retained from the prior archived research record rather than claimed as currently listed. Transport is tested per transaction; fuel is tested against total eligible spend in the card billing cycle. The MITC example shows ₹25,000 + ₹15,000 + ₹20,000 = ₹60,000 in fuel spend and a ₹600 fee. The published rows do not specify product-specific exemptions, fee caps, reversal rules or first-cycle transition treatment.',
     source: 'https://www.sbicard.com/en/most-important-terms-and-conditions.page', sourceLabel: 'SBI Card: current MITC for transportation and fuel fees effective 1 December 2026', sourceLocation: 'Current MITC, sections G/H: transportation and fuel fee clauses and fuel-spend illustration. The customer-notice index was rechecked on 1 December but no longer displays the earlier 27 October notice; that original notice date is retained from the previous archived research record.',
     additionalSources: [{ url: 'https://www.sbicard.com/en/customer-notices.page', label: 'SBI Card current customer-notice index; rechecked 1 December 2026, original 27 October notice no longer visible' }],
     cardIds: ['cashback-sbi', 'tata-neu-infinity-sbi', 'tata-neu-plus-sbi', 'flipkart-sbi', 'bpcl-sbi-octane', 'bpcl-sbi', 'sbi-miles', 'sbi-miles-prime'],
@@ -3569,7 +3570,7 @@ export const researchWatch: WatchItem[] = [
     eventDate: "2026-10-23",
     dateLabel: "KFS fee changes effective",
     statusLabel: "Clarification checked",
-    updateNote: "24 December 2026: the current official SBM ZET KFS PDF on sbm.bank.in explicitly dates the 5% late-payment fee (minimum ₹50, maximum ₹1,000) and the ₹499 + GST cancellation fee for cancellation within two years of activation to 23 October 2026. The KFS says future fee/benefit changes are to be notified at least 30 days before implementation. The separate legacy MITC path remains a different document with a conflicting older fee; no issuer version/replacement notice was located to reconcile that legacy copy. Do not infer retrospective charges, a charge on a particular statement, or any refund. 25 November, 12:19 IST source recheck: the official secured-credit-card page’s SBM ZET “MITC & CMA” link and the exact legacy notice-board URL both resolved to the same 52-page consolidated terms-and-conditions PDF. Table 08 lists 5% of Total Outstanding Due, minimum ₹50 and maximum ₹1,000, plus GST. This differs from the 11:22 IST direct-fetch result recorded earlier today, which returned a distinct older PDF listing ₹299 for SBM ZET. The two retrieval results are not reconciled by an issuer version/effective-date notice. The consolidated 5% row has no stated effective date; do not infer which fee applied to a particular account or statement.",
+    updateNote: "24 December 2026: the current official SBM ZET KFS PDF on sbm.bank.in explicitly dates the 5% late-payment fee (minimum ₹50, maximum ₹1,000) and the ₹499 + GST cancellation fee for cancellation within two years of activation to 23 October 2026. The KFS says future fee/benefit changes are to be notified at least 30 days before implementation. The separate legacy MITC path remains a different document with a conflicting older fee; no issuer version/replacement notice was located to reconcile that legacy copy. Do not infer retrospective charges, a charge on a particular statement, or any refund. 25 November, 12:19 IST source recheck: the official secured-credit-card page’s SBM ZET “MITC & CMA” link and the exact legacy notice-board URL both resolved to the same 52-page consolidated terms-and-conditions PDF. Table 08 lists 5% of Total Outstanding Due, minimum ₹50 and maximum ₹1,000, plus GST. This differs from the 11:22 IST direct-fetch result recorded earlier on 25 November 2026, which returned a distinct older PDF listing ₹299 for SBM ZET. The two retrieval results are not reconciled by an issuer version/effective-date notice. The consolidated 5% row has no stated effective date; do not infer which fee applied to a particular account or statement.",
     source: "https://www.sbm.bank.in/pdf/kfs/SBM-Bank-ZET-Credit-Card-KFS.pdf",
     sourceLabel: "SBM Bank: ZET Credit Card Key Fact Statement (KFS)",
     sourceLocation: "Current official SBM ZET KFS, page 1: late-payment fee 5% of Total Outstanding Due (minimum ₹50, maximum ₹1,000), marked effective 23 October 2026; card cancellation ₹499 + GST if cancelled within two years of activation, also marked effective 23 October 2026. The KFS says future fee/benefit changes will be notified at least 30 days before implementation. A separate legacy MITC path remains discrepant.",
@@ -4167,7 +4168,15 @@ export const researchWatch: WatchItem[] = [
   },
 ]
 
-export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
+export function watchStatus(item: WatchItem, now = new Date()): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Event date reached since check' | 'Implementation date unconfirmed' {
+  // Status labels are frozen at the check date in the data. Where the guide's
+  // own eventDate is the end of an offer/NFO/campaign window, derive expiry
+  // from that date instead of presenting a closed window as current.
+  const todayIst = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now)
+  const windowEnded = todayIst > item.eventDate
+  if (windowEnded && (item.statusLabel === 'Limited-time offer' || item.statusLabel === 'Campaign underway')) return 'Deadline passed'
   if (item.statusLabel) return item.statusLabel
-  return item.eventDate > item.checkedAt ? 'Upcoming at check' : 'Effective at check'
+  if (windowEnded && /\b(closes|closing|ends|deadline)\b/i.test(item.dateLabel)) return 'Deadline passed'
+  if (item.eventDate > item.checkedAt) return windowEnded || todayIst === item.eventDate ? 'Event date reached since check' : 'Upcoming at check'
+  return 'Effective at check'
 }

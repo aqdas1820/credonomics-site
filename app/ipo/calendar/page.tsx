@@ -30,18 +30,21 @@ export default function IpoCalendarPage() {
 
       <section className={`${styles.wrap} ${styles.pageBody} ${local.shell}`}>
         {records.length ? (
+          <>
           <div className={local.calendarTable}>
             <div><span>IPO</span><span>Open</span><span>Close</span><span>Allotment</span><span>Listing</span></div>
             {records.map((ipo) => (
               <a href={`/ipo/${ipo.slug}`} key={ipo.slug}>
                 <span><b>{ipo.companyName}</b><small>{ipo.marketSegment}</small></span>
-                <b>{ipo.issue.openDate || '—'}</b>
-                <b>{ipo.issue.closeDate || '—'}</b>
-                <b>{ipo.issue.allotmentDate || '—'}</b>
-                <b>{ipo.issue.listingDate || '—'}</b>
+                <b>{ipo.issue.openDate || 'Not in source data'}</b>
+                <b>{ipo.issue.closeDate || 'Not in source data'}</b>
+                <b>{ipo.issue.allotmentDate || 'Not in source data'}</b>
+                <b>{ipo.issue.listingDate || 'Not in source data'}</b>
               </a>
             ))}
           </div>
+          {records.some((ipo) => !ipo.issue.allotmentDate || !ipo.issue.listingDate) && <p>“Not in source data” means the current source record for that issue does not contain the date; allotment and listing dates are not estimated.</p>}
+          </>
         ) : (
           <div className={local.explorerEmpty}><Database size={27}/><div><h2>No normalized calendar entries yet.</h2><p>Calendar rows appear only when current issue dates are verified from source documents.</p></div></div>
         )}

@@ -5,7 +5,6 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'About',
   description: 'About CredoNomics Investment Solutions and its financial research and decision-tool mission.',
-  alternates: { canonical: '/about' },
 }
 
 export default function AboutPage() {
@@ -44,7 +43,7 @@ export default function AboutPage() {
 
         <div className={styles.notice}>
           <ShieldCheck size={22}/>
-          <div><h2>CredoNomics is not SEBI-registered and is not NISM-certified.</h2><p>The company name “CredoNomics Investment Solutions” does not mean the website provides regulated investment-advisory or research-analyst services. Public content is general educational and informational material.</p></div>
+          <div><h2>CredoNomics is not SEBI-registered and is not NISM-certified.</h2><p>CredoNomics Investment Solutions is a sole proprietorship, not a company; its business name does not mean the website provides regulated investment-advisory or research-analyst services. Public content is general educational and informational material.</p></div>
         </div>
       </section>
     </SiteFrame>
