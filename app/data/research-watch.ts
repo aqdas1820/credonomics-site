@@ -3795,6 +3795,44 @@ export const researchWatch: WatchItem[] = [
     limits: 'Announcement date: 11 December 2026. Independent recheck: 24 December 2026 (the article was first published on 14 December 2026). Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
   },
 {
+    slug: 'sebi-fractional-real-estate-unregulated-platform-caution-december-2026',
+    title: 'SEBI cautions against unregulated fractional real-estate platforms: verify the exact vehicle',
+    summary: 'SEBI’s 21 December public notice warns that certain platforms offering fractional property exposure through shares, units or digital tokens are not SEBI-regulated and do not provide access to SEBI’s grievance mechanism. Registered REITs and SM-REITs are a distinct regulated category; check the exact trust and offering.',
+    category: 'Markets',
+    checkedAt: '2026-12-24',
+    publishedAt: '2026-12-24',
+    announcementDate: '2026-12-21',
+    eventDate: '2026-12-21',
+    dateLabel: 'SEBI public caution issued',
+    statusLabel: 'Investor advisory',
+    source: 'https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf',
+    sourceLabel: 'SEBI Press Release 84/2026: Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate',
+    sourceLocation: 'SEBI public notice dated 21 December 2026: certain platforms offer fractional real-estate exposure through shares, units or digital tokens; SEBI says these platforms are not regulated by it, their activities do not fall under the SEBI REIT Regulations, 2014, and disputes do not have access to SEBI grievance-redress mechanisms. The notice distinguishes SEBI-registered REITs and SM-REITs and lists their stated safeguards.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html', label: 'SEBI official notice page, 21 December 2026' },
+      { url: 'https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42', label: 'SEBI official register: Real Estate Investment Trusts' },
+      { url: 'https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48', label: 'SEBI official register: Registered SM REITs' }
+    ],
+    audience: 'Consumers considering fractional real-estate exposure through an app or platform that issues shares, units or digital tokens, and people comparing such offers with SEBI-registered REITs or SM-REITs.',
+    facts: [
+      'SEBI Press Release 84/2026, dated 21 December 2026, says it has come to its notice that certain technology platforms and entities offer fractional ownership in real-estate properties to the public through shares, units or digital tokens while promising capital appreciation and regular income.',
+      'SEBI cautions that the platforms described in the notice are not regulated by SEBI and that their activities do not come under the SEBI (Real Estate Investment Trusts) Regulations, 2014. SEBI says investors in these unregulated arrangements do not have recourse to its grievance-redress mechanisms if a problem or dispute arises.',
+      'The notice distinguishes those platforms from REITs and SM-REITs registered with SEBI under the REIT Regulations. It lists safeguards for the registered vehicles: qualified managers, an independent trustee holding the property for investors, regular independent valuation, periodic investor information, and units listed and traded on a stock exchange.',
+      'The notice also says registered REITs and SM-REITs cannot invest in vacant land, agricultural land or mortgages, except mortgage-backed securities.',
+      'SEBI publishes separate official registers for REITs and SM-REITs. The registers should be checked for the exact trust or vehicle named in the offer; the presence of an app or platform on a marketplace is not evidence that the underlying investment vehicle is SEBI-registered.',
+      'The notice is a public caution, not a blanket prohibition on every fractional real-estate arrangement. It does not say that every platform, property co-ownership structure or real-estate investment is unlawful.'
+    ],
+    actions: [
+      'Before considering an offer, identify the exact legal issuer, trust or investment vehicle and the instrument being issued (for example, shares, units or digital tokens). Do not rely only on the app or platform brand name.',
+      'Check the exact trust or vehicle against SEBI’s official REIT and SM-REIT registers. Confirm that the offer document names the same registered entity and the relevant scheme.',
+      'Read the applicable offer document and understand property title, valuation, fees, rental assumptions, liquidity and exit terms. A promise of regular income or capital appreciation is not a guarantee.',
+      'If the offer is through an unregulated platform of the kind described in SEBI’s notice, understand that SEBI’s investor grievance-redress mechanisms are not available for disputes arising from that arrangement.',
+      'Do not assume this notice creates an automatic refund, compensation, exit or recovery process for an existing investment.'
+    ],
+    limits: 'SEBI announcement date: 21 December 2026 (Press Release 84/2026). Independent check: 24 December 2026. No separate commencement date is stated; this is a public cautionary notice, not a new product-effective-date rule. The notice addresses certain platforms offering fractional real-estate exposure through shares, units or digital tokens and states that those described arrangements are not regulated by SEBI and do not fall under the SEBI REIT Regulations. It must not be generalised into a blanket ban or a claim that every real-estate co-ownership arrangement is unlawful. Registered REITs and SM-REITs are distinct regulated vehicles; verify the exact trust and offer, not just the platform name. The notice does not promise refund, compensation, liquidity, exit or a particular investment outcome. No ranking formula or product score is changed.'
+  },
+
+{
   "slug": "canara-bank-sms-alert-thresholds-january-2027",
   "title": "Canara Bank sets different SMS-alert thresholds for credits and debits from 1 January",
   "summary": "From 1 January 2027, Canara Bank says instant SMS alerts for electronic banking transactions will be sent only for credits above ₹500 and debits above ₹200. Email notifications for all digital transactions continue where an email ID is registered and updated.",
