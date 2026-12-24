@@ -3751,15 +3751,16 @@ export const researchWatch: WatchItem[] = [
     title: 'RBI proposes a stronger complaint-handling framework for banks and NBFCs',
     summary: 'RBI’s 11 December consultation proposes a more consistent complaint lifecycle, from lodging and tracking through resolution and closure, with stronger governance, disclosures and support for vulnerable customers. Public feedback is open until 1 January 2027. These are draft amendments, not new operative complaint deadlines or compensation rights.',
     category: 'Banking',
-    checkedAt: '2026-12-14',
+    checkedAt: '2026-12-24',
     publishedAt: '2026-12-14',
+    updateNote: 'Rechecked 24 December 2026: added clause-level examples from the entity-specific draft texts; the consultation remains open and no draft is in force.',
     announcementDate: '2026-12-11',
     eventDate: '2027-01-01',
     dateLabel: 'Public feedback deadline for draft directions',
     statusLabel: 'Implementation date unconfirmed',
     source: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187',
     sourceLabel: 'RBI Press Release 2026-2027/1709: Draft Amendment Directions on Internal Grievance Redress Mechanism',
-    sourceLocation: 'RBI press release dated 11 December 2026, paragraphs 1–4: complaint lifecycle, proposed focus areas, eight entity-specific draft directions and 1 January 2027 public-feedback deadline.',
+    sourceLocation: 'RBI press release dated 11 December 2026, paragraphs 1–4, plus the linked entity-specific draft texts. The commercial-bank draft (RBI draft page Id=5256) proposes a 30-day fallback only where no category-specific RBI/NPCI/card-network timeline exists; central complaint registration and tracking; prompt acknowledgement; accessible complaint channels; and monthly Grievance Redress Day. Its commencement date remains the placeholder [date]. Other entity categories have separate draft texts and must be checked independently.',
     additionalSources: [
       { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256', label: 'RBI draft: Commercial Banks – Responsible Business Conduct Seventh Amendment Directions, 2026' },
       { url: 'https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5257', label: 'RBI draft: Small Finance Banks – Responsible Business Conduct Seventh Amendment Directions, 2026' },
@@ -3776,15 +3777,22 @@ export const researchWatch: WatchItem[] = [
       'RBI identifies governance and accountability, ease of lodging and tracking complaints, quality and timeliness of resolution, transparency through disclosures, preventive grievance redress and assistance to vulnerable customers as the proposed focus areas.',
       'The release lists eight separate draft amendment directions: Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, Rural Co-operative Banks and NBFCs.',
       'The public feedback deadline is 1 January 2027. RBI provides the Connect 2 Regulate route and the email address prd1.cepd@rbi.org.in, with the full name of the relevant draft in the subject line.',
-      'The release does not establish a new fixed customer complaint-resolution deadline, automatic escalation entitlement, compensation amount, refund guarantee or a change to the operative RBI Integrated Ombudsman Scheme. These drafts must not be described as already effective.'
+      'The commercial-bank draft defines an “applicable timeline” by first referring to any specific RBI, NPCI, card-network or other applicable regulatory timeline; only where no such specific timeline exists does it propose a 30-day period from the bank’s receipt of the complaint. This is draft wording for the commercial-bank category, not a new 30-day rule currently in force or a universal deadline for every regulated entity.',
+      'The commercial-bank draft proposes a centralised complaint-management system, prompt registration and a unique reference number. It proposes immediate automated acknowledgement for digital complaints, acknowledgement at receipt for in-person and telephone complaints, and acknowledgement by the next working day for post, courier and other non-digital complaints.',
+      'The same commercial-bank draft proposes that complaints should not be misclassified as enquiries, suggestions, feedback or service requests; customers should be able to track status using the unique reference number; and unresolved complaints beyond the applicable timeline should receive periodic updates at intervals not exceeding 15 days.',
+      'The commercial-bank draft also proposes multiple accessible complaint channels, assisted lodging for vulnerable customers, complaint information in English, Hindi and the local language at physical contact points, a prominent “Complaints” section and “Lodge a Complaint” facility on the bank website, plus at least one fixed Grievance Redress Day each month at banks with physical branches.',
+      'The commercial-bank draft leaves its commencement date as “[date]”. The RBI press release separately lists seven other entity-specific drafts; their exact clauses and any later finalisation must be checked against the matching document.',
+      'The release does not establish a new operative customer complaint-resolution deadline, automatic escalation entitlement, compensation amount, refund guarantee or a change to the operative RBI Integrated Ombudsman Scheme. These drafts must not be described as already effective.'
     ],
     actions: [
       'If you have an unresolved complaint now, continue to use the regulated entity’s currently published grievance process and the applicable RBI Ombudsman framework; do not wait for these draft amendments.',
       'Keep the complaint reference, submission date, supporting documents and the entity’s written response so you can track the case under the current process.',
       'If you are reviewing the proposal, open the draft for the correct regulated-entity category. Do not assume that the commercial-bank wording or any other single draft applies verbatim to every entity.',
+      'For the commercial-bank draft, note that the proposed 30-day fallback would apply only where no more specific RBI, NPCI, card-network or other regulatory timeline exists. Continue using the currently applicable timeline for your complaint today.',
+      'If you submit feedback, identify the correct entity-specific draft and distinguish proposed wording from current rights. The commercial-bank draft’s proposed acknowledgement, tracking, accessibility and escalation features can be commented on separately; they are not yet enforceable customer entitlements.',
       'Affected stakeholders may submit feedback by 1 January 2027 using RBI’s Connect 2 Regulate route or the email channel and subject format specified in the official release.'
     ],
-    limits: 'Announcement date: 11 December 2026. Independent check: 14 December 2026. Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
+    limits: 'Announcement date: 11 December 2026. Independent recheck: 24 December 2026 (the article was first published on 14 December 2026). Public feedback deadline: 1 January 2027. This is a consultation package comprising eight entity-specific drafts. The summary reports RBI’s stated objectives and scope; detailed clauses and applicability must be checked in the draft matching the regulated entity. No commencement date is asserted. The release does not create new operative complaint deadlines, compensation rights, refund eligibility, automatic escalation or a guarantee of a particular complaint outcome. Existing applicable complaint procedures and RBI schemes remain relevant unless and until final amendments are issued and become effective.'
   },
 {
   "slug": "canara-bank-sms-alert-thresholds-january-2027",

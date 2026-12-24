@@ -20,3 +20,17 @@
 - **Primary sources:** https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795441481174.pdf ; https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797420314167.pdf
 - **Checked:** 23 December 2026.
 - **Publication evidence:** Pending PR checks, merge and production verification.
+
+
+## 2026-12-24 — RBI internal grievance-redress draft: clause-level clarification
+
+- **Change:** Rechecked the existing 14 December article against RBI Press Release 2026-2027/1709 and the linked entity-specific draft texts on 24 December. Added practical, explicitly proposed examples from the Commercial Banks Seventh Amendment draft: applicable-timeline hierarchy and 30-day fallback only where no specific RBI/NPCI/card-network or other regulatory timeline exists; complaint registration/reference and acknowledgement proposals; tracking and non-misclassification; periodic updates; accessibility and language provisions; website complaint facility; and monthly Grievance Redress Day.
+- **Scope:** The 30-day fallback and detailed examples are labelled as wording in the commercial-bank draft, not current rules and not a universal deadline for all entity categories. The other seven entity-specific drafts remain separately linked. The commercial-bank draft still shows a commencement placeholder “[date]”; no effective date, enforceable new customer right, compensation, refund, or automatic escalation entitlement is inferred. Existing complaint routes remain applicable until final directions take effect.
+- **Primary sources:** https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5256 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5257 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5258 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5259 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5260 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5261 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5262 ; https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5263
+- **Dates:** RBI announcement 11 December 2026; first publication 14 December 2026; independent recheck 24 December 2026; public-feedback deadline 1 January 2027; implementation date unconfirmed.
+- **Exact base main SHA:** 8506d727571e3474d4ab9cf0e915880c7b59c763.
+- **Rollback reference:** backup/pre-rbi-grievance-refresh-20261224 (created at the exact base SHA above).
+- **Feature branch:** research-watch/rbi-grievance-detail-refresh-20261224.
+- **Changed files:** app/data/research-watch.ts and this release note.
+- **Publication evidence:** Pending exact-head tests, TypeScript, generated search-index/sitemap and production build; PR review/merge; Vercel production READY; and public article, bulletin and source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No card/fund ranking formula, payment, authentication, customer/financial-record, infrastructure, secret, paid-resource or automation-schedule changes. Daily 10 AM research report preserved.
