@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation'
 import { BarChart3, Building2, ExternalLink, FileText, Gauge, Landmark, Radio, Scale, ShieldCheck, TriangleAlert, Users, WalletCards } from 'lucide-react'
 import SiteFrame from '../../components/SiteFrame'
+import { pageMetadata } from '../../seo/site'
 import { calculateIpoDataScore } from '../../data/ipo-engine'
 import { getPublicIpo, publicIpos } from '../../data/ipo-public'
 import styles from '../../core-v4.module.css'
@@ -13,7 +14,7 @@ export function generateStaticParams() { return publicIpos.map((ipo) => ({ slug:
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const ipo = getPublicIpo(slug)
-  return ipo ? { title: `${ipo.companyName} IPO — Details, Dates, Subscription & Research`, description: `Source-backed IPO market and research page for ${ipo.companyName}.`, alternates: { canonical: `/ipo/${ipo.slug}` } } : {}
+  return ipo ? pageMetadata({ title: `${ipo.companyName} IPO — Details, Dates, Subscription & Research`, description: `Source-backed IPO market and research page for ${ipo.companyName}.`, path: `/ipo/${ipo.slug}` }) : {}
 }
 
 const defined = (value: unknown) => value !== undefined && value !== null && value !== ''

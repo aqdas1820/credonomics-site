@@ -1,17 +1,16 @@
 import type { Metadata } from 'next'
 import { ArrowUpRight, CalendarDays, FileText, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import { reports } from '../data/reports'
 import styles from './reports.module.css'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Research Reports',
   description:
     'Public CredoNomics research publications with issue dates, data cut-offs, methodology context and downloadable source documents.',
-  alternates: {
-    canonical: '/reports',
-  },
-}
+  path: '/reports',
+})
 
 export default function ReportsPage() {
   return (

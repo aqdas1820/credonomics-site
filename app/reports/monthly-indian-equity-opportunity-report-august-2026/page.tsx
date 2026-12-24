@@ -10,22 +10,16 @@ import {
   ShieldAlert,
 } from 'lucide-react'
 import SiteFrame from '../../components/SiteFrame'
+import { pageMetadata } from '../../seo/site'
 import { monthlyIndianEquityAug2026 as report } from '../../data/reports'
 import styles from '../reports.module.css'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: `${report.title} - ${report.edition}`,
   description: report.description,
-  alternates: {
-    canonical: `/reports/${report.slug}`,
-  },
-  openGraph: {
-    title: `${report.title} - ${report.edition}`,
-    description: report.description,
-    type: 'article',
-    url: `/reports/${report.slug}`,
-  },
-}
+  path: `/reports/${report.slug}`,
+  type: 'article',
+})
 
 export default function August2026EquityReportPage() {
   const structuredData = {

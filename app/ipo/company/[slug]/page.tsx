@@ -10,6 +10,7 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import SiteFrame from '../../../components/SiteFrame'
+import { pageMetadata } from '../../../seo/site'
 import ipoData from '../../../../public/data/ipo-intelligence/index.json'
 import styles from './ipo-company.module.css'
 
@@ -87,15 +88,13 @@ export async function generateMetadata({
     }
   }
 
-  return {
+  return pageMetadata({
     title: `${issue.company} IPO`,
     description:
       `${issue.company} IPO dates, price band, lot size, subscription, ` +
       'prospectus links, financial snapshot and listing information.',
-    alternates: {
-      canonical: `/ipo/company/${issue.slug}`,
-    },
-  }
+    path: `/ipo/company/${issue.slug}`,
+  })
 }
 
 export default async function IPOCompanyPage({

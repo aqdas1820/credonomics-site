@@ -1,13 +1,14 @@
 import Link from 'next/link'
 import { ExternalLink, FileWarning, Scale, ShieldCheck, Mail, HeartHandshake, CreditCard, BookOpen } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import styles from '../core-v4.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Terms of Use',
   description: 'Terms for free educational resources, voluntary support, payment issues and use of CredoNomics Investment Solutions.',
-  alternates: { canonical: '/terms' },
-}
+  path: '/terms',
+})
 
 export default function TermsPage() {
   return (

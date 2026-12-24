@@ -1,13 +1,14 @@
 import Link from 'next/link'
 import { Database, EyeOff, Mail, ShieldCheck, LockKeyhole, Cookie, UserRoundCheck, Network } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import styles from '../core-v4.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Privacy Policy',
   description: 'How CredoNomics Investment Solutions handles website, account, contact and payment-related information.',
-  alternates: { canonical: '/privacy' },
-}
+  path: '/privacy',
+})
 
 export default function PrivacyPage() {
   return (

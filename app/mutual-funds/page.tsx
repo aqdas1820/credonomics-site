@@ -8,23 +8,19 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import ResearchWatchBrief from '../components/ResearchWatchBrief'
 import styles from './mutual-funds.module.css'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Mutual Fund Intelligence',
   description:
     'Explore CredoNomics mutual-fund portfolio intelligence, scheme holdings, monthly portfolio changes, methodology and source-aware research workflows.',
-  alternates: {
-    canonical: '/mutual-funds',
-  },
-  openGraph: {
-    title: 'CredoNomics Mutual Fund Intelligence',
-    description:
-      'Portfolio disclosures, scheme-level research and transparent mutual-fund intelligence for Indian investors.',
-    url: '/mutual-funds',
-  },
-}
+  path: '/mutual-funds',
+  openGraphTitle: 'CredoNomics Mutual Fund Intelligence',
+  openGraphDescription:
+    'Portfolio disclosures, scheme-level research and transparent mutual-fund intelligence for Indian investors.',
+})
 
 const capabilities = [
   {

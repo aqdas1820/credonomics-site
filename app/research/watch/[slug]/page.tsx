@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import { pageMetadata } from '../../../seo/site'
 import SiteFrame from '../../../components/SiteFrame'
 import { researchWatch, watchStatus } from '../../../data/research-watch'
 import styles from '../../../core-v4.module.css'
@@ -8,7 +9,7 @@ export function generateStaticParams() { return researchWatch.map(item => ({ slu
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params
   const item = researchWatch.find(row => row.slug === slug)
-  return item ? { title: item.title, description: item.summary, alternates: { canonical: `/research/watch/${item.slug}` } } : {}
+  return item ? pageMetadata({ title: item.title, description: item.summary, path: `/research/watch/${item.slug}`, type: 'article' }) : {}
 }
 export default async function WatchArticle({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params

@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { pageMetadata } from '../../seo/site'
 import { ArrowRight, Building2, ExternalLink, Layers3, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../../components/SiteFrame'
 import ResearchWatchBrief from '../../components/ResearchWatchBrief'
@@ -32,27 +33,24 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   if (isCardCategorySlug(slug)) {
     const category = cardCategoryMap[slug]
-    return {
+    return pageMetadata({
       title: category.seoTitle,
       description: category.seoDescription,
-      alternates: { canonical: `/cards/${category.slug}` },
-    }
+      path: `/cards/${category.slug}`,
+    })
   }
 
   const card = getRealCard(slug)
   if (!card) return {}
 
-  return {
+  return pageMetadata({
     title: `${card.name} — Fees, Rewards & Verified Terms`,
     description: `CredoNomics source-backed research record for ${card.name} from ${card.issuer}, including annual fee, fee waiver, category benefits and official issuer source.`,
-    alternates: { canonical: `/cards/${card.id}` },
-    openGraph: {
-      title: `${card.name} | CredoNomics`,
-      description: `Verified card research for ${card.name} from ${card.issuer}.`,
-      url: `https://www.credonomics.in/cards/${card.id}`,
-      type: 'article',
-    },
-  }
+    path: `/cards/${card.id}`,
+    type: 'article',
+    openGraphTitle: `${card.name} | CredoNomics`,
+    openGraphDescription: `Verified card research for ${card.name} from ${card.issuer}.`,
+  })
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

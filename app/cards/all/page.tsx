@@ -1,15 +1,16 @@
 import { ChevronRight, ShieldCheck } from 'lucide-react'
+import { pageMetadata } from '../../seo/site'
 import SiteFrame from '../../components/SiteFrame'
 import { categoriesForCard, categoryLabel } from '../../data/card-intelligence'
 import { verifiedRealCards } from '../../data/verified-real-cards'
 import CardDirectory from './CardDirectory'
 import styles from './review-page.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Compare Credit Cards in India | CredoNomics Card Reviews',
   description: 'Browse source-linked Indian credit card research with clear annual fees, reward terms, lounge access and direct issuer source links.',
-  alternates: { canonical: '/cards/all' },
-}
+  path: '/cards/all',
+})
 
 export default function AllCardsPage() {
   const cards = verifiedRealCards

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { pageMetadata } from '../seo/site'
 import Link from 'next/link'
 import { ArrowRight, BarChart3, Database, Search } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
@@ -7,11 +8,11 @@ import MarketOverview from './MarketOverview'
 import MarketPulse from './MarketPulse'
 import ResearchWatchBrief from '../components/ResearchWatchBrief'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Indian Markets & Stock Search',
   description: 'Search the verified CredoNomics Indian equity security master and open source-aware stock market pages.',
-  alternates: { canonical: '/markets' },
-}
+  path: '/markets',
+})
 
 const popular = [
   ['RELIANCE', 'Reliance Industries', '/stocks/nse/RELIANCE'],
