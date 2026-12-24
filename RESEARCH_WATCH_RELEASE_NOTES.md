@@ -34,3 +34,29 @@
 - **Changed files:** app/data/research-watch.ts and this release note.
 - **Publication evidence:** Pending exact-head tests, TypeScript, generated search-index/sitemap and production build; PR review/merge; Vercel production READY; and public article, bulletin and source-link verification. This preparation record is not proof of live publication.
 - **Safeguards:** No card/fund ranking formula, payment, authentication, customer/financial-record, infrastructure, secret, paid-resource or automation-schedule changes. Daily 10 AM research report preserved.
+
+
+## 2026-12-24 — RBI internal grievance-redress draft clarification: published
+
+- **Change:** PR #280 merged the 24 December recheck and clause-level clarification of the existing 14 December RBI consultation article.
+- **Merge commit:** b6b62f44173b6a50266eb15b2cec656f52a7b6ab.
+- **Production deployment:** Vercel deployment dpl_3S71RjUdA4osvf3ZRdCWHid5vBDW; state READY; deployed commit b6b62f44173b6a50266eb15b2cec656f52a7b6ab; production aliases www.credonomics.in and credonomics.in.
+- **Live pages checked:** https://www.credonomics.in/research/watch/rbi-internal-grievance-redress-draft-december-2026 ; https://www.credonomics.in/research/watch ; https://www.credonomics.in/updates/2026-12 .
+- **Primary-source links checked:** RBI Press Release 2026-2027/1709 and all eight entity-specific draft pages (IDs 5256–5263) opened on 24 December. The commercial-bank draft retains its [date] commencement placeholder; no new operative right or universal 30-day deadline is claimed.
+- **Checks on exact PR head 724b61898cb8f6d15f4e36239e775aa77a7073f4:** 29/29 unit-test files passed; 177/177 tests passed; `tsc --noEmit --pretty false` passed; IPO dashboard generator produced 41 records; search-index generator produced 189 entries; Next.js production build completed; Vercel deployment READY.
+- **Base main SHA:** 8506d727571e3474d4ab9cf0e915880c7b59c763.
+- **Rollback reference:** backup/pre-rbi-grievance-refresh-20261224.
+- **Changed files:** app/data/research-watch.ts and this release note. No ranking formula, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed.
+
+## 2026-12-24 — SEBI caution on unregulated fractional real-estate platforms
+
+- **Change:** Added a new Research Watch item based on SEBI Press Release 84/2026, which cautions the public about certain platforms offering fractional real-estate exposure through shares, units or digital tokens.
+- **Consumer scope:** Distinguishes the platforms described by SEBI as unregulated and outside the SEBI REIT Regulations from SEBI-registered REITs and SM-REITs. Explains that SEBI grievance mechanisms are not available for disputes involving the unregulated arrangements described in the notice. No blanket ban, illegality claim, refund process, compensation or guaranteed exit is inferred.
+- **Primary sources:** https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf ; https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html ; https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42 ; https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48 .
+- **Dates:** SEBI notice date 21 December 2026; independent check 24 December 2026; no separate commencement date stated.
+- **Base main SHA:** b6b62f44173b6a50266eb15b2cec656f52a7b6ab.
+- **Rollback reference:** backup/pre-sebi-fractional-real-estate-20261224.
+- **Feature branch:** research-watch/sebi-fractional-real-estate-caution-20261224.
+- **Changed files:** app/data/research-watch.ts and this release note.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search index/sitemap and production build; PR review/merge; Vercel production READY; and public-page/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No card/fund ranking formula, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
