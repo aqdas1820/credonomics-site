@@ -17,6 +17,7 @@ export const metadata = {
   title: 'Research Desk',
   description:
     'CredoNomics research across equities and valuation, IPOs, mutual funds, banking and cards, supported by transparent methodology and source context.',
+  alternates: { canonical: '/research' },
 }
 
 const researchDomains = [

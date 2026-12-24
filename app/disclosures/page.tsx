@@ -5,6 +5,7 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'Disclosures',
   description: 'Regulatory status, calculator limitations and financial-information disclosures for CredoNomics.',
+  alternates: { canonical: '/disclosures' },
 }
 
 export default function DisclosuresPage() {

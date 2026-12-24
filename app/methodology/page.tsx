@@ -6,6 +6,7 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'Methodology',
   description: 'How CredoNomics sources, normalizes, calculates and stress-tests financial-product research.',
+  alternates: { canonical: '/methodology' },
 }
 
 const steps: Array<[LucideIcon, string, string, string]> = [

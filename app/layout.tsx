@@ -37,7 +37,6 @@ const credonomicsBaseMetadata: Metadata = {
     'credit card rewards India',
     'valuation research India',
   ],
-  alternates: { canonical: '/' },
   icons: {
     icon: [
       { url: '/favicon.ico' },
@@ -50,7 +49,6 @@ const credonomicsBaseMetadata: Metadata = {
     title: 'CredoNomics Investment Solutions',
     description:
       'Financial research, IPO intelligence, mutual-fund portfolio analytics and transparent decision tools for India.',
-    url: siteIdentity.canonicalUrl,
     siteName: siteIdentity.alternateName,
     locale: 'en_IN',
     type: 'website',
