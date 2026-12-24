@@ -34,3 +34,60 @@
 - **Changed files:** app/data/research-watch.ts and this release note.
 - **Publication evidence:** Pending exact-head tests, TypeScript, generated search-index/sitemap and production build; PR review/merge; Vercel production READY; and public article, bulletin and source-link verification. This preparation record is not proof of live publication.
 - **Safeguards:** No card/fund ranking formula, payment, authentication, customer/financial-record, infrastructure, secret, paid-resource or automation-schedule changes. Daily 10 AM research report preserved.
+
+
+## 2026-12-24 — RBI internal grievance-redress draft clarification: published
+
+- **Change:** PR #280 merged the 24 December recheck and clause-level clarification of the existing 14 December RBI consultation article.
+- **Merge commit:** b6b62f44173b6a50266eb15b2cec656f52a7b6ab.
+- **Production deployment:** Vercel deployment dpl_3S71RjUdA4osvf3ZRdCWHid5vBDW; state READY; deployed commit b6b62f44173b6a50266eb15b2cec656f52a7b6ab; production aliases www.credonomics.in and credonomics.in.
+- **Live pages checked:** https://www.credonomics.in/research/watch/rbi-internal-grievance-redress-draft-december-2026 ; https://www.credonomics.in/research/watch ; https://www.credonomics.in/updates/2026-12 .
+- **Primary-source links checked:** RBI Press Release 2026-2027/1709 and all eight entity-specific draft pages (IDs 5256–5263) opened on 24 December. The commercial-bank draft retains its [date] commencement placeholder; no new operative right or universal 30-day deadline is claimed.
+- **Checks on exact PR head 724b61898cb8f6d15f4e36239e775aa77a7073f4:** 29/29 unit-test files passed; 177/177 tests passed; `tsc --noEmit --pretty false` passed; IPO dashboard generator produced 41 records; search-index generator produced 189 entries; Next.js production build completed; Vercel deployment READY.
+- **Base main SHA:** 8506d727571e3474d4ab9cf0e915880c7b59c763.
+- **Rollback reference:** backup/pre-rbi-grievance-refresh-20261224.
+- **Changed files:** app/data/research-watch.ts and this release note. No ranking formula, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed.
+
+## 2026-12-24 — SEBI caution on unregulated fractional real-estate platforms
+
+- **Change:** Added a new Research Watch item based on SEBI Press Release 84/2026, which cautions the public about certain platforms offering fractional real-estate exposure through shares, units or digital tokens.
+- **Consumer scope:** Distinguishes the platforms described by SEBI as unregulated and outside the SEBI REIT Regulations from SEBI-registered REITs and SM-REITs. Explains that SEBI grievance mechanisms are not available for disputes involving the unregulated arrangements described in the notice. No blanket ban, illegality claim, refund process, compensation or guaranteed exit is inferred.
+- **Primary sources:** https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797848868907.pdf ; https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html ; https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=42 ; https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=48 .
+- **Source-register qualification:** The REIT register page displays an “as on date Dec 23, 2026” note; the SM-REIT register page displays an “as on date Apr 01, 2025” note while also showing a registration entry with validity from 12 October 2026. The article flags this inconsistency and does not present the SM-REIT page as a definitive current snapshot.
+- **Dates:** SEBI notice date 21 December 2026; independent check 24 December 2026; no separate commencement date stated.
+- **Base main SHA:** b6b62f44173b6a50266eb15b2cec656f52a7b6ab.
+- **Rollback reference:** backup/pre-sebi-fractional-real-estate-20261224.
+- **Feature branch:** research-watch/sebi-fractional-real-estate-caution-20261224.
+- **Changed files:** app/data/research-watch.ts and this release note.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search index/sitemap and production build; PR review/merge; Vercel production READY; and public-page/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No card/fund ranking formula, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
+
+
+## 2026-12-24 — Full issuer/regulator recheck of the 24 October batch and new SEBI SME IPO approval
+
+### Rechecked 24 October items
+
+- **IDFC FIRST / IndiGo:** Current IDFC FIRST pages and the 13 September bank communication were re-opened. The 13 September notice confirms zero forex markup across variants and says international rewards continue as applicable per card. Select and Millennia currently list 10X on Dining, Travel, International and birthday spends, subject to their own exclusions, validity and credit-limit caps. Select still has a stale ₹20,000 image label; its 18 June cardholder PDF resolves the detailed rule. Wealth’s current fee section now says zero forex and no longer displays the earlier 1.5% + GST line, but its 10X headline conflicts with detailed birthday-only terms for international spends; non-birthday Wealth 10X remains HOLD. IndiGo’s current page confirms 1 BluChip per ₹100 international spend, the billing-cycle cap, cash/EMI exclusions and the minimum-payment condition for crediting points. No fixed BluChip INR value or ranking change.
+- **Amex:** The 15 November MITC remains the current accessible issuer document and the Consumer Experience Updates page is now accessible. No later issuer revision was found. The credit-balance FAQ could not be retrieved on 24 December; the previously noted ₹50,000 documentation detail is HOLD. No refund eligibility or processing timeline is inferred, and no blanket reward devaluation is claimed.
+- **HDFC Notice 1370:** Direct notice and the 9 November Balanced Advantage KIM rechecked. The 6 November 3 pm exit deadline is closed and the 9 November change date remains. No extension or superseding notice was located; pledge, freeze and Children’s Fund lock-in exceptions remain.
+- **HDFC Notice 1378:** Direct notice rechecked. The change remains upcoming for 30 December; the optional exit window runs through 3 pm on 29 December only for eligible existing holders whose valid applications were received by 3 pm on 18 November. Pledge, lock-in and scheme-specific exceptions remain.
+- **Tata Neu HDFC:** Tata Neu’s current official page confirms manual claims for statements generated on/after 25 November, automatic transfer for earlier statements, the 12-month claim window and up-to-seven-working-day credit timing. The HDFC claim PDF dated 21 October could not be retrieved on 24 December; its 100-NeuCoin minimum, three-successful-claims-per-day limit and detailed blocked/closed-card/reissue rules are not independently reconfirmed in this check and are qualified in the article. Follow the live app display.
+- **SBM ZET:** The current official KFS PDF on sbm.bank.in explicitly dates the 5% late-payment fee (₹50 minimum/₹1,000 maximum) and ₹499 + GST cancellation fee for cancellation within two years of activation to 23 October 2026. The separate legacy MITC path remains a different document with a conflicting older fee; no issuer version/replacement notice was located. No retrospective or account-specific charge and no refund are inferred.
+
+### Other primary-source checks and HOLD decisions
+
+- **NPCI OC 240/2026–27:** Already covered by the existing Research Watch article. The official circular changes URCS workflow names, reason-code descriptions and evidence mappings; it does not create a customer-facing refund deadline or new complaint channel. OC 241 remains a separate P2M routing circular effective 23 December, with existing RBI TATs and compensation unchanged.
+- **NPCI OC 239/2026–27:** Official circular dated 14 October concerns the process for resolving MCC-misclassification disputes for domestic UPI transactions where interchange applies, excluding RuPay Credit Card on UPI. It is a participant/merchant-interchange process, not a verified new customer-facing entitlement; HOLD.
+- **RBI December circular index:** The 22 December CIC/NBFC/ARC items reviewed are governance or institution-level directions, not a new immediate consumer action. No article added.
+- **SEBI PR 85/2026:** New Board approval dated 22 December for SME IPO framework amendments. The ₹1 lakh minimum application value (four ₹25,000 lots), retail minimum-lot allotment subject to availability, 500-allottee threshold and related changes are marked upcoming only. The press release says Gazette notification is pending, a 90-day transition begins after notification, and one-share trading lot/market-making changes require separate circulars. No current IPO formula or ranking changed.
+- **SEBI PR 84/2026:** The new fractional-real-estate platform caution remains in this branch. The official SM-REIT register page has an “as on date Apr 01, 2025” header while showing an entry with validity beginning 12 October 2026; the article explicitly flags that snapshot-date inconsistency and does not present the register as a definitive current list.
+
+### Automation and release safeguards
+
+- Research Watch task 6adc4a968f4881919162894e39d400bc was found paused; run_now did not execute because the task is paused. No schedule or enabled state was changed. Fresh official-source searches and current repository/public-page checks were completed independently.
+- Daily 10 AM research report preserved.
+- Base main SHA: b6b62f44173b6a50266eb15b2cec656f52a7b6ab.
+- Rollback reference: backup/pre-sebi-fractional-real-estate-20261224.
+- Feature branch: research-watch/sebi-fractional-real-estate-caution-20261224.
+- **Publication evidence:** PR #282 remains open. Exact latest-head tests, TypeScript, generated search index/sitemap, production build, merge, production READY and public-page/source-link checks are still pending. This preparation record is not proof of live publication.
+- No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. No external messages or comments sent.
