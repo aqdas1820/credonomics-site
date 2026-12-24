@@ -5,6 +5,7 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'About',
   description: 'About CredoNomics Investment Solutions and its financial research and decision-tool mission.',
+  alternates: { canonical: '/about' },
 }
 
 export default function AboutPage() {

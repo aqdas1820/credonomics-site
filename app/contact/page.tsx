@@ -6,6 +6,7 @@ import styles from '../core-v4.module.css'
 export const metadata = {
   title: 'Contact',
   description: 'Official CredoNomics contact channels.',
+  alternates: { canonical: '/contact' },
 }
 
 export default function ContactPage() {
