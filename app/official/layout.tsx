@@ -2,20 +2,14 @@ import type { Metadata } from 'next'
 import {
   OFFICIAL_PAGE_DESCRIPTION,
   OFFICIAL_PAGE_TITLE,
+  pageMetadata,
 } from '../seo/site'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: OFFICIAL_PAGE_TITLE,
   description: OFFICIAL_PAGE_DESCRIPTION,
-  alternates: {
-    canonical: '/official',
-  },
-  openGraph: {
-    title: OFFICIAL_PAGE_TITLE,
-    description: OFFICIAL_PAGE_DESCRIPTION,
-    url: '/official',
-  },
-}
+  path: '/official',
+})
 
 export default function OfficialLayout({
   children,

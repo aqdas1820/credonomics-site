@@ -1,3 +1,4 @@
+import { pageMetadata } from '../seo/site'
 import { ArrowRight, BarChart3, Database, Gauge, GitCompareArrows, Layers3, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
 import ResearchWatchBrief from '../components/ResearchWatchBrief'
@@ -10,12 +11,12 @@ import local from './cards.module.css'
 import CardDiscovery from './components/CardDiscovery'
 import CardArtwork from './components/CardArtwork'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Compare Indian Credit Cards',
   description:
     'Compare real Indian credit cards by cashback, fuel, travel, shopping, UPI, utilities, dining, forex and other categories using transparent annual-value calculations.',
-  alternates: { canonical: '/cards' },
-}
+  path: '/cards',
+})
 
 const featuredCardIds = ['cashback-sbi', 'axis-ace', 'hsbc-live-plus', 'millennia-hdfc', 'flipkart-sbi', 'indigo-axis']
 

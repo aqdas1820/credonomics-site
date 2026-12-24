@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import { pageMetadata } from '../../../seo/site'
 import { CalendarCheck, CheckCircle2, Clock3, Mail, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../../../components/SiteFrame'
 import { getResearchArticle, researchArticles } from '../../../data/research-articles'
@@ -14,19 +15,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const article = getResearchArticle(slug)
   if (!article) return {}
 
-  return {
+  return pageMetadata({
     title: article.title,
     description: article.description,
-    alternates: { canonical: `/research/articles/${article.slug}` },
-    openGraph: {
-      type: 'article',
-      title: article.title,
-      description: article.description,
-      publishedTime: article.published,
-      modifiedTime: article.reviewed,
-      url: `https://www.credonomics.in/research/articles/${article.slug}`,
-    },
-  }
+    path: `/research/articles/${article.slug}`,
+    type: 'article',
+    publishedTime: article.published,
+    modifiedTime: article.reviewed,
+  })
 }
 
 export default async function ResearchArticlePage({ params }: { params: Promise<{ slug: string }> }) {

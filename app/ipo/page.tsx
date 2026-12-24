@@ -1,24 +1,20 @@
 import type { Metadata } from 'next'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import IPODashboardClient from './IPODashboardClient'
 import { getPublicIpos } from '../data/ipo-public'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'IPO Intelligence Dashboard',
   description:
     'Track current and upcoming Indian IPOs, Mainboard and SME issues, price bands, important dates and CredoNomics primary-market research.',
-  alternates: {
-    canonical: '/ipo',
-  },
-  openGraph: {
-    title: 'CredoNomics IPO Intelligence Dashboard',
-    description:
-      'Current IPOs, upcoming issues, Mainboard and SME research, calendars and primary-market intelligence.',
-    url: '/ipo',
-  },
-}
+  path: '/ipo',
+  openGraphTitle: 'CredoNomics IPO Intelligence Dashboard',
+  openGraphDescription:
+    'Current IPOs, upcoming issues, Mainboard and SME research, calendars and primary-market intelligence.',
+})
 
 export default async function IPOPage({ searchParams: searchParamsPromise }: { searchParams?: Promise<{ view?: string }> }) {
   const searchParams = await searchParamsPromise;

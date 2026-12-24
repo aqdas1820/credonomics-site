@@ -1,14 +1,15 @@
 import { ArrowLeftRight, ArrowUpRight, Calculator, Coins, CreditCard, Database, Landmark, Search } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import { publicTools } from '../data/tool-registry'
 import { quickCalculators } from '../data/quick-calculators'
 import styles from '../core-v4.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Financial Research & Decision Tools',
   description: 'Choose a research workspace, compare source-linked cards or model a financial rule with a focused CredoNomics calculator.',
-  alternates: { canonical: '/tools' },
-}
+  path: '/tools',
+})
 
 const groups = [
   { id: 'research-workspaces', title: 'Research workspaces', description: 'Open the full research application when you need holdings or issue-level analysis.', items: [

@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { pageMetadata } from '../../../seo/site'
 import { ArrowRight, Building2, Database, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../../../components/SiteFrame'
 import CardArtwork from '../../components/CardArtwork'
@@ -17,11 +18,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params
   const issuer = issuerBySlug(slug)
   if (!issuer) return {}
-  return {
+  return pageMetadata({
     title: `${issuer.name} Credit Card Coverage`,
     description: `CredoNomics normalized credit-card records and category coverage for ${issuer.name}.`,
-    alternates: { canonical: `/cards/issuer/${issuer.slug}` },
-  }
+    path: `/cards/issuer/${issuer.slug}`,
+  })
 }
 
 export default async function IssuerPage({ params }: { params: Promise<{ slug: string }> }) {

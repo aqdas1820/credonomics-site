@@ -1,14 +1,15 @@
 import type { Metadata } from 'next'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import SiteDirectory from '../components/SiteDirectory'
 import { siteSections } from '../data/site-navigation'
 import styles from '../core-v4.module.css'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: 'Explore CredoNomics — Platform Directory',
   description: 'Find every CredoNomics workspace: markets, research, IPOs, mutual funds, credit cards, calculators, watchlists and platform information.',
-  alternates: { canonical: '/discover' },
-}
+  path: '/discover',
+})
 
 export default function DiscoverPage() {
   const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'CredoNomics Platform Directory', url: 'https://www.credonomics.in/discover', mainEntity: { '@type': 'ItemList', itemListElement: siteSections.filter(section => section.id !== 'workspace').map((section, index) => ({ '@type': 'ListItem', position: index + 1, name: section.label, url: `https://www.credonomics.in${section.href}` })) } }

@@ -1,15 +1,16 @@
 import { ExternalLink, Globe2, Instagram, Mail, Phone, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
+import { pageMetadata } from '../seo/site'
 import { organizationId, siteIdentity } from '../data/site-identity'
 import styles from '../core-v4.module.css'
 import local from './official.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Official CredoNomics Website & Channels',
   description:
     'Verify the registered business name, sole proprietorship details, contact emails and official CredoNomics channels.',
-  alternates: { canonical: '/official' },
-}
+  path: '/official',
+})
 
 export default function OfficialPage() {
   const schema = {

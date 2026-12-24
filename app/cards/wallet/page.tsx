@@ -1,13 +1,14 @@
 import SiteFrame from '../../components/SiteFrame'
+import { pageMetadata } from '../../seo/site'
 import { verifiedRealCards } from '../../data/verified-real-cards'
 import WalletClient from './WalletClient'
 import styles from '../../core-v4.module.css'
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'My Card Wallet — Compare the Cards You Hold',
   description: 'Save your card names on this device and compare their estimated category value using source-linked issuer terms. No card numbers or signup needed.',
-  alternates: { canonical: '/cards/wallet' },
-}
+  path: '/cards/wallet',
+})
 
 export default function WalletPage() {
   return <SiteFrame>
