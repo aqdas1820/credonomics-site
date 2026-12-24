@@ -107,7 +107,7 @@ export default function HomePage() {
       </section>
       <LatestReportBanner />
       <HomepageDiscovery />
-      <ResearchWatchBrief />
+      <ResearchWatchBrief limit={8} />
       <MonthlyResearchBrief />
       <section className={styles.hero} data-cm-reveal>
         <div className={styles.heroGrid}>

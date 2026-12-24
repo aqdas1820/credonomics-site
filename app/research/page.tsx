@@ -17,7 +17,6 @@ export const metadata = {
   title: 'Research Desk',
   description:
     'CredoNomics research across equities and valuation, IPOs, mutual funds, banking and cards, supported by transparent methodology and source context.',
-  alternates: { canonical: '/research' },
 }
 
 const researchDomains = [
@@ -93,7 +92,7 @@ export default function ResearchPage() {
         </p>
       </section>
 
-      <ResearchWatchBrief/>
+      <ResearchWatchBrief limit={12}/>
       <section className={`${styles.wrap} ${styles.pageBody}`}>
         <ResearchProvenance
           updated={`Framework reviewed ${RESEARCH_REVIEW_DATE}`}
