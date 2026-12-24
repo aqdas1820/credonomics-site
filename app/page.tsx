@@ -96,6 +96,9 @@ export default function HomePage() {
       <HomeMotionObserver />
       <section className={styles.appHome}>
         <HomeCreativeHero />
+      </section>
+      <FamilyEventPoster />
+      <section className={styles.appHome}>
         <HomeMarketStatus />
         <HomeMarketPulse />
         <nav className={styles.quickActions} aria-label="Quick actions" data-cm-reveal>
@@ -106,7 +109,6 @@ export default function HomePage() {
       <HomepageDiscovery />
       <ResearchWatchBrief />
       <MonthlyResearchBrief />
-      <FamilyEventPoster />
       <section className={styles.hero} data-cm-reveal>
         <div className={styles.heroGrid}>
           <div className={styles.heroCopy}>

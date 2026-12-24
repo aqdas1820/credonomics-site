@@ -4,45 +4,16 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-23T09:51:48.684Z",
-  "recordCount": 4,
-  "nseCount": 4,
+  "generatedAt": "2026-12-24T10:11:27.546Z",
+  "recordCount": 3,
+  "nseCount": 3,
   "bseCount": 0,
-  "activeCount": 4,
+  "activeCount": 3,
   "upcomingCount": 0,
-  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
+  "sourceStatus": "NSE API 3 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
-  {
-    "slug": "eco-fuel-systems-india-ltd-e216cb0",
-    "companyName": "Eco Fuel Systems (India) Limited",
-    "symbol": "ECOFUEL",
-    "marketSegment": "sme",
-    "status": "open",
-    "securityType": "SME",
-    "issue": {
-      "priceBandLow": 102,
-      "priceBandHigh": 108,
-      "openDate": "2026-12-21",
-      "closeDate": "2026-12-23",
-      "exchange": [
-        "NSE"
-      ]
-    },
-    "subscription": {
-      "total": 3.23,
-      "updatedAt": "2026-12-23T09:51:48.684Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ECOFUEL&type=Active"
-    },
-    "sharesOffered": 6002400,
-    "sharesBid": 19372800,
-    "estimatedIssueValueCr": 64.83,
-    "marketSource": "NSE",
-    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=ECOFUEL&type=Active",
-    "fetchedAt": "2026-12-23T09:51:48.684Z"
-  },
   {
     "slug": "krishna-buildspace-ltd-016575a",
     "companyName": "Krishna Buildspace Limited",
@@ -60,17 +31,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.5315873015873016,
-      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "total": 3.5905079365079366,
+      "updatedAt": "2026-12-24T10:11:27.546Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active"
     },
     "sharesOffered": 6930000,
-    "sharesBid": 3683900,
+    "sharesBid": 24882220,
     "estimatedIssueValueCr": 94.25,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active",
-    "fetchedAt": "2026-12-23T09:51:48.684Z"
+    "fetchedAt": "2026-12-24T10:11:27.546Z"
   },
   {
     "slug": "sagar-defence-engineering-ltd-7d59c3c",
@@ -89,17 +60,17 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 0.13099958249305227,
-      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "total": 1.234683730258065,
+      "updatedAt": "2026-12-24T10:11:27.546Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active"
     },
     "sharesOffered": 204458873,
-    "sharesBid": 26784027,
+    "sharesBid": 252442044,
     "estimatedIssueValueCr": 2003.7,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active",
-    "fetchedAt": "2026-12-23T09:51:48.684Z"
+    "fetchedAt": "2026-12-24T10:11:27.546Z"
   },
   {
     "slug": "supreet-chemicals-ltd-6764335",
@@ -118,16 +89,16 @@ export const ipoMarketMaster: IpoMarketRecord[] = [
       ]
     },
     "subscription": {
-      "total": 1.1034246426854213,
-      "updatedAt": "2026-12-23T09:51:48.684Z",
+      "total": 26.540803022733627,
+      "updatedAt": "2026-12-24T10:11:27.546Z",
       "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active"
     },
     "sharesOffered": 20895523,
-    "sharesBid": 23056635,
+    "sharesBid": 554583960,
     "estimatedIssueValueCr": 296.72,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
     "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active",
-    "fetchedAt": "2026-12-23T09:51:48.684Z"
+    "fetchedAt": "2026-12-24T10:11:27.546Z"
   }
 ]
