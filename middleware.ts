@@ -42,10 +42,16 @@ export async function middleware(request: NextRequest) {
 
   let response = NextResponse.next({ request })
   const url=process.env.NEXT_PUBLIC_SUPABASE_URL,key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
-  if(url&&key){const client=createServerClient(url,key,{cookies:{getAll:()=>request.cookies.getAll(),setAll:values=>{values.forEach(({name,value})=>request.cookies.set(name,value));response=NextResponse.next({request});values.forEach(({name,value,options})=>response.cookies.set(name,value,options))}}});await client.auth.getUser()}
+  // Only refresh the Supabase session when an auth cookie exists.
+  // Anonymous visitors have no session to refresh, so skip the
+  // network auth call entirely for them.
+  const hasAuthCookie = request.cookies.getAll().some(
+    ({ name }) => name.startsWith('sb-') && name.includes('-auth-token'),
+  )
+  if(url&&key&&hasAuthCookie){const client=createServerClient(url,key,{cookies:{getAll:()=>request.cookies.getAll(),setAll:values=>{values.forEach(({name,value})=>request.cookies.set(name,value));response=NextResponse.next({request});values.forEach(({name,value,options})=>response.cookies.set(name,value,options))}}});await client.auth.getUser()}
   return response
 }
 
 export const config = {
-  matcher: ['/((?!_next/static|_next/image).*)'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|ico|json|pdf|txt|xml|webmanifest|woff|woff2)$).*)'],
 }

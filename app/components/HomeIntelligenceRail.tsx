@@ -80,9 +80,7 @@ export default function HomeIntelligenceRail() {
   useEffect(() => {
     let active = true
 
-    fetch('/api/home-intelligence', {
-      cache: 'no-store',
-    })
+    fetch('/api/home-intelligence')
       .then((response) => {
         if (!response.ok) {
           throw new Error(
