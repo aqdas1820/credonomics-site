@@ -3,8 +3,6 @@ import {
   getIpoDetailIndex,
 } from '../../ipo/lib/ipo-detail-normalizer'
 
-export const dynamic = 'force-dynamic'
-export const revalidate = 0
 
 export async function GET() {
   const issues = getIpoDetailIndex()
@@ -17,7 +15,7 @@ export async function GET() {
     {
       headers: {
         'Cache-Control':
-          'no-store, max-age=0',
+          'public, s-maxage=3600, stale-while-revalidate=86400',
       },
     },
   )

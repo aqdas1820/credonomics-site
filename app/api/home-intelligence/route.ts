@@ -8,8 +8,6 @@ import { getPublicIpos } from '../../data/ipo-public'
 import { readPublicJson } from '../../../src/services/server/public-json'
 
 export const runtime = 'nodejs'
-export const dynamic = 'force-dynamic'
-export const revalidate = 0
 
 type JsonRecord = Record<string, unknown>
 
@@ -526,7 +524,7 @@ export async function GET() {
     {
       headers: {
         'Cache-Control':
-          'no-store, max-age=0',
+          'public, s-maxage=3600, stale-while-revalidate=86400',
       },
     },
   )
