@@ -1,5 +1,6 @@
 import { mergeRootMetadata } from './seo/site'
 import SiteStructuredData from './components/SiteStructuredData'
+import WhatsAppSupport from './components/WhatsAppSupport'
 import './globals.css'
 import './midnight.css'
 import type { Metadata, Viewport } from 'next'
@@ -157,6 +158,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "(function(){try{var t=localStorage.getItem('credonomics-theme');if(t!=='light'&&t!=='dark')t='dark';document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='dark';}})();",
           }}
         />        {children}
+        <WhatsAppSupport />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(entityGraph) }}

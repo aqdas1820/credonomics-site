@@ -117,3 +117,20 @@
   .hintAction,.hintClose{min-height:44px}
   .hintClose{min-width:44px}
 }
+.upiBox{margin:16px 0;padding:16px;border:1px solid rgba(190,223,233,.16);border-radius:14px;text-align:center}
+.upiTitle{margin:0 0 6px;font-weight:700;font-size:14px}
+.upiText{margin:0 0 12px;font-size:11px;line-height:1.55;color:#9dabb9}
+.upiAmounts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.upiAmount{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid rgba(190,223,233,.3);background:transparent;color:inherit;font-weight:700;cursor:pointer}
+.upiAmount:hover,.upiAmount:focus-visible{border-color:#83e8ba;outline:2px solid rgba(131,232,186,.5)}
+.upiSelected{background:#83e8ba;color:#06351a;border-color:#83e8ba}
+.upiCustom{display:flex;flex-direction:column;gap:4px;text-align:left}
+.upiCustomLabel{font-size:10px;color:#9dabb9}
+.upiCustom input{width:110px;min-height:40px;padding:8px 10px;border-radius:10px;border:1px solid rgba(190,223,233,.3);background:transparent;color:inherit}
+.upiCustom input:focus-visible{outline:2px solid rgba(131,232,186,.6)}
+.upiQr{display:block;margin:0 auto 12px;border-radius:12px;background:#fff;padding:8px;max-width:100%;height:auto}
+.upiPay{display:flex;align-items:center;justify-content:center;min-height:47px;padding:11px 9px;border-radius:12px;background:linear-gradient(115deg,#a2f5cc,#83e8ba);color:#06351a;font-weight:700;font-size:13px;text-decoration:none}
+.upiPay:hover{background:#a2f5cc}
+.upiPay:focus-visible{outline:3px solid rgba(131,232,186,.55);outline-offset:2px}
+:global(html[data-theme='light']) .upiText{color:#4a5a68}
+:global(html[data-theme='light']) .upiBox{border-color:rgba(18,33,46,.16)}

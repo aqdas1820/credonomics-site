@@ -10,6 +10,7 @@ import {
   SUPPORT_DISMISS_MS,
   type SupportAmount,
 } from './support-logic'
+import QRCode from 'qrcode'
 import styles from './support-credonomics.module.css'
 import { initiateSupport, supportConfirmation } from './support-payment'
 
@@ -73,6 +74,20 @@ export default function SupportCredonomics() {
     return () => { cancelled = true; clearTimeout(timer) }
   }, [])
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
+  const [upiAmount, setUpiAmount] = useState(100)
+  const [customAmount, setCustomAmount] = useState('')
+  const [qrDataUrl, setQrDataUrl] = useState('')
+  const upiUri = upiAmount > 0
+    ? `upi://pay?pa=credonomicsinvest@okhdfcbank&pn=CredoNomics&am=${upiAmount}&cu=INR&tn=Support%20CredoNomics`
+    : ''
+  useEffect(() => {
+    if (!upiUri) { setQrDataUrl(''); return }
+    let cancelled = false
+    QRCode.toDataURL(upiUri, { width: 440, margin: 2 })
+      .then(url => { if (!cancelled) setQrDataUrl(url) })
+      .catch(() => { if (!cancelled) setQrDataUrl('') })
+    return () => { cancelled = true }
+  }, [upiUri])
 
   const openDialog = useCallback(() => {
     const dialog = dialogRef.current
@@ -233,6 +248,64 @@ export default function SupportCredonomics() {
           <div className={styles.selectionSummary} aria-live="polite" aria-atomic="true">
             <span><Heart size={14} fill="currentColor" aria-hidden="true" /> YOUR SELECTION</span>
             <strong key={amount}>₹{amount}</strong>
+          </div>
+
+
+          <div className={styles.upiBox}>
+            <p className={styles.upiTitle}>Support via UPI</p>
+            <p className={styles.upiText}>
+              A voluntary contribution to support our research. No tax benefit,
+              and no service or return is promised in exchange.
+            </p>
+            <div className={styles.upiAmounts} role="group" aria-label="UPI contribution amount">
+              {[10, 50, 100, 500].map((value) => (
+                <button
+                  type="button"
+                  key={value}
+                  className={`${styles.upiAmount} ${value === upiAmount && !customAmount ? styles.upiSelected : ''}`}
+                  aria-pressed={value === upiAmount && !customAmount}
+                  onClick={() => { setUpiAmount(value); setCustomAmount('') }}
+                >
+                  ₹{value}
+                </button>
+              ))}
+              <label className={styles.upiCustom}>
+                <span className={styles.upiCustomLabel}>Custom amount (₹)</span>
+                <input
+                  type="number"
+                  min="1"
+                  step="1"
+                  inputMode="numeric"
+                  placeholder="Other"
+                  value={customAmount}
+                  aria-label="Custom UPI contribution amount in rupees"
+                  onChange={(event) => {
+                    setCustomAmount(event.target.value)
+                    const parsed = Number(event.target.value)
+                    setUpiAmount(Number.isFinite(parsed) && parsed > 0 ? Math.floor(parsed) : 0)
+                  }}
+                />
+              </label>
+            </div>
+            {upiAmount > 0 && qrDataUrl ? (
+              <>
+                <img
+                  className={styles.upiQr}
+                  src={qrDataUrl}
+                  width="220"
+                  height="220"
+                  alt={`UPI QR code to contribute ₹${upiAmount} to CredoNomics`}
+                />
+                <p className={styles.upiText} aria-live="polite">
+                  Scan with any UPI app to contribute ₹{upiAmount} to credonomicsinvest@okhdfcbank
+                </p>
+                <a className={styles.upiPay} href={upiUri} aria-label={`Pay ₹${upiAmount} with a UPI app`}>
+                  Pay ₹{upiAmount} with UPI app
+                </a>
+              </>
+            ) : (
+              <p className={styles.upiText} role="status">Enter an amount above ₹0 to see the QR code.</p>
+            )}
           </div>
 
           <div className={styles.paymentNotice} role="status">
