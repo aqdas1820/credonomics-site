@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-24'
+export const WATCH_CHECKED_AT = '2026-12-26'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,52 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    "slug": "rbi-recovery-agent-rules-january-2027-borrower-safeguards",
+    "title": "RBI’s new recovery-agent rules from 1 January: what borrowers should know",
+    "summary": "From 1 January 2027, RBI’s final directions set clearer conduct, identification, contact-hour, notice and grievance requirements for covered banks and NBFCs. They also tightly limit when a lender may restrict a financed device as a recovery measure. The rules do not cancel a lawful debt or stop lawful recovery.",
+    "category": "Banking",
+    "checkedAt": "2026-12-26",
+    "publishedAt": "2026-12-26",
+    "announcementDate": "2026-08-06",
+    "eventDate": "2027-01-01",
+    "dateLabel": "New recovery-conduct directions take effect",
+    "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0",
+    "sourceLabel": "RBI (Commercial Banks – Responsible Business Conduct) Fourth Amendment Directions, 2026",
+    "sourceLocation": "Paragraphs 454A–454AB: scope, recovery-agency due diligence and training, public agency list, advance intimation, call records, identity and authorisation, 08:00–19:00 contact window, prohibited harsh methods, grievance mechanism and financed-device restrictions.",
+    "additionalSources": [
+      {
+        "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13672",
+        "label": "RBI (Non-Banking Financial Companies – Responsible Business Conduct) Third Amendment Directions, 2026"
+      },
+      {
+        "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63305",
+        "label": "RBI press release of 6 August 2026 listing the final recovery-agent directions for nine regulated-entity categories"
+      }
+    ],
+    "audience": "Borrowers and guarantors whose loan dues are being recovered by a covered commercial bank or customer-facing NBFC, including cases involving outsourced recovery agencies and repossession of security. The bank direction excludes Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; separate category-specific RBI directions were issued for other regulated-entity classes. The NBFC direction excludes Mortgage Guarantee Companies, Core Investment Companies, NBFC-Account Aggregators, Standalone Primary Dealers, Non-Operating Financial Holding Companies and NBFCs without customer interface.",
+    "facts": [
+      "RBI announced the final amendment directions on 6 August 2026. The commercial-bank and NBFC directions state that they come into effect on 1 January 2027. This guide was independently checked on 26 December 2026, so the new commencement date is still upcoming at this check.",
+      "The covered recovery rules apply to recovery of loan dues from borrowers in default, including taking possession of security. They apply to normal-course collection from borrowers who are not in default only where the relevant clause expressly says so. The directions do not extinguish the loan, waive arrears or remove a lender’s lawful enforcement rights.",
+      "Before an outsourced recovery agency makes its first in-person visit, the bank or NBFC must tell the borrower or guarantor the agency details at least one day in advance. The lender must also publish an up-to-date list of engaged recovery agencies on its website, including identifying details, correspondence address, engagement period and purpose. Changes generally must be reflected within seven calendar days; termination must be updated promptly.",
+      "A recovery agent visiting a borrower must identify themselves with the relevant identity card and carry an authorisation letter and a copy of the lender’s notice. The agent’s documents must include contact details for the agency and the lender’s grievance-redress officer. If the recovery agency changes or its engagement ends, the borrower or guarantor must be notified.",
+      "A bank’s employee or recovery agent may contact or visit the borrower or guarantor only between 08:00 and 19:00. Earlier or later contact is permitted only when the borrower or guarantor has expressly requested or authorised it. A request to avoid a particular time should ordinarily be honoured. The directions also prohibit abusive, threatening, anonymous, excessive or humiliating conduct, including harassment of relatives, friends or co-workers and public disclosure of personal details.",
+      "The lender must document the time and number of recovery calls and preserve records of call content/text for six months, or longer where the matter is sub judice. Recovery staff must discuss the dues only with the borrower or guarantor, act civilly, and provide a proper acknowledgement or receipt when collecting payment.",
+      "A lender may not use a technology-based mechanism to restrict or disable a borrower’s phone, tablet or laptop as a general debt-collection tool. The narrow exception is recovery of a loan used to finance that very device, where the loan agreement expressly and unambiguously permits the mechanism and required notice has been given.",
+      "For that financed-device exception, restrictions cannot begin until the related loan is at least 30 days past due and the borrower has not paid despite notices. Restrictions must be gradual; the full set permitted by the contract can apply only after 60 days past due. Incoming calls, SMS and emergency SOS must remain available, and restrictions must not prevent work or employment activity. Outgoing calls cannot be restricted before 60 days past due.",
+      "After the dues are realised, device restrictions must be reversed expeditiously and no later than one hour. Where a wrongful restriction or delay in reversal is attributable to the lender, compensation is ₹250 per hour until remedied, capped at the amount of the loan disbursed. The lender and its service provider must not access personal data on the device, such as contacts, messages, call logs, photos or location history, for recovery.",
+      "The bank and NBFC directions both require a dedicated recovery-grievance mechanism and a policy that addresses recovery conduct. The directions also require due diligence and IIBF Debt Recovery Agent training certification. The NBFC direction gives already-engaged agents who lack the certificate one year from the effective date to obtain it; this transition should not be assumed to apply identically to every lender category."
+    ],
+    "actions": [
+      "If an outsourced agent proposes an in-person visit, ask the lender to confirm the agency and agent details through the bank’s or NBFC’s official contact channel. From 1 January 2027, the applicable direction requires at least one day’s advance intimation of the agency before its first visit.",
+      "During a visit, check the agent’s identity card, authorisation letter and copy of the lender’s notice. Use the grievance officer details shown in the documents if the identity or authorisation cannot be verified.",
+      "Keep copies of notices, messages, payment receipts and a dated record of any disputed contact. If you raise a recovery-conduct complaint, use the lender’s dedicated recovery-grievance channel and retain its acknowledgement.",
+      "If a recovery call or visit occurs outside 08:00–19:00 after 1 January, note whether you had expressly requested or authorised that timing. The directions allow an exception where the borrower or guarantor expressly asks for it.",
+      "If a lender claims it can lock a device, check whether that exact device was financed by that lender and whether the loan agreement expressly permits the mechanism. Do not assume a general personal-loan default permits phone or laptop restriction.",
+      "For a device-finance restriction, retain the loan agreement, notices and payment proof. If restrictions remain after dues are realised, raise the issue immediately through the lender’s grievance channel and preserve the time at which payment was received and access was restored."
+    ],
+    "limits": "Announcement date: 6 August 2026. Independent verification date: 26 December 2026. Effective date: 1 January 2027. These are final RBI directions, but the commencement date has not yet arrived at the check date. The main commercial-bank direction applies to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; the NBFC direction excludes Mortgage Guarantee Companies, Core Investment Companies, NBFC-Account Aggregators, Standalone Primary Dealers, Non-Operating Financial Holding Companies and NBFCs without customer interface. RBI’s 6 August press release lists separate category-specific directions for other regulated entities, so the detailed clauses should not be assumed identical across every lender. The directions do not waive a debt, bar lawful recovery or override statutory security-enforcement rights. The ₹250-per-hour compensation is limited to wrongful device restrictions or delayed reversal attributable to the lender, and is capped at the amount of the loan disbursed; it is not a general compensation rate for every recovery complaint. Existing protections continue to apply before 1 January 2027."
+  },
   {
     slug: 'icici-sms-alerts-500-and-below-january-2027',
     title: 'ICICI Bank to stop SMS alerts for electronic banking transactions of ₹500 and below from 7 January',
