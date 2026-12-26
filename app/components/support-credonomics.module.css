@@ -134,3 +134,16 @@
 .upiPay:focus-visible{outline:3px solid rgba(131,232,186,.55);outline-offset:2px}
 :global(html[data-theme='light']) .upiText{color:#4a5a68}
 :global(html[data-theme='light']) .upiBox{border-color:rgba(18,33,46,.16)}
+
+/* UPI-only dialog: readable contrast in both themes (card stays dark by design) */
+.upiTitle{color:#f6fafc}
+.upiText{color:#c3d2dd}
+.upiCustomLabel{color:#c3d2dd}
+.upiCustom input{background:#12283c;color:#f6fafc}
+.upiCustom input::placeholder{color:#9db4c6}
+.upiAmount{color:#eaf6f0;background:#12283c}
+.upiSelected{background:#83e8ba;color:#06351a}
+.upiPay{color:#06351a!important}
+:global(html[data-theme='light']) .upiText{color:#c3d2dd}
+:global(html[data-theme='light']) .upiCustom input{background:#12283c!important;color:#f6fafc!important}
+:global(html[data-theme='light']) .upiCustomLabel{color:#c3d2dd}

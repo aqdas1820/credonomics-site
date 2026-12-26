@@ -1,18 +1,15 @@
 'use client'
 
-import { ArrowRight, Check, Heart, HeartHandshake, Mail, ShieldCheck, Sparkles, X } from 'lucide-react'
+import { ArrowRight, Heart, HeartHandshake, Sparkles, X } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   mayAutoPrompt,
   safeDismissUntil,
-  SUPPORT_AMOUNTS,
   SUPPORT_DELAY_MS,
   SUPPORT_DISMISS_MS,
-  type SupportAmount,
 } from './support-logic'
 import QRCode from 'qrcode'
 import styles from './support-credonomics.module.css'
-import { initiateSupport, supportConfirmation } from './support-payment'
 
 const DISMISSED_KEY = 'credonomics-support-dismissed-until'
 const SESSION_KEY = 'credonomics-support-shown-in-session'
@@ -41,39 +38,10 @@ function markPromptSeen() {
 
 export default function SupportCredonomics() {
   const dialogRef = useRef<HTMLDialogElement>(null)
-  const contributionBusy = useRef(false)
-  const contributionNonce = useRef<string | null>(null)
-  const [collectionAvailable, setCollectionAvailable] = useState(false)
-
-  useEffect(() => {
-    const controller = new AbortController()
-    fetch('/api/contributions', { cache: 'no-store', signal: controller.signal })
-      .then(response => response.ok ? response.json() : null)
-      .then(result => setCollectionAvailable(result?.available === true))
-      .catch(() => {})
-    return () => controller.abort()
-  }, [])
-  const [amount, setAmount] = useState<SupportAmount>(100)
   const [open, setOpen] = useState(false)
   const [elapsed, setElapsed] = useState(false)
   const [engaged, setEngaged] = useState(false)
   const [hintVisible, setHintVisible] = useState(false)
-  const [contributionStatus, setContributionStatus] = useState<'SUCCESS' | 'PENDING' | null>(null)
-
-  useEffect(() => {
-    let cancelled = false
-    let timer: ReturnType<typeof setTimeout> | undefined
-    let attempts = 0
-    const check = async () => {
-      const status = await supportConfirmation()
-      if (cancelled) return
-      setContributionStatus(status)
-      if (status === 'PENDING' && ++attempts < 12) timer = setTimeout(check, 5000)
-    }
-    void check()
-    return () => { cancelled = true; clearTimeout(timer) }
-  }, [])
-  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
   const [upiAmount, setUpiAmount] = useState(100)
   const [customAmount, setCustomAmount] = useState('')
   const [qrDataUrl, setQrDataUrl] = useState('')
@@ -93,7 +61,6 @@ export default function SupportCredonomics() {
     const dialog = dialogRef.current
     if (!dialog || dialog.open) return
     dialog.showModal()
-    setCopyState('idle')
     markPromptSeen()
     setHintVisible(false)
     setOpen(true)
@@ -147,19 +114,6 @@ export default function SupportCredonomics() {
       document.body.style.overflow = priorOverflow
     }
   }, [open])
-
-  const requestText = 'Hello CredoNomics Team,\n\nI would like to voluntarily contribute ₹' + amount + ' to support the development of your financial research and tools. Please share verified contribution instructions.\n\nThank you.'
-  const subject = encodeURIComponent('Voluntary support for CredoNomics')
-  const body = encodeURIComponent(requestText)
-  const emailHref = `mailto:hello@credonomics.in?subject=${subject}&body=${body}`
-
-  const copyRequest = async () => {
-    if (!navigator.clipboard?.writeText) { setCopyState('error'); return }
-    try {
-      await navigator.clipboard.writeText(requestText)
-      setCopyState('copied')
-    } catch { setCopyState('error') }
-  }
 
   return (
     <>
@@ -227,30 +181,6 @@ export default function SupportCredonomics() {
             We are building practical financial tools and source-aware research. Your optional support helps us keep improving them.
           </p>
 
-          <div className={styles.choiceHeading}><p className={styles.chooseLabel}>Choose your contribution</p><span>100% voluntary</span></div>
-          <div className={styles.amounts} role="group" aria-label="Contribution amount">
-            {SUPPORT_AMOUNTS.map((value) => (
-              <button
-                type="button"
-                key={value}
-                className={`${styles.amount} ${value === amount ? styles.selected : ''}`}
-                aria-pressed={value === amount}
-                onClick={() => { setAmount(value); setCopyState('idle') }}
-              >
-                {value === 100 ? <span className={styles.popular}>RECOMMENDED</span> : null}
-                <span className={styles.amountCheck} aria-hidden="true">{value === amount ? <Check size={12} strokeWidth={3} /> : null}</span>
-                <strong>₹{value}</strong>
-                <small>{value === 10 ? 'Small boost' : value === 100 ? 'Supporter' : 'Champion'}</small>
-              </button>
-            ))}
-          </div>
-
-          <div className={styles.selectionSummary} aria-live="polite" aria-atomic="true">
-            <span><Heart size={14} fill="currentColor" aria-hidden="true" /> YOUR SELECTION</span>
-            <strong key={amount}>₹{amount}</strong>
-          </div>
-
-
           <div className={styles.upiBox}>
             <p className={styles.upiTitle}>Support via UPI</p>
             <p className={styles.upiText}>
@@ -308,33 +238,6 @@ export default function SupportCredonomics() {
             )}
           </div>
 
-          <div className={styles.paymentNotice} role="status">
-            <ShieldCheck size={19} aria-hidden="true" />
-            <p>{contributionStatus === 'SUCCESS' ? <><strong>Contribution successful.</strong> Thank you. Your contribution was confirmed against verified bank credit.</> : contributionStatus === 'PENDING' ? <><strong>Bank confirmation pending.</strong> A checkout return alone does not confirm payment. Please do not pay again while verification is pending.</> : collectionAvailable ? <><strong>Contribute via UPI.</strong> Continue to CredoNomics Pay. Confirmation requires verified bank credit.</> : <><strong>Online contributions are not active yet.</strong> Request verified instructions by email. This does not collect money, confirm payment, or create a receipt.</>}</p>
-          </div>
-
-          <a className={styles.emailCta} href={emailHref} onClick={async (event) => {
-            if (!collectionAvailable) { dismiss(); return }
-            event.preventDefault()
-            if (contributionBusy.current) return
-            contributionBusy.current = true
-            dismiss()
-            try {
-              contributionNonce.current ||= window.crypto.randomUUID()
-              const checkoutUrl = await initiateSupport(amount, contributionNonce.current)
-              window.location.assign(checkoutUrl || emailHref)
-            } catch { window.location.assign(emailHref) }
-            finally { contributionBusy.current = false }
-          }}>
-            <Mail size={17} aria-hidden="true" />
-            {collectionAvailable ? 'Contribute via UPI' : 'Request instructions for'} ₹{amount}
-            <ArrowRight size={17} aria-hidden="true" />
-          </a>
-          <button type="button" className={styles.copyCta} onClick={copyRequest}>
-            {copyState === 'copied' ? <Check size={15} aria-hidden="true" /> : <Mail size={15} aria-hidden="true" />}
-            {copyState === 'copied' ? 'Request text copied' : 'Copy request text instead'}
-          </button>
-          {copyState === 'error' ? <p className={styles.copyError} role="status">Copy unavailable. Use the email link instead.</p> : null}
           <button type="button" className={styles.later} onClick={dismiss}>Maybe later</button>
 
           <p className={styles.disclaimer}>
