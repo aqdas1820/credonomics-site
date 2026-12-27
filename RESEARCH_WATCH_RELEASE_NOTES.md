@@ -91,3 +91,18 @@
 - Feature branch: research-watch/sebi-fractional-real-estate-caution-20261224.
 - **Publication evidence:** PR #282 remains open. Exact latest-head tests, TypeScript, generated search index/sitemap, production build, merge, production READY and public-page/source-link checks are still pending. This preparation record is not proof of live publication.
 - No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. No external messages or comments sent.
+
+
+## 2026-12-26 — RBI recovery-agent safeguards scheduled for 1 January 2027
+
+- **Change:** Added a new data-driven Research Watch guide covering the final RBI recovery-conduct amendments for covered commercial banks and customer-facing NBFCs. The guide distinguishes the 6 August announcement, 26 December independent check and 1 January 2027 effective date.
+- **Consumer scope:** Covers advance identification of outsourced recovery agencies, agent credentials and authorisation, 08:00–19:00 contact/visit hours and the express-request exception, prohibited harsh conduct, call-record retention, grievance channels, and the narrow financed-device restriction framework. The ₹250/hour compensation is expressly limited to wrongful device restriction or delayed reversal attributable to the lender and capped at the amount of the loan disbursed.
+- **Limitations:** The bank and NBFC directions have different entity exclusions; separate category-specific directions exist for other regulated entities. The article does not claim that all lender categories have identical wording, does not waive debt or lawful enforcement, and does not infer a general compensation/refund right. New directions are upcoming at the 26 December check.
+- **Primary sources:** https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13665&Mode=0 ; https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13672 ; https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63305 .
+- **Dates:** RBI announcement 6 August 2026; independent verification 26 December 2026; effective date 1 January 2027.
+- **Exact base main SHA:** 7ba0a9f3cf3ba601096f27a1a81538784016108e.
+- **Rollback reference:** backup/pre-rbi-recovery-agent-20261226.
+- **Feature branch:** research-watch/rbi-recovery-agent-safeguards-20261226.
+- **Changed files:** app/data/research-watch.ts and this release note. Homepage/research-watch/monthly-bulletin visibility, search-index inclusion and sitemap entry are data-driven; no ranking formula or navigation structure is changed.
+- **Publication evidence:** Pending exact-head tests, TypeScript, generated search index/sitemap and production build; PR merge; Vercel production READY; and public-page/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
