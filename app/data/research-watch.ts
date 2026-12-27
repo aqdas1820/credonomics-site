@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-26'
+export const WATCH_CHECKED_AT = '2026-12-27'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,46 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    "slug": "rbi-digital-payments-customer-protection-offline-upi-directions-december-2026",
+    "title": "RBI consolidates digital-payment protection and offline/UPI rules: failed-payment timelines, ₹500 offline cap and UPI credit lines",
+    "summary": "On 24 December 2026 RBI issued consolidated Digital Payments – Customer Protection and Payment Systems – Miscellaneous Directions, effective immediately. Failed UPI transfers must be auto-reversed by T+1 and failed merchant payments by T+5, with ₹100 per day for delay beyond the timeline, paid suo moto. Offline payments stay capped at ₹500 per transaction (₹2,000 total; UPI Lite ₹1,000/₹5,000), and pre-sanctioned credit lines through UPI remain limited to scheduled commercial banks with prior customer consent. This is a consolidation of older circulars, not a new limit increase.",
+    "category": "Banking",
+    "checkedAt": "2026-12-27",
+    "publishedAt": "2026-12-27",
+    "announcementDate": "2026-12-24",
+    "eventDate": "2026-12-24",
+    "dateLabel": "Consolidated RBI Directions effective immediately from 24 December 2026",
+    "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0",
+    "sourceLabel": "RBI/DPSS/2026-27/484, 24 December 2026: Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+    "sourceLocation": "Paragraph 1.1: effective immediately from issuance. Paragraphs 4.1–4.9 and Table 1: failed-transaction turnaround times, ₹100-per-day compensation beyond TAT, suo-moto credit and Integrated Ombudsman recourse. Paragraph 5: online dispute resolution for failed transactions. Paragraph 8: repeal of the 2015, 2019 and 2020 circulars consolidated here.",
+    "additionalSources": [
+      {
+        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0",
+        "label": "RBI/DPSS/2026-27/485, 24 December 2026: Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026 — QR codes, offline payments, fraud reporting, AePS, FASTag/NETC, UPI credit lines and cross-border inward payments"
+      }
+    ],
+    "audience": "Anyone in India who pays by UPI, cards, wallets, AePS or FASTag, uses UPI Lite or offline payments, or is offered a pre-sanctioned credit line through UPI. The Directions bind payment system providers and participants (banks and non-banks); customer-facing timelines and limits are stated in the Directions themselves.",
+    "facts": [
+      "RBI issued two consumer-facing consolidated Directions on 24 December 2026, both effective immediately: Digital Payments – Customer Protection (RBI/DPSS/2026-27/484) and Payment Systems – Miscellaneous (RBI/DPSS/2026-27/485). Each consolidates and repeals older circulars listed in it, with prior authorisations and actions saved. Checked on 27 December 2026, both are already in effect; the timelines and limits below largely continue the earlier framework rather than introducing higher limits.",
+      "For a failed UPI fund transfer where the account is debited but the beneficiary is not credited, the beneficiary bank must auto-reverse by T+1 day if it cannot credit the beneficiary, where T is the transaction date. Delay beyond T+1 attracts ₹100 per day. For a failed UPI payment to a merchant where confirmation is not received at the merchant location, auto-reversal is within T+5 days, with ₹100 per day beyond T+5.",
+      "The same table sets T+5 auto-reversal and ₹100 per day beyond it for ATM cash-not-dispensed and PoS/CNP card confirmation failures, and T+1 with ₹100 per day beyond it for failed IMPS, card-to-card transfers, APBS and NACH credits. Where compensation is payable, it must be credited suo moto, without waiting for a customer complaint or claim. Customers who do not get the TAT redress can complain under the Reserve Bank – Integrated Ombudsman Scheme, 2026.",
+      "Each payment system operator must provide an online dispute resolution (ODR) system for failed-transaction disputes, and system participants must give customers access to lodge them, including through the same mobile app used for UPI payments. A unique reference number must be given for tracking. If a grievance remains unresolved up to one month, the customer may approach the Integrated Ombudsman Scheme.",
+      "Small-value offline payments (no internet or telecom connectivity) may be offered face-to-face through cards, wallets or mobile devices, without additional factor of authentication, only with the customer's explicit consent to enable the instrument. The cap is ₹500 per offline transaction and ₹2,000 in total on an instrument at any point in time. For UPI Lite the enhanced limits are ₹1,000 per transaction and ₹5,000 in total. Replenishment of a used limit is allowed only online with additional authentication.",
+      "Pre-sanctioned credit lines can be used as a UPI funding account only where the line is issued by a scheduled commercial bank to an individual with prior consent; payments banks and regional rural banks are excluded. The bank sets the credit limit, credit period, interest rate and other terms under its board-approved policy, so a UPI credit line is borrowed money on bank terms, not a free balance.",
+      "FASTags may be linked with authorised payment systems and instruments including non-bank prepaid instruments, cards and UPI, for toll, parking and similar payments, and the failed-transaction timelines apply to NETC transactions too. The two interoperable QR codes, UPI QR and Bharat QR, continue, and no new proprietary QR code may be launched by a payment system operator.",
+      "Payment system operators and participants must report all payment frauds, including attempted frauds and irrespective of value, to RBI's Central Payments Fraud Information Registry through DAKSH within 7 calendar days of the customer reporting it or the entity detecting it. That 7-day duty is the entity's reporting duty to RBI; it is not a deadline for the customer to report fraud to their bank."
+    ],
+    "actions": [
+      "If a UPI transfer is debited but not credited, note the transaction date (T) and check for auto-reversal by T+1; for a failed merchant payment, check by T+5. Keep the transaction reference and screenshots or statements.",
+      "If reversal is delayed beyond the applicable timeline, check whether ₹100 per day of delay has been credited suo moto. If it has not, raise the dispute through your bank or UPI app's ODR/complaint channel and retain the unique reference number.",
+      "If the dispute is not redressed within the timeline, or remains unresolved up to one month, use the Reserve Bank – Integrated Ombudsman Scheme route stated in the Directions.",
+      "Before enabling offline payments or UPI Lite, confirm the instrument is enabled with your explicit consent and remember the caps: ₹500/₹2,000 for offline payments and ₹1,000/₹5,000 for UPI Lite. Replenishment requires going online with additional authentication.",
+      "If a bank offers a pre-sanctioned credit line on UPI, check the sanctioned limit, interest rate, credit period and repayment terms in writing before consenting. Only scheduled commercial banks can issue these lines under this framework; payments banks and regional rural banks are excluded.",
+      "Report any payment fraud to your bank or payment provider immediately through its official channel. The entity must then report it to RBI's fraud registry within 7 calendar days; do not wait for that window to report it yourself."
+    ],
+    "limits": "Announcement and effective date: 24 December 2026 for both Directions. Independent verification date: 27 December 2026. These Directions consolidate and repeal the older circulars listed in each document (four circulars for Customer Protection; ten for Miscellaneous), with savings for prior authorisations and actions; they should not be read as raising the offline, UPI Lite or compensation amounts. T is the calendar date of the transaction. The ₹100-per-day compensation applies only for delay beyond the stated turnaround time for the covered failed-transaction categories, and domestic transactions are covered under the Customer Protection framework. UPI credit-line pricing and eligibility are bank-specific under board-approved policy and are not set by these Directions. A third consolidated Direction issued the same day, Payment Systems – Operational Governance (RBI/DPSS/2026-27/483), is operator-facing and is not covered in this guide."
+  },
   {
     "slug": "rbi-recovery-agent-rules-january-2027-borrower-safeguards",
     "title": "RBI’s new recovery-agent rules from 1 January: what borrowers should know",
