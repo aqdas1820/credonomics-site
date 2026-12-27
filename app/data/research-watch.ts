@@ -12,6 +12,39 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    "slug": "bobcard-credit-card-rewards-fees-changes-january-2027",
+    "title": "BOBCARD changes from 5 January: reward rounding, cashback fees, DCC and Eterna milestone",
+    "summary": "BOBCARD’s issuer notice schedules product-specific reward and fee changes from 5 January 2027. Many cards will calculate points after rounding eligible transaction value down to the previous ₹100; HPCL Energie moves from rounding up to rounding down at ₹150. Eterna’s 20,000-point anniversary milestone rises from ₹5 lakh to ₹8 lakh. Cashback redemption, minimum-point thresholds, EMI reward reversals, DCC on INR transactions in specified cross-border contexts and replacement fees also change, with explicit card exclusions.",
+    "category": "Credit cards",
+    "checkedAt": "2026-12-27",
+    "eventDate": "2027-01-05",
+    "dateLabel": "Issuer-notified revisions take effect",
+    "source": "https://media.bobcard.co.in/media/nkgjmmtc/bobcard_revision_product_features_benefits_charges-effective-050127.pdf",
+    "sourceLabel": "BOBCARD Limited: Revision to Product Features, Benefits and Charges, effective 5 January 2027",
+    "sourceLocation": "Issuer PDF pages 1–3: reward-point calculation and HPCL Energie exception; Eterna/Eterna FD anniversary milestone; cashback redemption fee and minimum points; DCC by card variant; EMI conversion reward reversal; card replacement fees.",
+    "audience": "Holders of BOBCARD credit cards, especially Eterna/Eterna FD and HPCL Energie, and cardholders who redeem points as cashback, convert purchases to EMI, transact in INR at international locations or with India-based merchants registered abroad, or may need a replacement card. Each change has its own card-specific exclusions.",
+    "facts": [
+      "Independent verification date: 27 December 2026. The issuer notice states that the revisions take effect on 5 January 2027; the PDF itself does not separately state a publication/announcement date, so no announcement date is inferred.",
+      "Reward calculation: for all BOBCARD cards except HPCL Energie, Cashback, Etihad Guest, Etihad Premium, One Card, UNI and Scapia, eligible transaction value will be rounded down to the nearest lower multiple of ₹100 before points are calculated. For HPCL Energie, eligible amounts will be rounded down to the nearest lower multiple of ₹150 instead of the earlier upward rounding. The notice says the revised calculation also applies to accelerated points on eligible hotel and flight bookings through the rewards portal.",
+      "Eterna and Eterna FD: the 20,000-point anniversary milestone will require at least ₹8,00,000 of spending during the card anniversary year, up from ₹5,00,000. The issuer defines the anniversary year as 12 months from the onboarding month and each year thereafter.",
+      "Cashback redemption fee: ₹99 plus GST per request to redeem reward points as cashback to the statement/card account, for all BOBCARD cards except Cashback, Etihad Guest, One Card, UNI and Scapia. This is a per-request fee, not a fee for every type of reward redemption.",
+      "Minimum cashback-redemption balance: 2,000 points instead of 1,000 for all cards except Easy, Easy FD, Select, Select FD, Cashback, Etihad, UNI and Scapia. The issuer's exclusion list says Etihad; it does not list Etihad Premium separately.",
+      "DCC: from 5 January, the issuer schedules a variant-specific 1%–3.5% plus GST fee when a transaction is charged in INR at an international location, or in INR by a merchant located in India but registered in a foreign country. Rates in the notice: Etihad Guest 1%; Eterna, Eterna FD, Tiara and Varunah Premium 2%; Varunah Plus 2.5%; Sentinel, Yoddha, Rakshamah and Vikram 3%; the listed remaining variants 3.5%. This is the notice's DCC charge for the stated INR transaction contexts; it should not be described as a blanket foreign-currency markup on all international transactions.",
+      "EMI conversion: all BOBCARD cards will stop earning reward points on transactions converted to EMI. If points were credited before the conversion, the notice says those points will be reversed.",
+      "Replacement fee: ₹250 per card instead of ₹100 for all cards except Etihad Guest Premium, UNI and Scapia. Etihad Guest Premium replacement fee rises separately to ₹2,500 per card. The issuer says the charge applies to primary and add-on cards."
+    ],
+    "actions": [
+      "Before making a large purchase or booking through the BOBCARD rewards portal on or after 5 January, check whether your exact card is in the rounding rule and calculate points using the lower ₹100 or ₹150 base specified for it.",
+      "Eterna and Eterna FD holders targeting the 20,000-point anniversary benefit should review eligible spending against the new ₹8 lakh threshold and their own card anniversary year.",
+      "If you plan to redeem points as statement cashback, check the fee and minimum balance for your exact variant; where the notice applies, consider the per-request ₹99 plus GST charge and 2,000-point minimum before submitting a request.",
+      "Before paying in INR at an international location or to an India-based merchant registered abroad, check the DCC rate listed for your exact card variant and the currency/checkout choice presented by the merchant.",
+      "Do not assume EMI-converted purchases retain points: check the issuer's revised rule before converting an eligible transaction.",
+      "If you may need a replacement card, check the revised charge for the exact variant, particularly Etihad Guest Premium."
+    ],
+    "limits": "The source is BOBCARD's issuer-hosted notice, effective 5 January 2027; independent verification was completed 27 December 2026. The PDF does not state a separate announcement date. The exclusions differ between reward rounding, cashback redemption fee, minimum redemption points and replacement charges; they must not be treated as one universal card list. DCC rates apply only to the INR transaction situations described in the notice and are variant-specific. The notice does not establish a blanket forex-markup change for all foreign-currency transactions. No reward-value estimate or card-ranking formula has been changed; full current card caps, earn rates and redemption valuations would be needed before recalculating comparative value."
+  },
+
+  {
     "slug": "rbi-digital-payments-customer-protection-offline-upi-directions-december-2026",
     "title": "RBI consolidates digital-payment protection and offline/UPI rules: failed-payment timelines, ₹500 offline cap and UPI credit lines",
     "summary": "On 24 December 2026 RBI issued consolidated Digital Payments – Customer Protection and Payment Systems – Miscellaneous Directions, effective immediately. Failed UPI transfers must be auto-reversed by T+1 and failed merchant payments by T+5, with ₹100 per day for delay beyond the timeline, paid suo moto. Offline payments stay capped at ₹500 per transaction (₹2,000 total; UPI Lite ₹1,000/₹5,000), and pre-sanctioned credit lines through UPI remain limited to scheduled commercial banks with prior customer consent. This is a consolidation of older circulars, not a new limit increase.",
