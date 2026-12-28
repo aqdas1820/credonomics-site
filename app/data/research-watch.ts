@@ -4311,6 +4311,43 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 23 November 2026 (SEBI Press Release No. 75/2026). Follow-up advisory date: 16 December 2026. Independent check: 23 December 2026. The investor caution concerns unofficial IPO grey-market premium and GMP-linked transactions. SEBI’s 16 December advisory is addressed to Market Infrastructure Institutions, SEBI-registered intermediaries, other SEBI-regulated entities and their associated agents, distributors, employees, representatives and service providers; it is not accurately described as a blanket ban on every independent website. The absence of SEBI/exchange investor-protection and grievance mechanisms stated in the 23 November release applies to disputes arising from or relating to GMP transactions, not to ordinary IPO applications through recognised regulated channels. The notices do not establish a new refund entitlement, compensation amount or listing-price prediction. CredoNomics’ IPO methodology already excludes GMP from its fundamental Data Score and does not generate listing-price or return forecasts; this guide adds the regulator’s consumer caution without changing that methodology.'
   },
+  {
+    slug: 'rbi-ombudsman-annual-report-complaints-2025-26',
+    title: 'RBI Ombudsman report: complaints rose 24% in FY 2025-26; loans and credit cards led',
+    summary: 'RBI’s annual report records 3,67,855 complaints at its Ombudsman offices in FY 2025-26, up 24.14% year on year. Loans and advances accounted for 32.09%, credit cards 17.95% and deposit-account complaints 16.13%. The figures relate to the previous Ombudsman Scheme; the 2026 Scheme now governs new complaints received from 1 July 2026.',
+    category: 'Banking',
+    checkedAt: '2026-12-28',
+    publishedAt: '2026-12-28',
+    announcementDate: '2026-12-02',
+    eventDate: '2026-12-02',
+    dateLabel: 'RBI annual report published; FY 2025-26 complaint data',
+    source: 'https://rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24129',
+    sourceLabel: 'RBI: Annual Report of Ombudsman Scheme, 2025-26',
+    sourceLocation: 'Executive Summary, paragraphs 2–8: complaint receipts and year-on-year change; digital receipt channels; complaint categories; regulated-entity groups; disposal rate and maintainability; contact-centre volumes. Box 3.1 summarises RB-IOS 2026.',
+    additionalSources: [
+      { url: 'https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=153', label: 'RBI FAQ: Reserve Bank – Integrated Ombudsman Scheme, 2026, updated 1 July 2026' },
+      { url: 'https://cms.rbi.org.in/', label: 'RBI Complaint Management System (CMS)' }
+    ],
+    audience: 'Retail banking, credit-card, deposit and covered NBFC customers who may need to escalate an unresolved service complaint, and consumers comparing where RBI Ombudsman complaints arise most often. Scheme coverage is entity-specific; not every financial service provider is covered.',
+    facts: [
+      'RBI published its Annual Report of Ombudsman Scheme, 2025-26 on 2 December 2026. Independent check: 28 December 2026. The complaint statistics in the report are for 1 April 2025 to 31 March 2026 and are reported under the Reserve Bank – Integrated Ombudsman Scheme, 2021; they are not statistics for the current 2026 Scheme.',
+      'RBI Ombudsman offices (ORBIOs) received 3,67,855 complaints in FY 2025-26, up 24.14% from 2,96,321 in FY 2024-25. Individuals accounted for 86.44% of complaints. Digital channels accounted for 93.45%: 71.25% through the CMS portal and 22.20% by email.',
+      'Loans and advances were the largest complaint category at 32.09%, followed by credit cards at 17.95% and opening/operation of deposit accounts at 16.13%. These are shares of complaints received, not complaint success rates or estimates of the probability that an individual complaint will be upheld.',
+      'Banks accounted for 79.17% of complaints received, NBFCs 17.12%, non-bank payment-system participants 2.00% and Credit Information Companies 1.50%. RBI reported the highest year-on-year increase among these groups for NBFCs, at 43.54%.',
+      'ORBIOs disposed of 3,77,001 complaints during the year, including 21,637 pending from the previous year; RBI reports a 96.36% disposal rate. Of disposed complaints, 57.24% were classified as maintainable and 42.76% as non-maintainable. Among maintainable complaints, 48.23% were resolved through mutual settlement, conciliation or mediation. The disposal rate therefore should not be read as a 96.36% customer-success or compensation rate.',
+      'For complaints received from 1 July 2026, the current Reserve Bank – Integrated Ombudsman Scheme, 2026 replaces the 2021 Scheme. The RBI FAQ says a customer must first complain to the regulated entity. If no reply is received within 30 days, or within a longer timeline specified by RBI, NPCI or a card network where applicable, the customer may approach the RBI Ombudsman; a customer dissatisfied with the entity’s reply may also approach the Ombudsman. The Scheme sets a 90-day filing window from the relevant expiry date or last communication, whichever is later.',
+      'The 2026 Scheme is cost-free for customers of covered entities. RBI’s FAQ identifies covered categories including specified banks, certain NBFCs, non-bank prepaid-payment-instrument issuers and Credit Information Companies; coverage thresholds and exclusions apply. The 14448 contact centre can guide customers and provide status assistance but does not itself accept complaints.',
+      'Under the 2026 Scheme, the maximum compensation limit is ₹30 lakh for consequential loss and ₹3 lakh for time, expenses, harassment and mental anguish. These are ceilings under the Scheme, not automatic payments or guaranteed awards; maintainability, evidence and the Ombudsman’s decision remain relevant.'
+    ],
+    actions: [
+      'If a bank, card issuer or other covered regulated entity has not resolved a service complaint, first lodge it with that entity through its official grievance channel. Keep the dated complaint, acknowledgement/reference number, supporting statements or documents and every written response.',
+      'If the entity rejects or partly resolves the complaint and you are dissatisfied, review the RBI Scheme FAQ and eligibility conditions. If there is no reply, wait for 30 days or any longer RBI/NPCI/card-network timeline that applies to the complaint before escalating.',
+      'If eligible, file through the RBI CMS portal and retain the complaint number. The 2026 Scheme FAQ states that the complaint must generally be filed within 90 days of the applicable timeline expiring or the entity’s last communication, whichever is later.',
+      'Check that the regulated entity is covered by RB-IOS 2026 before filing. Some NBFC categories and smaller or otherwise excluded entities are outside the Scheme; other RBI grievance arrangements may apply.',
+      'Do not pay an agent or third party to file an RBI Ombudsman complaint. The Scheme is cost-free. RBI’s 14448 contact centre provides procedural guidance and status assistance; it is not the complaint-filing channel.'
+    ],
+    limits: 'RBI report publication date: 2 December 2026. Independent check: 28 December 2026. Reported period: FY 2025-26 (1 April 2025–31 March 2026), under RB-IOS 2021. RB-IOS 2026 applies to complaints received from 1 July 2026; its coverage, exclusions and filing conditions must be checked separately. The 96.36% disposal rate includes 21,637 complaints pending from the prior year and is not a customer-success rate. Complaint-category shares do not indicate individual outcomes. The 2026 Scheme compensation figures are maximum limits, not guaranteed awards. This guide does not determine whether a particular entity, product or complaint is maintainable, or promise a refund, compensation or resolution.'
+  },
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
