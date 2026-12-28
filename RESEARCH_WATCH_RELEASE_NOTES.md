@@ -120,3 +120,18 @@
 - **Changed file planned:** app/data/research-watch.ts. Existing Research Watch, homepage, monthly bulletin, article route, navigation, search-index and sitemap patterns are data-driven; no ranking formula or product normalized-data record is changed.
 - **Publication evidence:** Pending review of the feature-branch diff, unit tests, TypeScript, production build, PR merge, Vercel production READY and public-page/source-link verification. This preparation record is not proof of live publication.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. Automation schedules and the daily 10 AM report were not changed.
+
+
+## 2026-12-28 — RBI Ombudsman annual report: FY 2025-26 complaint patterns
+
+- **Editorial change:** Adds a source-backed, data-driven Research Watch guide summarising RBI's Annual Report of Ombudsman Scheme, 2025-26 and explaining how the current RB-IOS 2026 complaint route differs from the historical reporting period.
+- **Consumer scope:** Reports 3,67,855 complaints received in FY 2025-26 (up 24.14%); loans/advances 32.09%, credit cards 17.95%, and deposit-account complaints 16.13%. Clarifies that the 96.36% disposal rate includes 21,637 prior-year pending cases and is not a success rate.
+- **Current-process safeguards:** Separately verifies RB-IOS 2026, effective 1 July 2026: first approach the regulated entity; wait for 30 days or a longer applicable RBI/NPCI/card-network timeline if there is no reply; a dissatisfied customer may approach after receiving the reply; observe the 90-day filing window and entity-coverage exclusions. The Scheme is cost-free; 14448 is a guidance/status channel, not a filing channel. Compensation limits are ceilings, not guaranteed awards.
+- **Primary sources:** https://rbi.org.in/SCRIPTs/PublicationsView.aspx?id=24129 ; https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=153 ; https://cms.rbi.org.in/ .
+- **Dates:** RBI annual report publication date 2 December 2026; independent recheck 28 December 2026; statistical period 1 April 2025–31 March 2026 under RB-IOS 2021; current RB-IOS 2026 effective 1 July 2026.
+- **Exact base main SHA:** 4a6a77400352648f574c3c307e721e83a626c6db.
+- **Rollback reference:** backup/pre-rbi-ombudsman-report-20261228.
+- **Feature branch:** research-watch/rbi-ombudsman-annual-report-20261228.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven article, Research Watch, homepage, monthly bulletin, search-index and sitemap patterns are used; no ranking formula or card/fund valuation is changed.
+- **Publication evidence:** Pending PR review, exact-head unit tests, TypeScript, generated search-index/sitemap, production build, merge, Vercel production READY, and public-page/source-link verification. This preparation entry is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
