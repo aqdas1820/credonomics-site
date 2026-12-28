@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-27'
+export const WATCH_CHECKED_AT = '2026-12-28'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,33 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'axis-atlas-miles-transfer-ratios-and-annual-fee-2027',
+    title: 'Axis Bank ATLAS: miles-transfer ratios change from 1 January, annual fee rises for renewals from 1 July 2027',
+    summary: 'Axis Bank’s ATLAS notice sets one miles-transfer rate per partner group from 1 January 2027: 2 EDGE Miles = 1 partner mile/point for Group A and 1 EDGE Mile = 1 partner mile/point for Group B. For annual-fee renewals on or after 1 July 2027, the fee becomes ₹10,000 plus applicable taxes; renewals before that date stay at ₹5,000 plus taxes in the notice’s example.',
+    category: 'Credit cards',
+    checkedAt: '2026-12-28',
+    publishedAt: '2026-12-28',
+    eventDate: '2027-01-01',
+    dateLabel: 'Revised miles-transfer ratios effective; annual-fee change for renewals from 1 July 2027',
+    source: 'https://www.axisbank.com/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf?sfvrsn=e2a954bf_2',
+    sourceLabel: 'Axis Bank: Important updates to your ATLAS Credit Card',
+    sourceLocation: 'Effective 01-01-2027: Group A conversion 2 EDGE Miles = 1 Partner Mile/Point; Group B conversion 1 EDGE Mile = 1 Partner Mile/Point. Effective 01-07-2027: annual fee revised to INR 10,000 plus applicable taxes, with renewal-date examples (5 June 2027: INR 5,000 plus taxes; 5 July 2027: INR 10,000 plus taxes). Closing note: bank reserves the right to change partners, conversion ratios, group limits and partner classification without prior intimation.',
+    audience: 'Holders and prospective applicants of the Axis Bank ATLAS Credit Card who hold EDGE Miles or plan to transfer them to airline/hotel partners. This notice is for ATLAS only; do not apply it to MAGNUS, MAGNUS for Burgundy or other Axis cards.',
+    facts: [
+      'The Axis Bank-hosted ATLAS notice was independently checked on 28 December 2026. The document does not separately state its original announcement/publication date; it states two effective dates, 1 January 2027 for miles-transfer ratios and 1 July 2027 for the annual fee.',
+      'From 1 January 2027, the Miles Transfer Program conversion ratio for Group A partners is 2 EDGE Miles = 1 partner mile/point, and for Group B partners it is 1 EDGE Mile = 1 partner mile/point. The notice sets one rate per group; it does not list individual partners or their current ratios in the notice itself.',
+      'From 1 July 2027, the ATLAS annual fee is revised to ₹10,000 plus applicable taxes. Axis gives renewal-date examples: a renewal before 1 July 2027 (for example 5 June 2027) pays ₹5,000 plus applicable taxes, while a renewal on or after 1 July 2027 (for example 5 July 2027) pays ₹10,000 plus applicable taxes. The notice does not state a spend-based waiver for the revised fee.',
+      'Axis reiterates that, under the prevalent rewards and miles-transfer terms, it reserves the right to add, edit, modify or remove partners, including changes to miles conversion ratios, group limits and classification of partners, without any prior intimation.'
+    ],
+    actions: [
+      'If you hold ATLAS EDGE Miles and were already planning a partner transfer, compare the ratio Travel EDGE shows for that partner today with the Group A (2:1) or Group B (1:1) rate that applies from 1 January 2027 before deciding when to transfer. Do not transfer speculatively: partner transfers are generally not reversible and partner miles/points can expire.',
+      'The notice does not say whether the transfer request date or the partner-credit date decides which ratio applies, so do not leave a planned transfer to 31 December 2026 if the current ratio matters to you.',
+      'Check your ATLAS annual-fee renewal date: renewals before 1 July 2027 are shown at ₹5,000 plus taxes in the notice’s example, and renewals on or after 1 July 2027 at ₹10,000 plus taxes. Confirm the fee and any waiver on your own card statement/terms, as the notice states no spend waiver.',
+      'Check the issuer’s latest ATLAS and Travel EDGE terms before making a card decision; partner groups, limits and ratios can change without prior intimation under the terms Axis cites.'
+    ],
+    limits: 'Independent check: 28 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for the Group A 2:1 and Group B 1:1 miles-transfer ratios; 1 July 2027 for the ₹10,000 plus applicable taxes annual fee on renewals on or after that date (₹5,000 plus taxes for earlier renewals in the notice’s example). The notice is explicitly for ATLAS, not MAGNUS or MAGNUS for Burgundy. It does not list partner names, current partner-level ratios, transfer caps or a fee waiver, so none are stated here; verify those on Travel EDGE and your card terms. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
+  },
   {
     "slug": "bobcard-credit-card-rewards-fees-changes-january-2027",
     "title": "BOBCARD changes from 5 January: reward rounding, cashback fees, DCC and Eterna milestone",
