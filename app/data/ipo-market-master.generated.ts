@@ -4,101 +4,130 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-25T10:20:31.598Z",
-  "recordCount": 3,
-  "nseCount": 3,
+  "generatedAt": "2026-12-28T11:15:37.980Z",
+  "recordCount": 4,
+  "nseCount": 4,
   "bseCount": 0,
-  "activeCount": 3,
+  "activeCount": 4,
   "upcomingCount": 0,
-  "sourceStatus": "NSE API 0 · BSE SME unavailable · BSE mainboard 0 · preserved previous"
+  "sourceStatus": "NSE API 4 · BSE SME unavailable · BSE mainboard 0"
 } as const
 
 export const ipoMarketMaster: IpoMarketRecord[] = [
   {
-    "slug": "krishna-buildspace-ltd-016575a",
-    "companyName": "Krishna Buildspace Limited",
-    "symbol": "KBUILD",
-    "marketSegment": "mainboard",
+    "slug": "conceptia-technologies-ltd-d7238e3",
+    "companyName": "Conceptia Technologies Limited",
+    "symbol": "CONCEPTIA",
+    "marketSegment": "sme",
     "status": "open",
-    "securityType": "EQ",
+    "securityType": "SME",
     "issue": {
-      "priceBandLow": 129,
-      "priceBandHigh": 136,
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
+      "priceBandLow": 77,
+      "priceBandHigh": 81,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
       "exchange": [
         "NSE"
       ]
     },
     "subscription": {
-      "total": 3.5905079365079366,
-      "updatedAt": "2026-12-24T10:11:27.546Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active"
+      "total": 33.74,
+      "updatedAt": "2026-12-28T11:15:37.980Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=CONCEPTIA&type=Active"
     },
-    "sharesOffered": 6930000,
-    "sharesBid": 24882220,
-    "estimatedIssueValueCr": 94.25,
+    "sharesOffered": 1865600,
+    "sharesBid": 62944000,
+    "estimatedIssueValueCr": 15.11,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=KBUILD&type=Active",
-    "fetchedAt": "2026-12-24T10:11:27.546Z"
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=CONCEPTIA&type=Active",
+    "fetchedAt": "2026-12-28T11:15:37.980Z"
   },
   {
-    "slug": "sagar-defence-engineering-ltd-7d59c3c",
-    "companyName": "Sagar Defence Engineering Limited",
-    "symbol": "SDE",
+    "slug": "oswal-cables-ltd-3da2708",
+    "companyName": "Oswal Cables Limited",
+    "symbol": "OSWALCABLE",
     "marketSegment": "mainboard",
     "status": "open",
     "securityType": "EQ",
     "issue": {
-      "priceBandLow": 93,
-      "priceBandHigh": 98,
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
+      "priceBandLow": 100,
+      "priceBandHigh": 106,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
       "exchange": [
         "NSE"
       ]
     },
     "subscription": {
-      "total": 1.234683730258065,
-      "updatedAt": "2026-12-24T10:11:27.546Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active"
+      "total": 0.23997966310867636,
+      "updatedAt": "2026-12-28T11:15:37.980Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=OSWALCABLE&type=Active"
     },
-    "sharesOffered": 204458873,
-    "sharesBid": 252442044,
-    "estimatedIssueValueCr": 2003.7,
+    "sharesOffered": 29685953,
+    "sharesBid": 7124025,
+    "estimatedIssueValueCr": 314.67,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SDE&type=Active",
-    "fetchedAt": "2026-12-24T10:11:27.546Z"
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=OSWALCABLE&type=Active",
+    "fetchedAt": "2026-12-28T11:15:37.980Z"
   },
   {
-    "slug": "supreet-chemicals-ltd-6764335",
-    "companyName": "Supreet Chemicals Limited",
-    "symbol": "SUPREET",
+    "slug": "shriram-food-industry-ltd-90b5d7f",
+    "companyName": "Shriram Food Industry Limited",
+    "symbol": "SFIL",
     "marketSegment": "mainboard",
     "status": "open",
     "securityType": "EQ",
     "issue": {
-      "priceBandLow": 134,
-      "priceBandHigh": 142,
-      "openDate": "2026-12-22",
-      "closeDate": "2026-12-24",
+      "priceBandLow": 52,
+      "priceBandHigh": 57,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
       "exchange": [
         "NSE"
       ]
     },
     "subscription": {
-      "total": 26.540803022733627,
-      "updatedAt": "2026-12-24T10:11:27.546Z",
-      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active"
+      "total": 2.2406681818181817,
+      "updatedAt": "2026-12-28T11:15:37.980Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SFIL&type=Active"
     },
-    "sharesOffered": 20895523,
-    "sharesBid": 554583960,
-    "estimatedIssueValueCr": 296.72,
+    "sharesOffered": 26400000,
+    "sharesBid": 59153640,
+    "estimatedIssueValueCr": 150.48,
     "marketSource": "NSE",
     "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
-    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SUPREET&type=Active",
-    "fetchedAt": "2026-12-24T10:11:27.546Z"
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SFIL&type=Active",
+    "fetchedAt": "2026-12-28T11:15:37.980Z"
+  },
+  {
+    "slug": "transline-technologies-ltd-3adc2d1",
+    "companyName": "Transline Technologies Limited",
+    "symbol": "TRANSLINE",
+    "marketSegment": "mainboard",
+    "status": "open",
+    "securityType": "EQ",
+    "issue": {
+      "priceBandLow": 252,
+      "priceBandHigh": 265,
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "exchange": [
+        "NSE"
+      ]
+    },
+    "subscription": {
+      "total": 1.2799209461754624,
+      "updatedAt": "2026-12-28T11:15:37.980Z",
+      "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRANSLINE&type=Active"
+    },
+    "sharesOffered": 11334050,
+    "sharesBid": 14506688,
+    "estimatedIssueValueCr": 300.35,
+    "marketSource": "NSE",
+    "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
+    "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRANSLINE&type=Active",
+    "fetchedAt": "2026-12-28T11:15:37.980Z"
   }
 ]
