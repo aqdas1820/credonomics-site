@@ -106,3 +106,17 @@
 - **Changed files:** app/data/research-watch.ts and this release note. Homepage/research-watch/monthly-bulletin visibility, search-index inclusion and sitemap entry are data-driven; no ranking formula or navigation structure is changed.
 - **Publication evidence:** Pending exact-head tests, TypeScript, generated search index/sitemap and production build; PR merge; Vercel production READY; and public-page/source-link verification. This preparation record is not proof of live publication.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
+
+
+## BOBCARD January 2027 issuer changes — prepared 27 December 2026
+
+- **Editorial change:** Adds a data-driven Research Watch entry for BOBCARD's issuer-hosted revision notice effective 5 January 2027. It distinguishes reward-rounding exclusions, cashback-fee exclusions, minimum-redemption exclusions, DCC variant rates, EMI reward reversals and replacement-fee exceptions.
+- **Affected audience:** BOBCARD holders; Eterna/Eterna FD and HPCL Energie are called out separately. No blanket card devaluation or forex-markup statement is made.
+- **Dates:** Independent check 27 December 2026; issuer-stated effective date 5 January 2027. The PDF does not state a separate announcement/publication date, so none is inferred.
+- **Primary source:** https://media.bobcard.co.in/media/nkgjmmtc/bobcard_revision_product_features_benefits_charges-effective-050127.pdf . Issuer MITC index: https://www.bobcard.co.in/most-important-terms-and-condition .
+- **Exact base main SHA:** 3acbd6e8fe8e928fb603dc15f65d8adaecf47b7d.
+- **Rollback reference:** backup/pre-bobcard-research-20261227.
+- **Feature branch:** research-watch/bobcard-january-2027-changes-20261227.
+- **Changed file planned:** app/data/research-watch.ts. Existing Research Watch, homepage, monthly bulletin, article route, navigation, search-index and sitemap patterns are data-driven; no ranking formula or product normalized-data record is changed.
+- **Publication evidence:** Pending review of the feature-branch diff, unit tests, TypeScript, production build, PR merge, Vercel production READY and public-page/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. Automation schedules and the daily 10 AM report were not changed.
