@@ -10,5 +10,5 @@
 - **Base main SHA:** `f4a666fad0bb169838a289adb597c81f5e1836f6`.
 - **Rollback reference:** `backup/pre-dla-directory-20261229`.
 - **Feature branch:** `research-watch/rbi-digital-lending-directory-20261229`.
-- **Candidate commit:** `4784fa4fb3a8af84ed7855dba6f1aa15e54d0d01`.
+- **Feature head after content and release-note edits:** `61c38aef7a1a8ab92384da94c7397111981fa984`.
 - **Production URL:** Pending; do not treat this entry as live until the production deployment is READY and public-page/source-link checks pass.
