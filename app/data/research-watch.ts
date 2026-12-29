@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-28'
+export const WATCH_CHECKED_AT = '2026-12-29'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,37 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'canara-bank-credit-card-cash-withdrawal-limit-january-2027',
+    title: 'Canara Bank cuts individual credit-card cash limit to 20% or ₹20,000 from 1 January',
+    summary: 'From 1 January 2027, individual Canara Bank credit cardholders can withdraw cash up to 20% of the sanctioned credit limit or ₹20,000, whichever is lower. The existing limit is 50% of the sanctioned credit limit or ₹50,000, whichever is lower. The announcement revises the cash-withdrawal sub-limit; it does not state a change to the overall sanctioned credit limit.',
+    category: 'Credit cards',
+    checkedAt: '2026-12-29',
+    publishedAt: '2026-12-29',
+    eventDate: '2027-01-01',
+    dateLabel: 'Revised cash-withdrawal limit takes effect',
+    source: 'https://www.canarabank.bank.in/documents/d/guest/cc',
+    sourceLabel: 'Canara Bank: Important Public Announcement on revised credit-card cash-withdrawal limits',
+    sourceLocation: 'With effect from 01.01.2027, the Cash Withdrawal limits applicable to individual Canara Bank Credit Card holders shall stand revised: existing 50% of sanctioned credit limit or up to ₹50,000 whichever is lower; revised 20% of sanctioned credit limit or up to ₹20,000 whichever is lower. Cardholders are requested to take note of the revised limits and plan their transactions accordingly.',
+    audience: 'Individual Canara Bank credit cardholders who use, or keep the card for, ATM cash withdrawals. The announcement is for individual cardholders; corporate cards have separate wording in the bank’s MITC.',
+    facts: [
+      'Canara Bank’s public announcement was independently checked on 29 December 2026. It states the revised limit takes effect from 1 January 2027 for individual Canara Bank credit cardholders.',
+      'The cash-withdrawal limit falls from 50% of the sanctioned credit limit or ₹50,000, whichever is lower, to 20% of the sanctioned credit limit or ₹20,000, whichever is lower.',
+      'Applying the two formulas: on a sanctioned limit of ₹80,000, the cash limit falls from ₹40,000 to ₹16,000; on a sanctioned limit of ₹1,00,000 or more, it falls from the ₹50,000 cap to the ₹20,000 cap. The amount actually available can be lower if part of the limit is already used or card controls restrict cash withdrawals.',
+      'The announcement does not state any change to the overall sanctioned credit limit, and it does not announce a new cash-withdrawal fee. Canara Bank’s updated credit-card MITC separately lists a cash-withdrawal transaction fee of 3% of the transaction amount, subject to a minimum of ₹150, at Canara Bank ATMs, with finance charges from the date of withdrawal until payment — 2.5% per month for unsecured cards and 2.0% per month for secured cards — and extra charges at other banks’ ATMs.',
+      'The MITC’s tariff table states the same 20% / ₹20,000 cash advance limit for all credit cards except corporate credit cards, and separate corporate wording: 50% of the credit limit with a maximum overall limit of ₹25 lakh and a maximum cash limit of ₹25,000 per add-on card.'
+    ],
+    actions: [
+      'Do not plan emergency cash around the old ₹50,000 ceiling: from 1 January 2027 the individual-card cash limit is at most ₹20,000, and less on sanctioned limits below ₹1,00,000.',
+      'Check the cash limit shown for your own card in Canara Bank’s channels before relying on it, as an outstanding balance or card controls can leave less than the formula amount available.',
+      'Before any cash withdrawal, factor in the MITC cost: a 3% transaction fee (minimum ₹150) at Canara Bank ATMs plus finance charges from the withdrawal date until payment, with extra charges possible at other banks’ ATMs. A cash advance is not the same as an interest-free purchase.',
+      'Corporate cardholders should check their own card terms rather than applying the individual-card limit, as the MITC states separate corporate cash limits.'
+    ],
+    limits: 'Independent check: 29 December 2026. The announcement states an effective date of 1 January 2027 and covers individual Canara Bank credit cardholders; it does not state a change to the overall sanctioned credit limit or announce a new cash fee, so none is claimed here. Fee and finance-charge figures are from Canara Bank’s updated credit-card MITC, not from the announcement itself; confirm the tariff for your exact card variant, as the MITC says contents can vary by variant. Worked examples apply the published formulas to sanctioned limits and are not a guarantee of ATM availability. No card ranking formula is changed.',
+    additionalSources: [
+      { url: 'https://www.canarabank.bank.in/documents/d/guest/credit-card-mitc-english-', label: 'Canara Bank: Credit Card Most Important Terms and Conditions (MITC)' }
+    ]
+  },
   {
     slug: 'axis-atlas-miles-transfer-ratios-and-annual-fee-2027',
     title: 'Axis Bank ATLAS: miles-transfer ratios change from 1 January, annual fee rises for renewals from 1 July 2027',
