@@ -12,6 +12,45 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-digital-lending-app-directory-december-2026',
+    title: 'RBI directory lists 3,207 digital lending apps: what the listing does — and does not — verify',
+    summary: 'A Ministry of Finance update published on 28 December 2026 says the RBI public directory contained 3,207 Digital Lending Application entries as of 22 December. The directory helps borrowers check an app’s claimed association with an RBI-regulated lender, but RBI publishes lender-submitted data without independently validating or endorsing each app.',
+    category: 'Banking',
+    checkedAt: '2026-12-29',
+    publishedAt: '2026-12-29',
+    announcementDate: '2026-12-28',
+    eventDate: '2026-12-22',
+    dateLabel: 'RBI directory count snapshot: 22 December 2026; government update published 28 December',
+    source: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356125&lang=2&reg=48&v=23',
+    sourceLabel: 'Ministry of Finance / PIB: Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation',
+    sourceLocation: 'PIB release dated 28 December 2026: RBI DLA directory contained 3,207 entries as of 22 December 2026; 674 fraudulent loan applications had been blocked up to 30 November 2026; eight NBFC Certificates of Registration were cancelled during the last three years for digital-lending outsourcing violations. RBI Digital Lending Directions, 2025: paragraphs 8, 10, 12–17 and Annex I.',
+    audience: 'Consumers and families checking digital loan offers, especially where an app claims to act for a bank or NBFC. The figures are sector-wide enforcement and directory snapshots; they do not establish the status or conduct of any particular app.',
+    facts: [
+      'The Ministry of Finance published the update on 28 December 2026. It says the RBI public directory contained 3,207 Digital Lending Application (DLA) entries as of 22 December 2026. The 3,207 figure is a dated directory count, not the number of RBI-approved or independently audited apps.',
+      'The same government release says 674 fraudulent loan applications had been blocked up to 30 November 2026, and that RBI cancelled the Certificates of Registration of eight NBFCs during the preceding three years for violations relating to outsourcing in digital lending. These are separate historical enforcement figures; they do not mean that every app in the directory is fraudulent or that every cancellation occurred in 2026.',
+      'RBI’s Digital Lending Directions, 2025 say the public directory is intended to help customers verify a DLA’s claimed association with a regulated entity (RE). The directory is based on information submitted by REs through RBI’s CIMS portal and is published on an as-is basis without further RBI validation. Entries update when REs change their submissions.',
+      'RBI expressly says that inclusion in the directory does not confer registration, authorisation or endorsement by RBI. A listing is therefore a check of the reported lender-app association, not a safety certificate, approval of the app’s practices, guarantee of a loan offer, or recommendation to borrow.',
+      'The Directions require regulated lenders to remain responsible for acts and omissions of their Lending Service Providers (LSPs). They also require a Key Facts Statement (KFS) with the loan’s applicable key information, including APR, and provide a cooling-off period in which a borrower may exit by repaying principal and proportionate APR without penalty.',
+      'The Directions restrict collection and access to phone data. A DLA must not access contact lists, call logs, files, photographs or telephony functions. One-time access to camera, microphone or location is permitted only where necessary for onboarding/KYC and with explicit consent.',
+      'Where an LSP works with multiple regulated lenders, the digital view must show matching offers with the lender name, amount, tenor, APR, monthly repayment and applicable penal charges, along with a KFS link; unmatched lenders must also be disclosed. The presentation must be unbiased and must not use deceptive patterns to push one lender.',
+      'The RBI directory does not replace checking the lender’s own official website, the exact app publisher and app link, the loan KFS, the grievance officer details or the terms presented before any agreement.'
+    ],
+    actions: [
+      'Treat the RBI DLA directory only as an association cross-check. Compare the exact app name, app-store or website link and the named regulated lender with the lender’s own official website; do not rely on a logo, search advertisement, message or a directory entry alone.',
+      'Before signing any digital loan agreement, read the KFS and compare APR (the all-inclusive annual cost), amount credited, repayment schedule, penal charges and the cooling-off terms. Do not proceed if the lender identity or cost disclosures are unclear.',
+      'Do not grant an app access to contacts, call logs, files or photographs. RBI’s Directions prohibit such access for digital lending apps; camera, microphone or location access is limited to one-time onboarding/KYC use where necessary and with explicit consent.',
+      'Keep the lender’s name, KFS, signed loan documents and grievance-officer details. The regulated lender remains responsible for its LSP’s acts and omissions; raise a complaint with the regulated lender through its official channel if an app acting for it creates a problem.',
+      'If an app is listed, do not interpret that as RBI approval, endorsement, a guarantee of lawful conduct or a recommendation to take the loan. If the app or lender details do not match, do not rely on the claimed association.'
+    ],
+    limits: 'Government update published: 28 December 2026. Directory count date: 22 December 2026. Fraud-app blocking count is stated up to 30 November 2026. Independent verification: 29 December 2026. The directory is based on regulated-entity submissions and RBI expressly does not validate the submitted data; inclusion is not RBI registration, authorisation or endorsement. The 674 blocked-app and eight NBFC-cancellation figures are separate aggregate enforcement snapshots and do not establish the status of a particular app or lender. RBI’s cooling-off and data-access safeguards apply under the Digital Lending Directions to covered regulated entities and their LSP/DLA arrangements; this guide does not certify an app, assess an individual loan, or recommend borrowing. No product ranking or financial calculation is changed.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0', label: 'RBI: Reserve Bank of India (Digital Lending) Directions, 2025, 8 May 2025' },
+      { url: 'https://www.rbi.org.in/', label: 'RBI official homepage — Citizen’s Corner, “DLA’s deployed by Regulated Entities” directory' },
+      { url: 'https://data.rbi.org.in/BOE/OpenDocument/opendoc/custom.jsp?iDocID=ARfEgy.WNSVIvFfvSIVmBCw&sIDType=CUID', label: 'RBI public directory: DLA’s deployed by Regulated Entities' }
+    ]
+  },
+
+  {
     slug: 'canara-bank-credit-card-cash-withdrawal-limit-january-2027',
     title: 'Canara Bank cuts individual credit-card cash limit to 20% or ₹20,000 from 1 January',
     summary: 'From 1 January 2027, individual Canara Bank credit cardholders can withdraw cash up to 20% of the sanctioned credit limit or ₹20,000, whichever is lower. The existing limit is 50% of the sanctioned credit limit or ₹50,000, whichever is lower. The announcement revises the cash-withdrawal sub-limit; it does not state a change to the overall sanctioned credit limit.',
