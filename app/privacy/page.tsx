@@ -31,7 +31,7 @@ export default function PrivacyPage() {
         </div>
         <div className={styles.notice}>
           <Mail size={22}/>
-          <div><h2>Responsible business and contact</h2><p>CredoNomics Investment Solutions · Sole proprietorship · Dhule, Maharashtra, India. Registered business contact: <a href="mailto:credonomicsinvest@gmail.com">credonomicsinvest@gmail.com</a>; privacy and customer support: <a href="mailto:support@credonomics.in">support@credonomics.in</a>. See <Link href="/official">Official Business Identity</Link>, <Link href="/terms">Terms of Use</Link> and <Link href="/grievance-redressal">Customer Support &amp; Grievances</Link>.</p></div>
+          <div><h2>Responsible business and contact</h2><p>CredoNomics Investment Solutions · Dhule, Maharashtra, India. Registered business contact: <a href="mailto:credonomicsinvest@gmail.com">credonomicsinvest@gmail.com</a>; privacy and customer support: <a href="mailto:support@credonomics.in">support@credonomics.in</a>. See <Link href="/official">Official Business Identity</Link>, <Link href="/terms">Terms of Use</Link> and <Link href="/grievance-redressal">Customer Support &amp; Grievances</Link>.</p></div>
         </div>
       </section>
     </SiteFrame>

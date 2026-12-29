@@ -1697,7 +1697,7 @@ export const searchIndex: readonly SearchEntry[] = [
   {
     "id": "route:/official",
     "title": "Official CredoNomics Website & Channels",
-    "description": "Verify the registered business name, sole proprietorship details, contact emails and official CredoNomics channels.",
+    "description": "Verify the registered business name, business details, contact emails and official CredoNomics channels.",
     "href": "/official",
     "category": "Company",
     "source": "CredoNomics",

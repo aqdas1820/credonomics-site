@@ -7,7 +7,7 @@ import local from './official.module.css'
 export const metadata = {
   title: 'Official CredoNomics Website & Channels',
   description:
-    'Verify the registered business name, sole proprietorship details, contact emails and official CredoNomics channels.',
+    'Verify the registered business name, business details, contact emails and official CredoNomics channels.',
   alternates: { canonical: '/official' },
 }
 
@@ -53,7 +53,6 @@ export default function OfficialPage() {
           </div>
           <dl className={local.registeredBusinessGrid}>
             <div><dt>Registered business / trade name</dt><dd>{siteIdentity.alternateName}</dd></div>
-            <div><dt>Legal constitution</dt><dd>Sole proprietorship</dd></div>
             <div><dt>Business location</dt><dd>Dhule, Maharashtra, India</dd></div>
             <div><dt>Registered KYC email</dt><dd><a href="mailto:credonomicsinvest@gmail.com">credonomicsinvest@gmail.com</a></dd></div>
             <div><dt>Business support email</dt><dd><a href={`mailto:${siteIdentity.registeredBusinessEmail}`}>{siteIdentity.registeredBusinessEmail}</a></dd></div>
