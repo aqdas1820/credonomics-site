@@ -44,12 +44,6 @@ export const researchWatch: WatchItem[] = [
       { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0', label: 'RBI: Reserve Bank of India (Digital Lending) Directions, 2025, 8 May 2025' }
     ]
   },
-  { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0', label: 'RBI: Reserve Bank of India (Digital Lending) Directions, 2025, 8 May 2025' },
-      { url: 'https://www.rbi.org.in/', label: 'RBI official homepage — Citizen’s Corner, “DLA’s deployed by Regulated Entities” directory' },
-      { url: 'https://data.rbi.org.in/BOE/OpenDocument/opendoc/custom.jsp?iDocID=ARfEgy.WNSVIvFfvSIVmBCw&sIDType=CUID', label: 'RBI public directory: DLA’s deployed by Regulated Entities' }
-    ]
-  },
-
   {
     slug: 'canara-bank-credit-card-cash-withdrawal-limit-january-2027',
     title: 'Canara Bank cuts individual credit-card cash limit to 20% or ₹20,000 from 1 January',
