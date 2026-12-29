@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28T11:15:37.980Z",
+    "generatedAt": "2026-12-29T10:49:05.972Z",
     "recordCount": 4,
     "nseCount": 4,
     "bseCount": 0,
@@ -26,17 +26,17 @@
         ]
       },
       "subscription": {
-        "total": 33.74,
-        "updatedAt": "2026-12-28T11:15:37.980Z",
+        "total": 160.34,
+        "updatedAt": "2026-12-29T10:49:05.972Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=CONCEPTIA&type=Active"
       },
       "sharesOffered": 1865600,
-      "sharesBid": 62944000,
+      "sharesBid": 299128000,
       "estimatedIssueValueCr": 15.11,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=SME&symbol=CONCEPTIA&type=Active",
-      "fetchedAt": "2026-12-28T11:15:37.980Z"
+      "fetchedAt": "2026-12-29T10:49:05.972Z"
     },
     {
       "slug": "oswal-cables-ltd-3da2708",
@@ -55,17 +55,17 @@
         ]
       },
       "subscription": {
-        "total": 0.23997966310867636,
-        "updatedAt": "2026-12-28T11:15:37.980Z",
+        "total": 0.7596799065200972,
+        "updatedAt": "2026-12-29T10:49:05.972Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=OSWALCABLE&type=Active"
       },
       "sharesOffered": 29685953,
-      "sharesBid": 7124025,
+      "sharesBid": 22551822,
       "estimatedIssueValueCr": 314.67,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=OSWALCABLE&type=Active",
-      "fetchedAt": "2026-12-28T11:15:37.980Z"
+      "fetchedAt": "2026-12-29T10:49:05.972Z"
     },
     {
       "slug": "shriram-food-industry-ltd-90b5d7f",
@@ -84,17 +84,17 @@
         ]
       },
       "subscription": {
-        "total": 2.2406681818181817,
-        "updatedAt": "2026-12-28T11:15:37.980Z",
+        "total": 4.314995454545454,
+        "updatedAt": "2026-12-29T10:49:05.972Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SFIL&type=Active"
       },
       "sharesOffered": 26400000,
-      "sharesBid": 59153640,
+      "sharesBid": 113915880,
       "estimatedIssueValueCr": 150.48,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=SFIL&type=Active",
-      "fetchedAt": "2026-12-28T11:15:37.980Z"
+      "fetchedAt": "2026-12-29T10:49:05.972Z"
     },
     {
       "slug": "transline-technologies-ltd-3adc2d1",
@@ -113,17 +113,17 @@
         ]
       },
       "subscription": {
-        "total": 1.2799209461754624,
-        "updatedAt": "2026-12-28T11:15:37.980Z",
+        "total": 2.2743637093536733,
+        "updatedAt": "2026-12-29T10:49:05.972Z",
         "sourceUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRANSLINE&type=Active"
       },
       "sharesOffered": 11334050,
-      "sharesBid": 14506688,
+      "sharesBid": 25777752,
       "estimatedIssueValueCr": 300.35,
       "marketSource": "NSE",
       "sourceUrl": "https://www.nseindia.com/market-data/all-upcoming-issues-ipo",
       "issueInfoUrl": "https://www.nseindia.com/market-data/issue-information?series=EQ&symbol=TRANSLINE&type=Active",
-      "fetchedAt": "2026-12-28T11:15:37.980Z"
+      "fetchedAt": "2026-12-29T10:49:05.972Z"
     }
   ]
 }
