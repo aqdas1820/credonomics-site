@@ -12,6 +12,39 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-digital-lending-enforcement-update-december-2026',
+    title: 'RBI digital-lending enforcement update: 3,207 directory entries and 674 blocked apps',
+    summary: 'A Ministry of Finance update published on 28 December 2026 reports 3,207 entries in the RBI public Digital Lending Application directory as of 22 December, and 674 fraudulent loan applications blocked through 30 November. RBI cautions that directory entries are based on lender-submitted data and are not independently validated or endorsed by the central bank.',
+    category: 'Banking',
+    checkedAt: '2026-12-29',
+    publishedAt: '2026-12-29',
+    announcementDate: '2026-12-28',
+    eventDate: '2026-12-22',
+    dateLabel: 'Directory snapshot: 22 December 2026; government update published 28 December',
+    source: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356125&lang=2&reg=48&v=23',
+    sourceLabel: 'Ministry of Finance / PIB: Government strengthens measures to curb fraudulent digital lending applications and protect borrowers from exploitation',
+    sourceLocation: 'PIB release dated 28 December 2026: RBI DLA directory contained 3,207 entries as of 22 December 2026; 674 fraudulent loan applications had been blocked up to 30 November 2026; eight NBFC Certificates of Registration were cancelled during the last three years for digital-lending outsourcing violations. RBI Digital Lending Directions, 2025: data protection, lender accountability and DLA reporting provisions.',
+    audience: 'Consumers and families exposed to unsolicited digital-loan advertisements, messages or claims that an app is backed by a bank or NBFC. Aggregate figures do not establish the status or conduct of any particular app.',
+    facts: [
+      'The Ministry of Finance published the update on 28 December 2026. It says the RBI public directory contained 3,207 Digital Lending Application (DLA) entries as of 22 December 2026. This is a dated directory count, not the number of RBI-approved or independently audited apps.',
+      'The same government release says 674 fraudulent loan applications had been blocked up to 30 November 2026, and that RBI cancelled the Certificates of Registration of eight NBFCs during the preceding three years for violations relating to outsourcing in digital lending. These are separate aggregate enforcement figures; they do not mean every listed app is fraudulent or that every cancellation occurred in 2026.',
+      'RBI’s Digital Lending Directions, 2025 state that the public directory is based on information submitted by regulated entities through RBI’s CIMS portal and is published on an as-is basis without further RBI validation. Inclusion does not confer RBI registration, authorisation or endorsement.',
+      'A directory entry therefore is not a safety certificate, an approval of an app’s practices, a guarantee of lawful conduct or a recommendation. The data may change when a regulated entity updates its submission.',
+      'The Directions make the regulated lender responsible for acts and omissions of its Lending Service Providers. They also restrict digital lending apps from accessing contact lists, call logs, files, photographs and telephony functions. One-time camera, microphone or location access is limited to necessary onboarding/KYC use with explicit consent.',
+      'These safeguards do not mean every digital-loan offer is legitimate. The aggregate figures do not identify any particular app, prove that an app is safe, or determine whether an individual lender or app is currently compliant.'
+    ],
+    actions: [
+      'Treat unsolicited loan advertisements, messages and claims of bank/NBFC backing with caution. Do not install an unfamiliar app or share identity, contact, photo or financial information in response to an unsolicited offer.',
+      'Do not interpret a directory listing as RBI approval, endorsement or a guarantee of safety. RBI says the underlying directory data is submitted by regulated entities and is not independently validated by the central bank.',
+      'If an unfamiliar app or message requests access to contacts, call logs, files or photographs, do not grant that access. RBI’s Digital Lending Directions prohibit such access for digital lending apps.',
+      'If you receive a suspicious digital-loan message or believe your personal information is being misused, preserve the message and seek help from a trusted adult and the appropriate official cybercrime or law-enforcement channel.'
+    ],
+    limits: 'Government update published: 28 December 2026. Directory count date: 22 December 2026. Fraud-app blocking count is stated up to 30 November 2026. Independent verification: 29 December 2026. The directory is based on regulated-entity submissions and RBI expressly does not validate the submitted data; inclusion is not RBI registration, authorisation or endorsement. The 674 blocked-app and eight NBFC-cancellation figures are separate aggregate enforcement snapshots and do not establish the status of a particular app or lender. This is a consumer-safety update, not a guide to finding, selecting or obtaining a loan. No product ranking or financial calculation is changed.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0', label: 'RBI: Reserve Bank of India (Digital Lending) Directions, 2025, 8 May 2025' }
+    ]
+  },
+  {
     slug: 'canara-bank-credit-card-cash-withdrawal-limit-january-2027',
     title: 'Canara Bank cuts individual credit-card cash limit to 20% or ₹20,000 from 1 January',
     summary: 'From 1 January 2027, individual Canara Bank credit cardholders can withdraw cash up to 20% of the sanctioned credit limit or ₹20,000, whichever is lower. The existing limit is 50% of the sanctioned credit limit or ₹50,000, whichever is lower. The announcement revises the cash-withdrawal sub-limit; it does not state a change to the overall sanctioned credit limit.',
