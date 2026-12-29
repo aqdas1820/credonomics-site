@@ -1,14 +1,14 @@
 # Release notes
 
-## 2026-12-29 — RBI digital-lending directory consumer guide
+## 2026-12-29 — RBI digital-lending directory consumer-safety update
 
-- **Status:** Prepared on feature branch; production publication pending CI and deployment verification.
-- **Change:** Added a data-driven Research Watch item summarising the government’s 3,207-entry DLA directory snapshot (as of 22 December 2026) and separate enforcement figures, while explaining that RBI does not independently validate or endorse the lender-submitted directory data. The public-facing guidance is limited to consumer-safety cautions and does not provide a route to find, select or obtain loans.
-- **Checked:** 29 December 2026. **Government update published:** 28 December 2026. **Directory snapshot:** 22 December 2026. **Blocked-app figure stated through:** 30 November 2026.
+- **Release status:** PR #297 merged; Vercel production deployment reached READY on 29 December 2026. The deployment alias `www.credonomics.in` is assigned to the production deployment below. Browser-level visibility of the new article remains unconfirmed because the public web retrieval returned an internal error and the crawled Research Watch / December bulletin snapshots did not yet display this entry.
+- **Change:** Added a data-driven Research Watch item summarising the Ministry of Finance's 3,207-entry RBI Digital Lending Application directory snapshot (as of 22 December 2026) and separate enforcement figures, while explaining that RBI does not independently validate or endorse lender-submitted directory data. Public guidance is limited to consumer-safety cautions; it does not provide a route to find, select or obtain loans.
+- **Dates:** Independent check 29 December 2026; government update published 28 December 2026; directory snapshot 22 December 2026; blocked-app figure stated through 30 November 2026.
 - **Primary sources:** [Ministry of Finance / PIB release](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356125&lang=2&reg=48&v=23); [RBI Digital Lending Directions, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0).
-- **Scope safeguards:** No loan recommendation, app endorsement, product-ranking change, payments/authentication/customer-data/infrastructure change, secret change, or automation-schedule change.
-- **Base main SHA:** `f4a666fad0bb169838a289adb597c81f5e1836f6`.
-- **Rollback reference:** `backup/pre-dla-directory-20261229`.
-- **Feature branch:** `research-watch/rbi-digital-lending-directory-20261229`.
-- **Feature head after content and release-note edits:** `61c38aef7a1a8ab92384da94c7397111981fa984`.
-- **Production URL:** Pending; do not treat this entry as live until the production deployment is READY and public-page/source-link checks pass.
+- **Validation:** Vercel preview and production builds compiled successfully; 177 unit tests across 29 files passed; `tsc --noEmit --pretty false` completed without errors; Next.js generated 416 static pages; the production build route list included `/research/watch/rbi-digital-lending-enforcement-update-december-2026`; the search-index generator reported 195 entries. Existing CSS/autoprefixer and ESLint warnings remain; no build errors were reported.
+- **GitHub:** PR [#297](https://github.com/aqdas1820/credonomics-site/pull/297) merged by squash. Content PR head: `c81a384374b768aba2d17bc257b8f90591164705`. Merge / deployed commit: `931ac009be82d707819f0ed03e3f3ce627a1e54f`.
+- **Vercel:** Production deployment `dpl_HfzZhgcJTN1fxrpCnyd5UhADGxUb`, state READY, deployed commit `931ac009be82d707819f0ed03e3f3ce627a1e54f`. Production domain: [https://www.credonomics.in](https://www.credonomics.in). Research Watch route intended by the build: [https://www.credonomics.in/research/watch/rbi-digital-lending-enforcement-update-december-2026](https://www.credonomics.in/research/watch/rbi-digital-lending-enforcement-update-december-2026).
+- **Public verification limitation:** The public web retrieval of the article route returned an internal error. The crawled `/research/watch` and `/updates/2026-12` pages did not yet show the new entry, despite the production build route and alias being present. Treat public-page visibility as unconfirmed until a fresh browser-level check succeeds; this release note does not claim that the article was visibly confirmed live.
+- **Rollback:** Pre-publication main SHA `f4a666fad0bb169838a289adb597c81f5e1836f6`; rollback reference `backup/pre-dla-directory-20261229`. Post-publication evidence branch rollback reference: `backup/post-dla-evidence-20261229`.
+- **Scope safeguards:** No ranking formulas, payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. No external messages or comments were sent.
