@@ -30,7 +30,7 @@ export default function TermsPage() {
         </div>
         <div className={styles.notice}>
           <Mail size={22}/>
-          <div><h2>Business and customer contact</h2><p>CredoNomics Investment Solutions · Sole proprietorship · Dhule, Maharashtra, India. Email <a href="mailto:support@credonomics.in">support@credonomics.in</a> for customer or payment concerns. Read our <Link href="/privacy">Privacy Policy</Link>, <Link href="/grievance-redressal">Grievance Process</Link> and <Link href="/official">Business Identity</Link>.</p></div>
+          <div><h2>Business and customer contact</h2><p>CredoNomics Investment Solutions · Dhule, Maharashtra, India. Email <a href="mailto:support@credonomics.in">support@credonomics.in</a> for customer or payment concerns. Read our <Link href="/privacy">Privacy Policy</Link>, <Link href="/grievance-redressal">Grievance Process</Link> and <Link href="/official">Business Identity</Link>.</p></div>
         </div>
       </section>
     </SiteFrame>

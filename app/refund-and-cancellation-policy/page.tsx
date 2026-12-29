@@ -71,7 +71,7 @@ export default function RefundAndCancellationPolicyPage() {
           <ShieldCheck size={22} />
           <div>
             <h2>Questions about a payment?</h2>
-            <p>Contact <a href="mailto:support@credonomics.in">support@credonomics.in</a>. CredoNomics Investment Solutions is operated as a sole proprietorship in Maharashtra, India. Please also read our <Link href="/terms">Terms of Use</Link> and <Link href="/privacy">Privacy page</Link>. This policy may be updated prospectively; rights arising under applicable law remain unaffected.</p>
+            <p>Contact <a href="mailto:support@credonomics.in">support@credonomics.in</a>. CredoNomics Investment Solutions is based in Maharashtra, India. Please also read our <Link href="/terms">Terms of Use</Link> and <Link href="/privacy">Privacy page</Link>. This policy may be updated prospectively; rights arising under applicable law remain unaffected.</p>
           </div>
         </div>
       </section>
