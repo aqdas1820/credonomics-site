@@ -4455,10 +4455,6 @@ export const researchWatch: WatchItem[] = [
     source: 'https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13809',
     sourceLabel: 'RBI/2026-27/350, A.P. (DIR Series) Circular No. 32: Customer Service by Authorised Persons – Cross-border Transactions',
     sourceLocation: 'Paragraphs 2–6: extension of disclosures to all Authorised Persons by 15 January 2027; required policy contents; no customer charges for delay in adhering to FEMA regulatory guidelines; forex helpdesks and audit compliance.',
-    additionalSources: [
-      { url: 'https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63413', label: 'RBI press release, 3 December 2026: transparency in cross-border and FX transactions' },
-      { url: 'https://www.fedai.org.in/', label: 'Foreign Exchange Dealers’ Association of India (FEDAI)' }
-    ],
     audience: 'Individuals and businesses using foreign-exchange or cross-border services through RBI-authorised persons, including authorised dealer banks and other FEMA-authorised providers. The disclosure must be checked for the exact service and provider; bank charges, documents and processing steps may differ.',
     facts: [
       'RBI issued A.P. (DIR Series) Circular No. 32, RBI/2026-27/350, on 29 December 2026. Independent verification date: 30 December 2026. The circular directs all Authorised Persons (APs) to publish the required customer-service information on their websites by 15 January 2027.',
