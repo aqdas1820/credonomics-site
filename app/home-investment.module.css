@@ -261,13 +261,13 @@
 }
 
 .primaryButton {
-  color: #03110b;
+  color: var(--cn-on-accent);
   background: var(--green);
   border: 1px solid var(--green);
 }
 
 .primaryButton:hover {
-  background: #63efb7;
+  background: var(--green2);
   transform: translateY(-1px);
 }
 

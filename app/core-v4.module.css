@@ -4577,7 +4577,7 @@
 @media(max-width:880px){.siteShell .globalHeaderActions>a{min-width:32px}.siteShell .globalNavOpen{max-height:calc(100dvh - 150px);overflow-y:auto}.siteShell .globalNav a{min-height:44px;font-size:14px}.siteShell .globalNavOpen{animation:cn-menu-in 200ms var(--cn-ease-out)}}
 @keyframes cn-menu-in{from{transform:translateY(-8px)}to{transform:none}}
 .siteShell .mobileUtility{display:none}
-@media(max-width:1100px){
+@media(max-width:1250px){
   .siteShell .globalHeaderInner{position:relative;grid-template-columns:auto 1fr auto}
   .siteShell .globalNav{display:none;position:absolute;z-index:170;top:calc(100% + 8px);left:0;right:0;padding:8px;flex-direction:column;align-items:stretch;gap:3px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--cn-shadow);max-height:calc(100dvh - 150px);overflow-y:auto}
   .siteShell .globalNavOpen{display:flex}

@@ -118,13 +118,12 @@ export default function FamilyEventPoster() {
             {countdown?.live ? 'The gathering day is here.' : 'Counting down to the gathering day (IST).'}
           </p>
 
-          <div className={styles.chips} role="tablist" aria-label="Session topics">
+          <div className={styles.chips} role="group" aria-label="Session topics">
             {TOPICS.map((topic, index) => (
               <button
                 key={topic.label}
                 type="button"
-                role="tab"
-                aria-selected={activeTopic === index}
+                aria-pressed={activeTopic === index}
                 className={activeTopic === index ? styles.chipActive : styles.chip}
                 onClick={() => setActiveTopic(index)}
                 onMouseEnter={() => setActiveTopic(index)}
@@ -151,7 +150,7 @@ export default function FamilyEventPoster() {
             CredoNomics Investment Solutions. Educational content only. Not investment advice.
           </p>
           <p className={styles.footerLine}>
-            credonomics.in&nbsp;|&nbsp;support@credonomics.in&nbsp;|&nbsp;02562455327
+            <span>credonomics.in</span><span aria-hidden>|</span><span>support@credonomics.in</span><span aria-hidden>|</span><span>02562455327</span>
           </p>
           <div className={styles.stats} aria-hidden>
             <div className={styles.stat}><b>25–30</b><span>Family members</span></div>

@@ -24,18 +24,18 @@
 .chip,.chipActive{border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;cursor:pointer;transition:all .22s ease}
 .chip{background:rgba(255,255,255,.07);color:#dbeafe;border:1.5px solid rgba(148,197,255,.35)}
 .chip:hover{transform:translateY(-2px);border-color:#35d1c7;color:#ffffff;background:rgba(53,209,199,.14);box-shadow:0 10px 22px rgba(0,0,0,.3)}
-.chipActive{background:linear-gradient(120deg,#0aa9ad,#2875f4 60%,#7c3aed);color:#ffffff;border:1.5px solid transparent;transform:translateY(-2px);box-shadow:0 14px 30px rgba(40,117,244,.45)}
+.chipActive{background:linear-gradient(120deg,#087f8c,#1d63d8 60%,#7c3aed);color:#ffffff;border:1.5px solid transparent;transform:translateY(-2px);box-shadow:0 14px 30px rgba(40,117,244,.45)}
 .chip:focus-visible,.chipActive:focus-visible,.primaryButton:focus-visible,.secondaryButton:focus-visible{outline:2px solid #35d1c7;outline-offset:3px}
 .topicDetail{margin:18px 0 0;min-height:56px;font-size:15px;line-height:1.6;color:#c3d5ea;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-left:3px solid #35d1c7;border-radius:14px;padding:14px 17px;backdrop-filter:blur(8px)}
 .topicDetail strong{color:#ffffff}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
 .primaryButton,.secondaryButton{display:inline-flex;align-items:center;gap:9px;border-radius:999px;padding:14px 24px;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;transition:transform .22s ease,box-shadow .22s ease,background .22s ease}
-.primaryButton{background:linear-gradient(120deg,#0aa9ad,#2875f4 60%,#7c3aed);color:#ffffff;border:none;box-shadow:0 16px 36px rgba(40,117,244,.45)}
+.primaryButton{background:linear-gradient(120deg,#087f8c,#1d63d8 60%,#7c3aed);color:#ffffff;border:none;box-shadow:0 16px 36px rgba(40,117,244,.45)}
 .secondaryButton{background:rgba(255,255,255,.09);color:#ffffff;border:1.5px solid rgba(255,255,255,.4);backdrop-filter:blur(8px)}
 .secondaryButton:hover{background:rgba(255,255,255,.17);border-color:#ffffff}
 .primaryButton:hover,.secondaryButton:hover{transform:translateY(-3px);box-shadow:0 20px 42px rgba(0,0,0,.4)}
 .note{margin:24px 0 7px;font-size:13.5px;line-height:1.6;color:#9db8d4}
-.footerLine{margin:0;font-size:13px;font-weight:700;color:#dbeafe}
+.footerLine{display:flex;flex-wrap:wrap;gap:4px 10px;margin:0;font-size:13px;font-weight:700;color:#dbeafe}.footerLine span{white-space:nowrap}
 .stats{display:flex;gap:0;margin-top:26px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
 .stat{flex:1}
 .stat+.stat{border-left:1px solid rgba(255,255,255,.14);padding-left:20px}
@@ -54,4 +54,5 @@
 .marquee:hover .marqueeTrack{animation-play-state:paused}
 @keyframes scroll{to{transform:translateX(-50%)}}
 @media(max-width:900px){.shell{--pad:22px;grid-template-columns:1fr;padding-bottom:30px}.posterWrap{order:-1}.posterInner{height:56vw;max-height:300px}.unit{min-width:66px;flex:1}.unit strong{font-size:27px}.stats{gap:8px}.stat+.stat{padding-left:14px}}
+@media(max-width:480px){.countdown{flex-wrap:nowrap;gap:7px}.unit{min-width:0;flex:1;padding:12px 4px 10px}.unit strong{font-size:22px}.unit span{font-size:8.5px;letter-spacing:.08em}}
 @media(prefers-reduced-motion:reduce){.unit,.chip,.chipActive,.primaryButton,.secondaryButton,.posterInner:after{transition:none}.eyebrow i,.marqueeTrack,.unit.tick strong{animation:none}}

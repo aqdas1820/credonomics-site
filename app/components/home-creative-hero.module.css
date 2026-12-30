@@ -37,11 +37,11 @@
 .ipoCard{right:0;top:158px;animation-delay:-2s;animation-duration:9s}
 .toolsCard{left:20px;bottom:31px;animation-delay:-4s;animation-duration:7.5s}
 .visualCaption{position:absolute;right:0;bottom:2px;font-size:9px;font-weight:830;color:#89a7b2;letter-spacing:.16em}
-.ribbon{overflow:hidden;padding:13px 0;margin:16px 0 6px;color:#92adb2;border-top:1px solid rgba(126,218,180,.13);border-bottom:1px solid rgba(126,218,180,.13);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.ribbon{overflow:hidden;padding:13px 0;margin:16px 0 6px;color:var(--cn-muted);border-top:1px solid var(--cn-border);border-bottom:1px solid var(--cn-border);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .ribbonTrack{display:flex;width:max-content;animation:none}
 .ribbonSet{display:flex;align-items:center;gap:34px;flex:0 0 auto;padding-right:34px}
 .ribbonSet span{display:flex;align-items:center;gap:14px;font-size:10px;white-space:nowrap;font-weight:850;letter-spacing:.18em}
-.ribbonSet i{display:block;width:5px;height:5px;border-radius:50%;background:#5fdca9}
+.ribbonSet i{display:block;width:5px;height:5px;border-radius:50%;background:var(--cn-cyan)}
 @keyframes copyIn{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -9px}}
 @keyframes breathe{50%{box-shadow:0 0 0 21px rgba(102,239,183,.055),0 0 90px rgba(58,231,170,.3)}}
