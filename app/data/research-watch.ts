@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-29'
+export const WATCH_CHECKED_AT = '2026-12-30'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,36 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'kotak-credit-card-redemption-and-rail-toll-fees-january-2027',
+    title: 'Kotak adds ₹99 reward-redemption fee and 1% rail/toll fees from 10 January',
+    summary: 'Kotak Mahindra Bank’s updated credit-card MITC charges ₹99 plus GST for each reward redemption from 10 January 2027, with six exempt cards, and adds a 1% fee on cumulative passenger-railway and toll/bridge spends above ₹25,000 in a statement cycle. Spends in ten categories also stop counting towards annual-fee waivers on 15 named cards, and the IndianOil Kotak fee-waiver spend is set at ₹1,50,000 a year from 1 January 2027.',
+    category: 'Credit cards',
+    checkedAt: '2026-12-30',
+    publishedAt: '2026-12-30',
+    announcementDate: '2026-12-01',
+    eventDate: '2027-01-10',
+    dateLabel: 'Redemption, rail/toll and fee-waiver changes take effect; IndianOil Kotak waiver spend applies from 1 January 2027',
+    source: 'https://www.kotak.bank.in/content/dam/Kotak/files/english-rcas.pdf',
+    sourceLabel: 'Kotak Mahindra Bank: Credit Card Most Important Terms and Conditions (MITC), updated 1 December 2026',
+    sourceLocation: 'MITC fee schedule: effective 10 January 2027, a fee of ₹99 per instance of redemption will be billed in the monthly credit card statement (not applicable on White Reserve, Kotak Private, Kotak Solitaire, Kotak Infinite, Zepto and Kotak Signature); a fee of 1% on cumulative toll and bridge spends exceeding ₹25,000 in a statement cycle and on cumulative passenger railway spends exceeding ₹25,000 per statement cycle (not applicable on White Reserve, Kotak Private, Kotak Solitaire, Kotak Infinite and Kotak Signature); footnote 2 excludes ten spend categories from fee-waiver calculation on 15 named cards effective 10 January 2027; fee table lists IndianOil Kotak annual fee ₹449 with waiver at minimum retail spends of ₹1,50,000 in a year effective 1 January 2027; footnote 6 states GST applies on all fees and charges.',
+    audience: 'Kotak Mahindra Bank credit cardholders who redeem reward points, book passenger-railway travel or pay tolls on the card, or rely on spend-based annual-fee waivers. Exemptions differ by fee, so check your exact card variant.',
+    facts: [
+      'Kotak’s MITC, updated 1 December 2026 and independently checked on 30 December 2026, states that from 10 January 2027 a fee of ₹99 per instance of reward redemption will be billed in the monthly credit card statement. GST applies on fees and charges, so the billed amount is ₹99 plus GST per redemption.',
+      'The redemption fee does not apply on White Reserve, Kotak Private, Kotak Solitaire, Kotak Infinite, Zepto and Kotak Signature credit cards. It is a flat per-redemption fee, so it takes a larger share of a small redemption than of a large one.',
+      'From the same date, a fee of 1% applies on cumulative toll and bridge spends exceeding ₹25,000 in a statement cycle, and a fee of 1% applies on cumulative passenger railway spends exceeding ₹25,000 per statement cycle. These two fees do not apply on White Reserve, Kotak Private, Kotak Solitaire, Kotak Infinite and Kotak Signature cards; Zepto is not on this exemption list.',
+      'Also from 10 January 2027, rent, wallet, utility, education, railways, toll, online skill-based gaming, agricultural services, contractor and B2B spends are excluded when Kotak calculates spend-based annual-fee waivers for 15 named cards: Zepto, Kotak Air, Kotak Cashback+, Kotak Cashback+ Prime, Kotak Air+, Kotak Air+ Prime, White, Zen, Mojo, League, IndianOil (IOCL), Privy League Signature, Royale Signature, Kotak 811 and Urbane. Categories are identified by merchant category codes.',
+      'Separately, the MITC fee table lists the IndianOil Kotak Credit Card annual fee at ₹449, waived at minimum retail spends of ₹1,50,000 in a year, effective 1 January 2027.',
+      'The MITC also states that from 10 January 2027 passenger railways, tolls and bridges, agricultural services, contractor and B2B transactions will not be considered while calculating eligible spends for milestone benefits.'
+    ],
+    actions: [
+      'If you already planned to redeem Kotak reward points and your card is not exempt, redeeming before 10 January 2027 avoids the new per-redemption fee; after that date, fewer and larger redemptions reduce how often the flat fee is paid. Check point expiry before waiting.',
+      'Check whether your card is on each exemption list separately: Zepto is exempt from the redemption fee but not from the rail/toll fees.',
+      'If you rely on a spend-based annual-fee waiver on one of the 15 named cards, recalculate your qualifying spend without the ten excluded categories before your anniversary year ends.',
+      'Heavy railway or toll spenders should track cumulative spends within each statement cycle against the ₹25,000 thresholds and check the first statement after 10 January 2027 for how the fee is billed.'
+    ],
+    limits: 'Independent check: 30 December 2026 against Kotak Mahindra Bank’s MITC updated 1 December 2026. The MITC states the ₹99 redemption fee and that GST applies on fees and charges; it does not state a GST-inclusive total, so none is claimed as a bank figure. The rail/toll wording sets ₹25,000 cumulative thresholds per statement cycle; confirm on your first statement after 10 January 2027 whether the 1% is billed on the amount above the threshold. Exemption lists differ by fee and are reproduced exactly as stated. No card ranking formula is changed before the effective dates.'
+  },
   {
     slug: 'rbi-digital-lending-enforcement-update-december-2026',
     title: 'RBI digital-lending enforcement update: 3,207 directory entries and 674 blocked apps',
