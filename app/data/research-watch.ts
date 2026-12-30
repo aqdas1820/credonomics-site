@@ -4441,7 +4441,7 @@ export const researchWatch: WatchItem[] = [
       'Do not pay an agent or third party to file an RBI Ombudsman complaint. The Scheme is cost-free. RBI’s 14448 contact centre provides procedural guidance and status assistance; it is not the complaint-filing channel.'
     ],
     limits: 'RBI report publication date: 2 December 2026. Independent check: 28 December 2026. Reported period: FY 2025-26 (1 April 2025–31 March 2026), under RB-IOS 2021. RB-IOS 2026 applies to complaints received from 1 July 2026; its coverage, exclusions and filing conditions must be checked separately. The 96.36% disposal rate includes 21,637 complaints pending from the prior year and is not a customer-success rate. Complaint-category shares do not indicate individual outcomes. The 2026 Scheme compensation figures are maximum limits, not guaranteed awards. This guide does not determine whether a particular entity, product or complaint is maintainable, or promise a refund, compensation or resolution.'
-  },,
+  },
   {
     slug: 'rbi-cross-border-authorised-person-disclosures-january-2027',
     title: 'RBI sets 15 January deadline for forex providers to publish service charges, documents and grievance routes',
