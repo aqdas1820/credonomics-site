@@ -142,7 +142,7 @@
 - **Editorial change:** Adds a data-driven Research Watch guide for RBI/2026-27/350, A.P. (DIR Series) Circular No. 32, dated 29 December 2026. It extends the 3 December disclosure initiative from AD Category-I banks to all Authorised Persons under FEMA.
 - **Consumer scope:** Providers must publish, by 15 January 2027, transaction-specific documentation requirements, approval process/authority, charges, processing timelines and grievance escalation routes. Forex helpdesks are required at branches dealing with cross-border services and at centralised processing centres, on all working days.
 - **Important limitation:** RBI prohibits customer charges for delays in adhering to regulatory guidelines prescribed under FEMA. This is not described as a blanket waiver of all service, intermediary or correspondent charges, nor as an automatic compensation entitlement. No uniform fee cap, exchange-rate guarantee or transaction approval is inferred.
-- **Primary sources:** https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13809 ; https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63413 ; https://www.fedai.org.in/ .
+- **Primary sources:** https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13809 ; https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111 ; https://www.fedai.org.in/ .
 - **Dates:** Circular/announcement 29 December 2026; independent check 30 December 2026; provider website-disclosure deadline 15 January 2027.
 - **Exact base main SHA:** 77ebcf2b8159e99c7899d4c302cc18cd3519dfa1.
 - **Rollback reference:** backup/pre-rbi-cross-border-customer-service-20261230.
