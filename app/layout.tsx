@@ -1,6 +1,7 @@
 import { mergeRootMetadata } from './seo/site'
 import SiteStructuredData from './components/SiteStructuredData'
 import WhatsAppSupport from './components/WhatsAppSupport'
+import CredoAssistant from './components/CredoAssistant'
 import './globals.css'
 import './midnight.css'
 import type { Metadata, Viewport } from 'next'
@@ -159,6 +160,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />        {children}
         <WhatsAppSupport />
+        <CredoAssistant />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(entityGraph) }}
