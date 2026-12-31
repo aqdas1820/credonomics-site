@@ -4442,6 +4442,37 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'RBI report publication date: 2 December 2026. Independent check: 28 December 2026. Reported period: FY 2025-26 (1 April 2025–31 March 2026), under RB-IOS 2021. RB-IOS 2026 applies to complaints received from 1 July 2026; its coverage, exclusions and filing conditions must be checked separately. The 96.36% disposal rate includes 21,637 complaints pending from the prior year and is not a customer-success rate. Complaint-category shares do not indicate individual outcomes. The 2026 Scheme compensation figures are maximum limits, not guaranteed awards. This guide does not determine whether a particular entity, product or complaint is maintainable, or promise a refund, compensation or resolution.'
   },
+  {
+    slug: 'rbi-cross-border-authorised-person-disclosures-january-2027',
+    title: 'RBI sets 15 January deadline for forex providers to publish service charges, documents and grievance routes',
+    summary: 'RBI’s 29 December circular extends standardised cross-border service disclosures to all Authorised Persons under FEMA. By 15 January 2027, covered providers must publish documents, approval process, charges, processing timelines and grievance escalation details; they must not charge customers for delays in following FEMA regulatory guidelines.',
+    category: 'Banking',
+    checkedAt: '2026-12-30',
+    publishedAt: '2026-12-30',
+    announcementDate: '2026-12-29',
+    eventDate: '2027-01-15',
+    dateLabel: 'Website disclosures due from Authorised Persons',
+    source: 'https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13809',
+    sourceLabel: 'RBI/2026-27/350, A.P. (DIR Series) Circular No. 32: Customer Service by Authorised Persons – Cross-border Transactions',
+    sourceLocation: 'Paragraphs 2–6: extension of disclosures to all Authorised Persons by 15 January 2027; required policy contents; no customer charges for delay in adhering to FEMA regulatory guidelines; forex helpdesks and audit compliance.',
+    audience: 'Individuals and businesses using foreign-exchange or cross-border services through RBI-authorised persons, including authorised dealer banks and other FEMA-authorised providers. The disclosure must be checked for the exact service and provider; bank charges, documents and processing steps may differ.',
+    facts: [
+      'RBI issued A.P. (DIR Series) Circular No. 32, RBI/2026-27/350, on 29 December 2026. Independent verification date: 30 December 2026. The circular directs all Authorised Persons (APs) to publish the required customer-service information on their websites by 15 January 2027.',
+      'This expands the 3 December 2026 transparency step. RBI had earlier advised all Authorised Dealer Category-I banks to publish service details on their websites. The 29 December circular now directs all APs to ensure similar disclosures, not only AD Category-I banks.',
+      'For each type of cross-border transaction, APs must put in place policies covering documentation requirements, the approval process and approving authority, charges, processing timelines, and an escalation matrix or grievance-redressal mechanism.',
+      'RBI expressly says APs must not levy charges on customers for delays in adherence to regulatory guidelines prescribed under FEMA, 1999. This is limited to charges for delays in complying with those regulatory guidelines; it should not be described as a blanket waiver of every bank, correspondent, intermediary, service or customer-requested delay charge.',
+      'APs must train customer-service staff and establish helpdesks at each branch dealing with forex and cross-border services, as well as at foreign-exchange centralised processing centres. The helpdesks must be available on all working days and their availability must be widely publicised.',
+      'APs must use internal or concurrent audit mechanisms to check compliance with documentation, timelines, charges and related service requirements.',
+      'The circular is issued under FEMA, 1999. It does not create a common forex fee cap, guarantee a particular exchange rate, make every transaction eligible for approval, or set one universal processing time for all providers and transaction types.'
+    ],
+    actions: [
+      'Before submitting a cross-border payment, remittance, export/import or other forex request, check the provider’s official website for the exact service row and save the current disclosure showing required documents, approval authority, charges, processing timeline and grievance escalation contact.',
+      'If the provider’s disclosure is missing or unclear after 15 January 2027, ask the provider in writing for the applicable policy and the relevant forex helpdesk contact. Keep the application reference and dated correspondence.',
+      'When a transaction is delayed, ask the provider to identify the reason and any charge separately. The circular prohibits charges for delays in adhering to FEMA regulatory guidelines; do not assume this removes unrelated or separately disclosed charges.',
+      'Use the stated escalation matrix for a rejection or delay and retain the service request, document-submission proof, fee schedule and responses. Check the applicable RBI complaint route separately if the issue remains unresolved.'
+    ],
+    limits: 'Circular date/announcement: 29 December 2026. Independent check: 30 December 2026. Website disclosure deadline: 15 January 2027. The circular applies to all Authorised Persons under FEMA, 1999; it is not a general direction to every fintech or unregulated provider. Required disclosures are service-specific and may differ by provider. The no-charge provision concerns customer charges for delays in adherence to regulatory guidelines prescribed under FEMA; it is not a blanket ban on all transaction, intermediary, correspondent-bank, exchange-rate or other disclosed charges, and does not establish automatic compensation for delay. The circular does not prescribe uniform fees, exchange rates, approvals or service timelines.'
+  }
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {

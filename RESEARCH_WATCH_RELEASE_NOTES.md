@@ -135,3 +135,18 @@
 - **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven article, Research Watch, homepage, monthly bulletin, search-index and sitemap patterns are used; no ranking formula or card/fund valuation is changed.
 - **Publication evidence:** Pending PR review, exact-head unit tests, TypeScript, generated search-index/sitemap, production build, merge, Vercel production READY, and public-page/source-link verification. This preparation entry is not proof of live publication.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
+
+
+## 2026-12-30 — RBI extends cross-border customer-service disclosures to all Authorised Persons
+
+- **Editorial change:** Adds a data-driven Research Watch guide for RBI/2026-27/350, A.P. (DIR Series) Circular No. 32, dated 29 December 2026. It extends the 3 December disclosure initiative from AD Category-I banks to all Authorised Persons under FEMA.
+- **Consumer scope:** Providers must publish, by 15 January 2027, transaction-specific documentation requirements, approval process/authority, charges, processing timelines and grievance escalation routes. Forex helpdesks are required at branches dealing with cross-border services and at centralised processing centres, on all working days.
+- **Important limitation:** RBI prohibits customer charges for delays in adhering to regulatory guidelines prescribed under FEMA. This is not described as a blanket waiver of all service, intermediary or correspondent charges, nor as an automatic compensation entitlement. No uniform fee cap, exchange-rate guarantee or transaction approval is inferred.
+- **Primary sources:** https://rbi.org.in/SCRIPTs/BS_CircularIndexDisplay.aspx?Id=13809 ; https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64111 ; https://www.fedai.org.in/ .
+- **Dates:** Circular/announcement 29 December 2026; independent check 30 December 2026; provider website-disclosure deadline 15 January 2027.
+- **Exact base main SHA:** 77ebcf2b8159e99c7899d4c302cc18cd3519dfa1.
+- **Rollback reference:** backup/pre-rbi-cross-border-customer-service-20261230.
+- **Feature branch:** research-watch/rbi-cross-border-customer-service-20261230.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven Research Watch, homepage, monthly bulletin, article, search-index and sitemap patterns are used. No ranking formula or normalized card/fund value is changed.
+- **Publication evidence:** Pending exact-head tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY and public-page/source-link verification. This preparation entry is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. No automation schedule changed; daily 10 AM research report preserved. No external messages or comments sent.
