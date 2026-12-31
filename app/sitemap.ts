@@ -51,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/shipping-and-delivery-policy`, lastModified: new Date('2026-11-01T00:00:00+05:30'), priority: 0.55 },
     { url: `${base}/grievance-redressal`, lastModified: new Date('2026-11-01T00:00:00+05:30'), priority: 0.55 },
     { url: `${base}/contact`, lastModified: updated, priority: 0.68 },
+    { url: `${base}/support`, lastModified: updated, priority: 0.68 },
   ]
 
   for (const category of cardCategories) {
