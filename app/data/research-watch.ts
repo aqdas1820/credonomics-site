@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-30'
+export const WATCH_CHECKED_AT = '2026-12-31'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,40 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'sebi-online-bond-platform-advertisement-code-april-2027',
+    title: 'SEBI: online bond platform ads must warn “fixed returns are not guaranteed” from 8 April 2027',
+    summary: 'SEBI’s 29 December 2026 advertisement code for Online Bond Platform Providers (OBPPs) takes effect on 8 April 2027, in addition to the Common Advertisement Code. Debt-security ads must carry a standard warning that fixed returns are not guaranteed and investments carry market, credit and default risks; ads for a specific available security must show issuer, tenor, rating and Credit Risk-o-meter, secured/unsecured status, clean and dirty price, yield to maturity and coupon as of a stated date. Phrases such as “passive income” may be used only generically, a return range must not highlight the higher end, and platforms must not advertise their own inventory or holdings.',
+    category: 'Markets',
+    checkedAt: '2026-12-31',
+    publishedAt: '2026-12-31',
+    announcementDate: '2026-12-29',
+    eventDate: '2027-04-08',
+    dateLabel: 'OBPP Advertisement Code takes effect',
+    source: 'https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html',
+    sourceLabel: 'SEBI Circular HO/17/48/(7)2026-DDHS-SEC1/I/29183/2026: Advertisement Code for Online Bond Platform Providers (OBPPs)',
+    sourceLocation: 'SEBI circular dated 29 December 2026, paragraphs 1–5 and Annexure XXIC paragraphs 1–9; effective 8 April 2027, substituting Annexure XXIC of the NCS Master Circular dated 15 October 2025.',
+    additionalSources: [
+      { url: 'https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html', label: 'SEBI Circular HO/38/14/(8)2026-MIRSD-POD/I/28230/2026 dated 18 December 2026: Common Advertisement Code that OBPPs must also comply with' }
+    ],
+    audience: 'Retail investors who see advertisements from online bond platforms for corporate bonds and other debt securities, including securitised debt instruments and market-linked debentures.',
+    facts: [
+      'SEBI issued the circular on 29 December 2026. Its provisions come into force on 8 April 2027 and substitute the OBPP Advertisement Code in Annexure XXIC of the NCS Master Circular dated 15 October 2025. OBPPs must also comply with the Common Advertisement Code under Chapter IIID of the SEBI (Intermediaries) Regulations, 2008 and SEBI’s 18 December 2026 circular.',
+      'Every advertisement related to debt securities must disclose, in a legible font: “Fixed returns are not guaranteed returns. Investments in debt securities are subject to market, credit and default risks. Read all offer related documents carefully.”',
+      'Separate disclaimers apply to securitised debt instruments, described as complex instruments subject to credit, market, default, servicer and pool concentration risks, and to market-linked debentures, described as hybrid debt securities with derivative exposure to an underlying market benchmark and market, credit and default risks.',
+      'An advertisement giving information about an available security on the platform must include, as of a specified date: the issuer’s name; tenor; credit-rating details (rating, rating date, any change in rating and in rating agency) through a hyperlink to the rating rationale or press release, plus the Credit Risk-o-meter; whether the security is secured or unsecured; clean price and dirty price, if applicable; yield to maturity; coupon; and a statement of the information date with a website hyperlink or QR code for more information.',
+      'OBPPs may use the phrases “Fixed Returns”, “Returns are predictable”, “Passive Income” and “Market volatility”, but “Returns are predictable”, “Passive Income” and “Market Volatility” may be used only in a generic, non-promissory manner that does not imply assured or guaranteed returns, with the disclosure “Terms used describe the general nature of debt securities.” alongside the standard warning.',
+      'Where a range of fixed returns is mentioned, the range must be shown in the same font size and format without highlighting or giving undue prominence to the higher limit, with the added disclaimer “Range of coupon rates of debt securities available on the platform.”',
+      'Advertisements must not contain any representation about the OBPP’s inventory or holdings in any debt-security ISINs. A platform that chooses to disclose inventory to clients may do so only on its website, showing the total bonds/securities issued by the issuer, the number or percentage initially acquired (split between primary issuance and secondary purchase), and its current holding as on a stated date.'
+    ],
+    actions: [
+      'From 8 April 2027, treat “fixed returns”, “predictable returns” or “passive income” in a bond-platform ad as a description of debt securities in general, not a promise that a specific bond will pay in full or on time; look for the standard warning in the ad itself.',
+      'When an ad promotes a specific bond, check the issuer, tenor, credit rating and rating date, Credit Risk-o-meter, secured or unsecured status, clean and dirty price, yield to maturity, coupon and the date the information is as of — and read the offer documents before investing.',
+      'If an ad shows a return range, judge the whole range, not only the higher end, and note the coupon-range disclaimer; a coupon is not the same as the yield you earn at the price you pay.',
+      'Do not treat a platform’s own holdings as an endorsement: from the effective date, inventory cannot be advertised, and any inventory disclosure belongs on the platform’s website with the prescribed details.'
+    ],
+    limits: 'Announcement date: 29 December 2026. Independent check: 31 December 2026. Effective date: 8 April 2027. The code governs advertisements by Online Bond Platform Providers and sits on top of the Common Advertisement Code; it does not make any bond, coupon or yield guaranteed, does not rate or approve any security, and does not change the terms of securities already held. Yield to maturity in an ad is as of the stated date and assumes scheduled payments; it is not an assured return. No specific platform or security is recommended here.'
+  },
   {
     slug: 'kotak-credit-card-redemption-and-rail-toll-fees-january-2027',
     title: 'Kotak adds ₹99 reward-redemption fee and 1% rail/toll fees from 10 January',
