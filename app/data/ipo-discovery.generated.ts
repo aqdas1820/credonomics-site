@@ -2,7 +2,7 @@
 import type { IpoDiscoveryRecord } from './ipo-types'
 
 export const ipoDiscoveryMeta = {
-  "generatedAt": "2026-12-30T10:37:53.569Z",
+  "generatedAt": "2026-12-31T10:41:43.777Z",
   "source": "SEBI Public Issues",
   "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
   "recordCount": 49,
@@ -19,7 +19,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/s-d-international-limited-addendum-to-drhp_106515.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-29T10:49:18.533Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "absolute-projects-india-limited-addendum-c2d2ae",
@@ -30,7 +30,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/absolute-projects-india-limited-addendum-to-drhp_106448.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-24T10:11:39.545Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "cotec-healthcare-limited-addendum-ddc9dc",
@@ -41,7 +41,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/cotec-healthcare-limited-addendum-to-drhp_106388.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-21T10:25:37.974Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "eco-fuel-systems-india-limited-rhp-dbdf47",
@@ -74,7 +74,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/inox-air-products-limited-addendum-to-drhp_106339.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-18T09:28:21.450Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "neolite-zkw-lightings-limited-corrigendum-8edc85",
@@ -85,7 +85,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/neolite-zkw-lightings-limited-corrigendum-to-drhp_106288.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-15T22:56:52.562Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "oswal-cables-limited-addendum-91b504",
@@ -96,7 +96,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-drhp_106389.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-21T10:25:37.974Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "phonepe-limited-corrigendum-5da679",
@@ -107,7 +107,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-09T16:28:44.660Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "vardaan-biotech-limited-corrigendum-3bad38",
@@ -118,7 +118,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/vardaan-biotech-limited-corrigendum-to-drhp_106378.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-12-21T10:25:37.974Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "master-chains-n-jewels-limited-addendum-e65243",
@@ -129,7 +129,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/master-chains-n-jewels-limited-addendum-to-drhp_103301.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-27T12:06:29.624Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "pride-hotels-limited-addendum-7bb675",
@@ -140,7 +140,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/pride-hotels-limited-addendum-to-the-drhp_105935.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-23T12:22:55.024Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "chartered-speed-limited-addendum-to-the-drhp-addendum-f3e670",
@@ -151,7 +151,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/chartered-speed-limited-addendum-to-the-drhp_105815.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-19T11:31:07.437Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "eldorado-agritech-limited-addendum-9f1ce7",
@@ -162,7 +162,7 @@ export const ipoDiscovery: IpoDiscoveryRecord[] = [
     "documentUrl": "https://www.sebi.gov.in/filings/public-issues/nov-2026/eldorado-agritech-limited-addendum-to-the-drhp_105811.html",
     "sourceUrl": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&smid=10&ssid=15",
     "firstSeen": "2026-11-19T11:31:07.437Z",
-    "lastSeen": "2026-12-30T10:37:53.569Z"
+    "lastSeen": "2026-12-31T10:41:43.777Z"
   },
   {
     "id": "learnfluence-education-limited-addendum-9a3266",
