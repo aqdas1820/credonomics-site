@@ -12,6 +12,41 @@ type Response = {
   error?: { message?: string };
 };
 
+function pillClass(changePercent: number | null) {
+  if (changePercent === null) return styles.neutral;
+  return changePercent >= 0 ? styles.positive : styles.negative;
+}
+
+function pillArrow(changePercent: number | null) {
+  if (changePercent === null) return "";
+  return changePercent >= 0 ? "▲ " : "▼ ";
+}
+
+function PercentPill({ value }: { value: number | null }) {
+  return (
+    <em className={`${styles.pill} ${pillClass(value)}`}>
+      {pillArrow(value)}
+      {formatPercent(value, "N/A")}
+    </em>
+  );
+}
+
+function SkeletonCard({ title }: { title: string }) {
+  return (
+    <div className={styles.card}>
+      <p className={styles.subhead}>{title}</p>
+      <ul className={styles.trends}>
+        {[0, 1, 2].map((row) => (
+          <li key={row}>
+            <span className={`${styles.skeleton} ${styles.skeletonName}`} />
+            <strong className={`${styles.skeleton} ${styles.skeletonValue}`} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function HomeMarketPulse() {
   const [result, setResult] = useState<Response | null>(null);
 
@@ -31,45 +66,25 @@ export default function HomeMarketPulse() {
   if (!result) {
     return (
       <div className={styles.pulsePanel} data-cm-reveal aria-busy="true">
-        <div className={styles.copy}>
-          <span className={styles.sectionEyebrow}>MARKET PULSE</span>
-          <h2>Loading market pulse…</h2>
-          <div aria-hidden="true">
-            <span className={`${styles.skeleton} ${styles.skeletonLine}`} />
-            <span className={`${styles.skeleton} ${styles.skeletonLineShort}`} />
-            <p className={styles.subhead}>Top gainers</p>
-            <ul className={styles.trends}>
-              {[0, 1, 2].map((row) => (
-                <li key={row}>
-                  <span className={`${styles.skeleton} ${styles.skeletonName}`} />
-                  <strong className={`${styles.skeleton} ${styles.skeletonValue}`} />
-                </li>
-              ))}
-            </ul>
-            <p className={styles.subhead}>Top losers</p>
-            <ul className={styles.trends}>
-              {[0, 1, 2].map((row) => (
-                <li key={row}>
-                  <span className={`${styles.skeleton} ${styles.skeletonName}`} />
-                  <strong className={`${styles.skeleton} ${styles.skeletonValue}`} />
-                </li>
-              ))}
-            </ul>
-            <p className={styles.subhead}>Top sectors</p>
-            <ul className={styles.trends}>
-              {[0, 1, 2].map((row) => (
-                <li key={row}>
-                  <span className={`${styles.skeleton} ${styles.skeletonName}`} />
-                  <strong className={`${styles.skeleton} ${styles.skeletonValue}`} />
-                </li>
-              ))}
-            </ul>
-            <span className={`${styles.skeleton} ${styles.skeletonNote}`} />
+        <div className={styles.header}>
+          <div>
+            <span className={styles.sectionEyebrow}>MARKET PULSE</span>
+            <h2>Loading market pulse…</h2>
+          </div>
+          <div className={styles.links}>
+            <Link href="/markets">Open Markets</Link>
+            <Link href="/methodology">How data is handled</Link>
           </div>
         </div>
-        <div className={styles.links}>
-          <Link href="/markets">Open Markets</Link>
-          <Link href="/methodology">How data is handled</Link>
+        <div aria-hidden="true">
+          <span className={`${styles.skeleton} ${styles.skeletonLine}`} />
+          <span className={`${styles.skeleton} ${styles.skeletonLineShort}`} />
+          <div className={styles.columns}>
+            <SkeletonCard title="Top gainers" />
+            <SkeletonCard title="Top losers" />
+            <SkeletonCard title="Top sectors" />
+          </div>
+          <span className={`${styles.skeleton} ${styles.skeletonNote}`} />
         </div>
       </div>
     );
@@ -79,16 +94,20 @@ export default function HomeMarketPulse() {
   if (!result.data) {
     return (
       <div className={styles.pulsePanel} data-cm-reveal>
-        <div>
-          <span className={styles.sectionEyebrow}>MARKET PULSE</span>
-          <h2>Market pulse temporarily unavailable</h2>
-          <p>
-            {result.error?.message ??
-              "Market intelligence is temporarily unavailable."}{" "}
-            No composite score is shown when verified pulse data is missing.
-          </p>
+        <div className={styles.header}>
+          <div>
+            <span className={styles.sectionEyebrow}>MARKET PULSE</span>
+            <h2>Market pulse temporarily unavailable</h2>
+          </div>
+          <div className={styles.links}>
+            <Link href="/markets">Open Markets</Link>
+          </div>
         </div>
-        <Link href="/markets">Open Markets</Link>
+        <p className={styles.unavailable}>
+          {result.error?.message ??
+            "Market intelligence is temporarily unavailable."}{" "}
+          No composite score is shown when verified pulse data is missing.
+        </p>
       </div>
     );
   }
@@ -108,114 +127,102 @@ export default function HomeMarketPulse() {
 
   return (
     <div className={styles.pulsePanel} data-cm-reveal>
-      <div className={styles.copy}>
-        <span className={styles.sectionEyebrow}>MARKET PULSE</span>
-        <h2>Market pulse</h2>
-        {/* No summary sentence here: the API summary repeats the NIFTY 50 /
-            INDIA VIX values that Market Status already shows above. Breadth,
-            flows, movers and sectors below are the pulse-only data. */}
-        {pulse.breadth ? (
-          <p className={styles.breadth}>
-            Tracked breadth: {pulse.breadth.advances} advances ·{" "}
-            {pulse.breadth.declines} declines · {pulse.breadth.unchanged}{" "}
-            unchanged ({pulse.breadth.universeSize} tracked stocks)
-          </p>
-        ) : null}
-        {pulse.flows.length ? (
-          <p className={styles.breadth}>
-            {pulse.flows
-              .map(
-                (flow) =>
-                  `${flow.label} net ${flow.net > 0 ? "+" : ""}Rs ${formatIndianNumber(flow.net)} cr`,
-              )
-              .join(" · ")}
-          </p>
-        ) : null}
+      <div className={styles.header}>
+        <div>
+          <span className={styles.sectionEyebrow}>MARKET PULSE</span>
+          <h2>Market pulse</h2>
+        </div>
+        <div className={styles.links}>
+          <Link href="/markets">Open Markets</Link>
+          <Link href="/methodology">How data is handled</Link>
+        </div>
+      </div>
+      {/* No summary sentence here: the API summary repeats the NIFTY 50 /
+          INDIA VIX values that Market Status already shows above. Breadth,
+          flows, movers and sectors below are the pulse-only data. */}
+      {pulse.breadth || pulse.flows.length ? (
+        <div className={styles.chips}>
+          {pulse.breadth ? (
+            <>
+              <span className={styles.chip}>
+                Tracked breadth
+                <strong className={styles.up}>{pulse.breadth.advances} advances</strong>
+              </span>
+              <span className={styles.chip}>
+                <strong className={styles.down}>{pulse.breadth.declines} declines</strong>
+              </span>
+              <span className={styles.chip}>
+                <strong>{pulse.breadth.unchanged} unchanged</strong>
+                ({pulse.breadth.universeSize} tracked stocks)
+              </span>
+            </>
+          ) : null}
+          {pulse.flows.map((flow) => (
+            <span key={flow.label} className={styles.chip}>
+              {flow.label} net
+              <strong className={flow.net > 0 ? styles.up : flow.net < 0 ? styles.down : undefined}>
+                {flow.net > 0 ? "+" : ""}Rs {formatIndianNumber(flow.net)} cr
+              </strong>
+            </span>
+          ))}
+        </div>
+      ) : null}
+      <div className={styles.columns}>
         {gainers.length ? (
-          <>
+          <div className={styles.card}>
             <p className={styles.subhead}>Top gainers</p>
             <ul className={styles.trends}>
               {gainers.map((row) => (
                 <li key={row.instrumentKey}>
-                  <span>
-                    {row.name} · {row.symbol}
+                  <span className={styles.ticker}>{row.symbol}</span>
+                  <span className={styles.rowName}>{row.name}</span>
+                  <span className={styles.rowValue}>
+                    <strong>{formatIndianNumber(row.price, "N/A")}</strong>
+                    <PercentPill value={row.changePercent} />
                   </span>
-                  <strong>{formatIndianNumber(row.price, "N/A")}</strong>
-                  <em
-                    className={
-                      row.changePercent === null
-                        ? styles.neutral
-                        : row.changePercent >= 0
-                          ? styles.positive
-                          : styles.negative
-                    }
-                  >
-                    {formatPercent(row.changePercent, "N/A")}
-                  </em>
                 </li>
               ))}
             </ul>
-          </>
+          </div>
         ) : null}
         {losers.length ? (
-          <>
+          <div className={styles.card}>
             <p className={styles.subhead}>Top losers</p>
             <ul className={styles.trends}>
               {losers.map((row) => (
                 <li key={row.instrumentKey}>
-                  <span>
-                    {row.name} · {row.symbol}
+                  <span className={styles.ticker}>{row.symbol}</span>
+                  <span className={styles.rowName}>{row.name}</span>
+                  <span className={styles.rowValue}>
+                    <strong>{formatIndianNumber(row.price, "N/A")}</strong>
+                    <PercentPill value={row.changePercent} />
                   </span>
-                  <strong>{formatIndianNumber(row.price, "N/A")}</strong>
-                  <em
-                    className={
-                      row.changePercent === null
-                        ? styles.neutral
-                        : row.changePercent >= 0
-                          ? styles.positive
-                          : styles.negative
-                    }
-                  >
-                    {formatPercent(row.changePercent, "N/A")}
-                  </em>
                 </li>
               ))}
             </ul>
-          </>
+          </div>
         ) : null}
         {topSectors.length ? (
-          <>
+          <div className={styles.card}>
             <p className={styles.subhead}>Top sectors</p>
             <ul className={styles.trends}>
               {topSectors.map((sector) => (
                 <li key={sector.instrumentKey}>
-                  <span>{sector.name.replace(/^Nifty /, "")}</span>
-                  <strong>{formatIndianNumber(sector.price, "N/A")}</strong>
-                  <em
-                    className={
-                      sector.changePercent === null
-                        ? styles.neutral
-                        : sector.changePercent >= 0
-                          ? styles.positive
-                          : styles.negative
-                    }
-                  >
-                    {formatPercent(sector.changePercent, "N/A")}
-                  </em>
+                  <span className={styles.rowName}>{sector.name.replace(/^Nifty /, "")}</span>
+                  <span className={styles.rowValue}>
+                    <strong>{formatIndianNumber(sector.price, "N/A")}</strong>
+                    <PercentPill value={sector.changePercent} />
+                  </span>
                 </li>
               ))}
             </ul>
-          </>
+          </div>
         ) : null}
-        <p className={styles.note}>
-          {availability} · Rules-based factual summary, not investment advice. No
-          composite score is calculated.
-        </p>
       </div>
-      <div className={styles.links}>
-        <Link href="/markets">Open Markets</Link>
-        <Link href="/methodology">How data is handled</Link>
-      </div>
+      <p className={styles.note}>
+        {availability} · Rules-based factual summary, not investment advice. No
+        composite score is calculated.
+      </p>
     </div>
   );
 }

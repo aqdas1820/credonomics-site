@@ -25,6 +25,16 @@ function availabilityLabel(availability?: string) {
   return "Index data";
 }
 
+function pillClass(changePercent: number | null) {
+  if (changePercent === null) return styles.neutral;
+  return changePercent >= 0 ? styles.positive : styles.negative;
+}
+
+function pillArrow(changePercent: number | null) {
+  if (changePercent === null) return "";
+  return changePercent >= 0 ? "▲ " : "▼ ";
+}
+
 export default function HomeMarketStatus() {
   const [result, setResult] = useState<Response | null>(null);
 
@@ -49,7 +59,7 @@ export default function HomeMarketStatus() {
         aria-label="Market data status"
         aria-busy="true"
       >
-        <div>
+        <div className={styles.statusHead}>
           <span>Market status</span>
           <strong>Loading index data…</strong>
         </div>
@@ -61,8 +71,8 @@ export default function HomeMarketStatus() {
             </span>
           ))}
         </div>
-        <Link href="/markets">
-          Open Markets <span>→</span>
+        <Link href="/markets" className={styles.openLink}>
+          Open Markets <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -73,13 +83,13 @@ export default function HomeMarketStatus() {
   if (!result.data) {
     return (
       <div className={styles.marketStatus} data-cm-reveal aria-label="Market data status">
-        <div>
+        <div className={styles.statusHead}>
           <span>Market status</span>
           <strong>Live index feed unavailable</strong>
         </div>
         <p>Verified market values will appear here when the connected provider is available.</p>
-        <Link href="/markets">
-          Open Markets <span>→</span>
+        <Link href="/markets" className={styles.openLink}>
+          Open Markets <span aria-hidden="true">→</span>
         </Link>
       </div>
     );
@@ -87,7 +97,7 @@ export default function HomeMarketStatus() {
 
   return (
     <div className={styles.marketStatus} data-cm-reveal aria-label="Market data status">
-      <div>
+      <div className={styles.statusHead}>
         <span>Market status</span>
         <strong>{availabilityLabel(result.metadata?.availability)}</strong>
       </div>
@@ -95,25 +105,18 @@ export default function HomeMarketStatus() {
         {result.data.map((item) => (
           <span key={item.name} className={styles.index}>
             <span className={styles.indexName}>{item.name}</span>
-            <strong>
-              {formatIndianNumber(item.price, "N/A")}{" "}
-              <em
-                className={
-                  item.changePercent === null
-                    ? styles.neutral
-                    : item.changePercent >= 0
-                      ? styles.positive
-                      : styles.negative
-                }
-              >
+            <span className={styles.indexValue}>
+              <strong>{formatIndianNumber(item.price, "N/A")}</strong>
+              <em className={`${styles.pill} ${pillClass(item.changePercent)}`}>
+                {pillArrow(item.changePercent)}
                 {formatPercent(item.changePercent, "N/A")}
               </em>
-            </strong>
+            </span>
           </span>
         ))}
       </div>
-      <Link href="/markets">
-        Open Markets <span>→</span>
+      <Link href="/markets" className={styles.openLink}>
+        Open Markets <span aria-hidden="true">→</span>
       </Link>
     </div>
   );
