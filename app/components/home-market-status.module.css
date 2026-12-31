@@ -98,19 +98,24 @@
   text-overflow: ellipsis;
 }
 
+/* Value on its own line, % pill always below it — same in every card,
+   whether the value is short (INDIA VIX) or long (SENSEX). */
 .indexValue {
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
 }
 
 .indexValue strong {
+  max-width: 100%;
   color: var(--ink, var(--text));
   font-size: 19px;
   font-weight: 850;
   letter-spacing: -0.015em;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .pill {
