@@ -60,10 +60,11 @@ export const siteSections: SiteSection[] = [
     { href: '/alerts', label: 'Alerts', description: 'Review and manage your alert rules.' },
     { href: '/account', label: 'Account', description: 'Manage sign-in and account access.' },
   ] },
-  { id: 'company', label: 'About & Trust', href: '/about', description: 'Who we are, how we work and how to reach us.', prefixes: ['/about', '/official', '/contact', '/disclosures', '/corrections', '/privacy', '/terms', '/refund-and-cancellation-policy', '/shipping-and-delivery-policy', '/grievance-redressal'], links: [
+  { id: 'company', label: 'About & Trust', href: '/about', description: 'Who we are, how we work and how to reach us.', prefixes: ['/about', '/official', '/contact', '/support', '/disclosures', '/corrections', '/privacy', '/terms', '/refund-and-cancellation-policy', '/shipping-and-delivery-policy', '/grievance-redressal'], links: [
     { href: '/about', label: 'About CredoNomics', description: 'Learn about the platform and its purpose.' },
     { href: '/official', label: 'Official identity', description: 'Check the official website and channels.' },
     { href: '/contact', label: 'Contact', description: 'Find the published contact options.' },
+    { href: '/support', label: 'Support', description: 'Raise a support request and get a case ID.' },
     { href: '/corrections', label: 'Corrections', description: 'Report an error and review the correction process.' },
     { href: '/disclosures', label: 'Disclosures', description: 'Read important platform disclosures.' },
     { href: '/privacy', label: 'Privacy', description: 'Understand data handling and privacy.' },

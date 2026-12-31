@@ -42,7 +42,7 @@ export default function ContactPage() {
             <p><strong>Registered business name:</strong> {siteIdentity.alternateName} · Dhule, Maharashtra, India.</p>
             <p><strong>Business support email:</strong> <a href={`mailto:${siteIdentity.registeredBusinessEmail}`}>{siteIdentity.registeredBusinessEmail}</a></p>
             <p>Legal ownership and KYC documents are provided privately to regulated payment and verification partners. Sensitive personal KYC identifiers are not used as public customer-support contact data.</p>
-            <p>For customer support and payment issues, please write to <a href="mailto:support@credonomics.in">support@credonomics.in</a>. <a href="/official">See our official business identity</a>.</p>
+            <p>For customer support and payment issues, please use our <a href="/support">support form</a> — submitting it creates a case ID and you will receive an acknowledgement by email. You can also write to <a href="mailto:support@credonomics.in">support@credonomics.in</a>. <a href="/official">See our official business identity</a>.</p>
           </div>
         </div>
       </section>

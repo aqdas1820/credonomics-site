@@ -1,0 +1,96 @@
+/* Support form panel. Colours come from the core-v4 variables defined on
+   .siteShell, so the panel follows the light and dark themes. */
+.formPanel {
+  margin-bottom: 28px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.formHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px 22px;
+  margin-bottom: 18px;
+}
+
+.formHeader h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.formHeader p {
+  margin: 0;
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.openFormLink {
+  flex: none;
+  padding: 11px 18px;
+  border-radius: 999px;
+  color: #ffffff !important;
+  background: linear-gradient(135deg, var(--teal), var(--blue));
+  font-size: 12px;
+  font-weight: 800;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.openFormLink:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.openFormLink:focus-visible {
+  outline: 3px solid var(--blue-2);
+  outline-offset: 3px;
+}
+
+/* The Zoho Desk form keeps its own (light) styling inside the frame; the
+   white background avoids a dark flash while it loads in dark theme. */
+.formFrame {
+  display: block;
+  width: 100%;
+  height: 980px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.formFallback {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.formFallback a {
+  color: var(--blue);
+  font-weight: 750;
+  text-decoration: underline;
+}
+
+/* Keep the last cards clear of the floating WhatsApp button
+   (fixed bottom-right, ~86-92px from the bottom). */
+@media (max-width: 760px) {
+  .formPanel {
+    padding: 18px 14px;
+    border-radius: 16px;
+  }
+
+  .formFrame {
+    height: 1180px;
+  }
+
+  .openFormLink {
+    width: 100%;
+    text-align: center;
+  }
+}
