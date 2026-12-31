@@ -154,3 +154,20 @@ The pending-verification note in the earlier quant section above is superseded b
 - Rollback reference created from that SHA: `backup/pre-axis-magnus-20261220`.
 - Candidate is prepared in shared Research Watch data only; no card/fund ranking formula or customer/payment/authentication/infrastructure/secret/paid-resource data changed. No automation schedule changed; daily 10 AM report preserved.
 - Unit tests, TypeScript, production build, merge and public verification are pending. This is not yet a live publication.
+
+
+## Production publication evidence — RBI bank sales safeguards — 22 December 2026
+
+- PR: https://github.com/aqdas1820/credonomics-site/pull/273 (merged).
+- Feature branch: `research-watch/rbi-mis-selling-clean-20261221`.
+- PR head: `a9caeda873ae763ce9632b2f05466a920e654870`.
+- Production merge/deployment commit: `b757dd25ab9bef3fe96638695f6d9d1f81e81bb5`.
+- Exact pre-change main SHA: `3e0fcc66d6289b338bbdc7426be8685d8c81a187`.
+- Rollback reference for the immediately preceding main: `backup/pre-rbi-live-evidence-20261222` (points to `b757dd25ab9bef3fe96638695f6d9d1f81e81bb5`). The earlier feature's pre-change rollback reference remains `backup/pre-rbi-mis-selling-clean-20261221`.
+- Vercel production deployment: `dpl_GJK5g7M4wzsgbjhLYqYhwQS3niAJ`; state READY; target production; Git source `main` at `b757dd25ab9bef3fe96638695f6d9d1f81e81bb5`; aliases `www.credonomics.in` and `credonomics.in`; aliasError null.
+- Independent public verification on 22 December 2026: article https://www.credonomics.in/research/watch/rbi-commercial-bank-mis-selling-dark-patterns-january-2027; Research Watch https://www.credonomics.in/research/watch; December bulletin https://www.credonomics.in/updates/2026-12; homepage https://www.credonomics.in/.
+- Article displays publication/check date 21 December 2026, announcement date 15 June 2026 and effective date 1 January 2027 separately. The article links the full RBI notice: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485.
+- Official RBI notification independently re-opened on 22 December; it confirms covered commercial-bank scope and 1 January 2027 commencement. Public article correctly retains exclusions, bundling exceptions and conditional (not automatic) refund language.
+- Preview pipeline evidence from the release run: 177/177 unit tests across 29 files passed; TypeScript and production build passed; generated search index contained 188 entries. Production deployment reached READY.
+- Sitemap endpoint could not be independently retrieved by the web verifier in this run; no claim is made about a separate sitemap fetch. Article is reachable from the live Research Watch listing and December bulletin.
+- No ranking formulas, payment/authentication/customer-record systems, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved.
