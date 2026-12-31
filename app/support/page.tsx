@@ -3,6 +3,7 @@ import { LifeBuoy, Mail, MessageCircle, Phone, ShieldCheck } from 'lucide-react'
 import SiteFrame from '../components/SiteFrame'
 import styles from '../core-v4.module.css'
 import supportStyles from './support.module.css'
+import ZohoDeskForm from './ZohoDeskForm'
 
 const SUPPORT_FORM_URL = 'https://credonomics.zohodesk.in/portal/en/newticket'
 
@@ -31,7 +32,7 @@ export default function SupportPage() {
           <div className={supportStyles.formHeader}>
             <div>
               <h2>Support request form</h2>
-              <p>Fill in your name, email, subject and a clear description of the issue. Attachments are supported.</p>
+              <p>Fill in your name, email, subject and a clear description of the issue.</p>
             </div>
             <a
               className={supportStyles.openFormLink}
@@ -42,12 +43,7 @@ export default function SupportPage() {
               Open support form ↗
             </a>
           </div>
-          <iframe
-            className={supportStyles.formFrame}
-            src={SUPPORT_FORM_URL}
-            title="CredoNomics support request form"
-            loading="lazy"
-          />
+          <ZohoDeskForm />
           <p className={supportStyles.formFallback}>
             If the form does not load here, use the{' '}
             <a href={SUPPORT_FORM_URL} target="_blank" rel="noreferrer">Open support form</a>{' '}
