@@ -4506,7 +4506,7 @@ export const researchWatch: WatchItem[] = [
       'Use the stated escalation matrix for a rejection or delay and retain the service request, document-submission proof, fee schedule and responses. Check the applicable RBI complaint route separately if the issue remains unresolved.'
     ],
     limits: 'Circular date/announcement: 29 December 2026. Independent check: 30 December 2026. Website disclosure deadline: 15 January 2027. The circular applies to all Authorised Persons under FEMA, 1999; it is not a general direction to every fintech or unregulated provider. Required disclosures are service-specific and may differ by provider. The no-charge provision concerns customer charges for delays in adherence to regulatory guidelines prescribed under FEMA; it is not a blanket ban on all transaction, intermediary, correspondent-bank, exchange-rate or other disclosed charges, and does not establish automatic compensation for delay. The circular does not prescribe uniform fees, exchange rates, approvals or service timelines.'
-  }
+  },
   {
     slug: 'rbi-electronic-banking-fraud-liability-compensation-january-2027',
     title: 'RBI fraud rules from 1 January: liability, five-day reporting and limited small-loss compensation',
