@@ -12,6 +12,33 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-credit-card-past-due-penal-charge-three-day-rule-april-2027',
+    title: 'RBI changes when banks can report credit-card past dues and levy late fees from April 2027',
+    summary: 'From 1 April 2027, commercial-bank card issuers may report a credit-card account as past due to credit bureaus or levy penal charges only when it remains past due for more than three days. The days-past-due count and late-payment charges are still computed from the statement due date, and late-payment charges apply only to the outstanding amount after the due date, not the total amount due.',
+    category: 'Credit cards',
+    checkedAt: '2027-01-01',
+    publishedAt: '2027-01-01',
+    announcementDate: '2026-04-27',
+    eventDate: '2027-04-01',
+    dateLabel: 'RBI credit-card past-due and penal-charge amendment takes effect',
+    source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388',
+    sourceLabel: 'RBI/2026-27/29 — Commercial Banks (Credit Cards and Debit Cards: Issuance and Conduct) Amendment Directions, 2026',
+    sourceLocation: 'RBI amendment dated 27 April 2026, paragraph 3 modifying paragraph 23(5) of the Commercial Banks (Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025; effective 1 April 2027.',
+    audience: 'Holders of credit cards issued by commercial banks in India. This amendment is specifically to the commercial-bank card directions and should not be assumed to apply identically to cards issued by NBFCs or other issuer categories.',
+    facts: [
+      'From 1 April 2027, a commercial-bank card issuer may report a credit-card account as “past due” to a credit information company or levy penal charges, including late-payment charges and related charges, only when the account remains past due for more than three days.',
+      'The three-day threshold does not move the payment due date. RBI says the number of days past due and late-payment charges are computed from the payment due date shown on the credit-card statement.',
+      'Late-payment charges must be levied only on the outstanding amount after the due date, not on the total amount due. The amendment does not state that every other interest, finance charge or contractual consequence is waived during the period.',
+      'The amendment is to the commercial-bank credit-card directions. It is not a universal rule for every card issuer, and card-specific MITC and statement terms remain relevant for charges and payment handling.'
+    ],
+    actions: [
+      'Continue to pay by the due date shown on your statement. Do not treat the three-day threshold as an extension of the payment deadline or as a reason to delay payment.',
+      'If a commercial-bank credit-card account is still unpaid after the due date, check how the issuer applies the revised more-than-three-day threshold from 1 April 2027 and whether any late charge is calculated only on the outstanding amount.',
+      'Keep the statement, payment confirmation and issuer communication if you need to query a past-due report or a late-payment charge.'
+    ],
+    limits: 'Announcement/notification date: 27 April 2026. Independent check: 1 January 2027. Effective date: 1 April 2027. The amendment applies to commercial-bank credit-card issuers under the cited RBI Directions; do not assume identical application to NBFC or other card issuers. It does not change the statement due date, create a general payment holiday, or establish that all interest/finance charges are waived during the three-day period. Check the current issuer MITC for your card and any product-specific terms. No card ranking formula is changed before the effective date.'
+  },
+  {
     slug: 'sebi-sme-ipo-rules-minimum-application-1-lakh-2027',
     title: 'SEBI notifies SME IPO overhaul: minimum application falls to ₹1 lakh, ₹3 crore profit test added',
     summary: 'SEBI\u2019s ICDR (Second Amendment) Regulations, 2026 (notification SEBI/LAD-DOP/2026/336 dated 29 December 2026, Gazette-published 30 December) cut the SME IPO minimum application from ₹2 lakh to ₹1 lakh \u2014 four lots of at least ₹25,000 each \u2014 and raise the minimum number of allottees from 200 to 500. Issuers need average operating profit of at least ₹3 crore over the preceding three financial years, or must use a book-built issue allotting at least 75% of the net offer to qualified institutional buyers, failing which subscription money is refunded. Most SME changes commence on the 90th day from Gazette publication (computed: 30 March 2027); monitoring-agency changes start on the 30th day (computed: 29 January 2027). Until then, the current ₹2 lakh minimum still applies.',
