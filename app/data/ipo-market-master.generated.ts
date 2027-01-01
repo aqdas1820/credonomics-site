@@ -4,7 +4,7 @@
 import type { IpoMarketRecord } from './ipo-types'
 
 export const ipoMarketMasterMeta = {
-  "generatedAt": "2026-12-31T10:41:32.015Z",
+  "generatedAt": "2027-01-01T10:56:38.078Z",
   "recordCount": 4,
   "nseCount": 4,
   "bseCount": 0,
