@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2026-12-31'
+export const WATCH_CHECKED_AT = '2027-01-01'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,35 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'sebi-sme-ipo-rules-minimum-application-1-lakh-2027',
+    title: 'SEBI notifies SME IPO overhaul: minimum application falls to ₹1 lakh, ₹3 crore profit test added',
+    summary: 'SEBI\u2019s ICDR (Second Amendment) Regulations, 2026 (notification SEBI/LAD-DOP/2026/336 dated 29 December 2026, Gazette-published 30 December) cut the SME IPO minimum application from ₹2 lakh to ₹1 lakh \u2014 four lots of at least ₹25,000 each \u2014 and raise the minimum number of allottees from 200 to 500. Issuers need average operating profit of at least ₹3 crore over the preceding three financial years, or must use a book-built issue allotting at least 75% of the net offer to qualified institutional buyers, failing which subscription money is refunded. Most SME changes commence on the 90th day from Gazette publication (computed: 30 March 2027); monitoring-agency changes start on the 30th day (computed: 29 January 2027). Until then, the current ₹2 lakh minimum still applies.',
+    category: 'Markets',
+    checkedAt: '2027-01-01',
+    publishedAt: '2027-01-01',
+    announcementDate: '2026-12-29',
+    eventDate: '2027-03-30',
+    dateLabel: 'Most SME IPO changes commence (90th day from 30 December 2026 Gazette publication, computed); monitoring-agency changes from 29 January 2027 (30th day, computed)',
+    source: 'https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html',
+    sourceLabel: 'SEBI (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026 \u2014 notification SEBI/LAD-DOP/2026/336 dated 29 December 2026',
+    sourceLocation: 'SEBI regulations page dated 31 December 2026; notification dated 29 December 2026 and published in the Gazette of India on 30 December 2026. Commencement is stated in days from Gazette publication (30th and 90th day); the calendar dates here are computed from 30 December 2026, not printed in the notification.',
+    audience: 'Retail investors who apply in SME IPOs, and anyone comparing SME issues with mainboard IPOs.',
+    facts: [
+      'Minimum application: four lots per application, each lot worth at least ₹25,000, so the minimum SME IPO application becomes ₹1 lakh, down from ₹2 lakh. An SME issue must also have at least 500 allottees, up from 200.',
+      'Profitability test: the issuer needs average operating profit of at least ₹3 crore over the preceding three financial years, based on restated consolidated financial statements. An issuer that does not meet the test may still proceed through a book-built issue if at least 75% of the net offer is allotted to qualified institutional buyers (QIBs); if that allotment is not achieved, the subscription money is refunded.',
+      'Platform choice moves to post-issue capital at the offer price: up to ₹1,000 crore uses the SME framework; above ₹1,000 crore and up to ₹4,000 crore may also use the SME framework, subject to restated consolidated Ind AS financials.',
+      'The offer-for-sale component in an SME IPO is capped at 20% of the total issue size, and a minimum subscription of 90% of the offer is prescribed (other than for an offer for sale of specified securities).',
+      'Monitoring of issue proceeds: issuers must appoint a SEBI-registered credit rating agency as monitoring agency, with the monitoring-agency amendments commencing on the 30th day from Gazette publication (computed: 29 January 2027). Most SME Chapter IX changes commence on the 90th day (computed: 30 March 2027), and SEBI may specify earlier voluntary compliance for issuers.',
+      'Until the relevant commencement date, the existing SME IPO rules \u2014 including the ₹2 lakh minimum application \u2014 continue to apply to an issue. The lot size and minimum application for any specific IPO are those stated in its offer document.'
+    ],
+    actions: [
+      'For an SME IPO opening before the new rules commence, budget for the minimum application stated in that issue\u2019s offer document \u2014 do not assume the ₹1 lakh minimum already applies.',
+      'When the new framework starts, check whether the issuer meets the ₹3 crore average operating-profit test or is using the 75%-to-QIB route, and read the monitoring-agency and use-of-proceeds disclosures.',
+      'A lower minimum application changes the ticket size, not the risk: SME IPOs remain less liquid than mainboard listings, so position size should still reflect that.'
+    ],
+    limits: 'This is a summary of notified amendments, not a recommendation to apply in any SME IPO. Commencement dates are computed from the 30 December 2026 Gazette publication because the notification counts in days; SEBI may specify a different manner or date for voluntary early compliance. Always rely on the offer document of the specific issue for its lot size, minimum application and eligibility disclosures.'
+  },
   {
     slug: 'sebi-online-bond-platform-advertisement-code-april-2027',
     title: 'SEBI: online bond platform ads must warn “fixed returns are not guaranteed” from 8 April 2027',
