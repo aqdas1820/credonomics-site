@@ -182,3 +182,38 @@
 - **Rollback reference:** backup/pre-january-bulletin-20270102.
 - **Feature branch:** research-watch/january-bulletin-20270102.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. No automation schedule changed; the daily 10 AM research task remains in its existing paused state. No external messages or comments sent.
+
+## 2027-01-02 — RBI agency-business and referral-services safeguards
+
+- **Editorial change:** Adds a separate data-driven Research Watch guide on the final RBI amendments governing how covered commercial banks sell or refer customers to third-party regulated financial products and services. This is distinct from the existing mis-selling/dark-pattern guide: it explains the agency-versus-referral distinction and the corresponding disclosures, platform boundaries and provider grievance arrangements.
+- **Consumer scope:** Commercial-bank customers offered third-party products such as insurance, mutual funds or pension products through bank branches, employees, websites or apps. The article states that agency business is fee-based and without risk participation, that the provider must have robust grievance arrangements, and that referral-only arrangements must be labelled, must not become bank sales, and require publication of the covered provider/product list.
+- **Limitations:** The article does not imply that the bank guarantees the third-party product, that every product is suitable, or that every bank/regulated-entity category has identical rules. Separate entity-specific directions apply to SFBs, Payments Banks, RRBs, Local Area Banks, co-operative banks and NBFCs. No refund entitlement, compensation route or universal grievance process is inferred.
+- **Primary sources:** https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13495 ; https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13162 ; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62938 ; https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485 .
+- **Dates:** RBI announcement/notification 15 June 2026; effective date 1 January 2027; independent check 2 January 2027 against the current RBI Master Direction updated 1 January 2027.
+- **Exact base main SHA:** 00a89fe6009a25331579cf012870324342a092d2.
+- **Rollback reference:** backup/pre-bobcard-mitc-recheck-20270102.
+- **Feature branch:** research-watch/bobcard-mitc-recheck-20270102.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven article, homepage Research Watch, January bulletin, search-index and sitemap patterns are used. No ranking formula or card/fund valuation is changed.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY, and public article/bulletin/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages or comments sent.
+
+## 2027-01-02 — RBI launches UDGAM 2.0 for unclaimed-deposit searches
+
+- **Editorial change:** Adds a source-backed guide to RBI’s 1 January 2027 launch of UDGAM 2.0, which the central bank says provides centralised search for unclaimed deposits across 40 banks, with further onboarding planned progressively.
+- **Consumer scope:** Depositors, families, nominees and legal heirs checking eligible unclaimed bank deposits transferred to the RBI Depositor Education and Awareness (DEA) Fund. The guide explains the portal’s search-only role and that claims are handled by the respective bank, not RBI/UDGAM.
+- **Limitations:** Only participating banks and eligible records furnished by those banks are searchable. RBI’s release does not name all 40 banks or give a date for complete coverage. A search result is not proof of current balance, ownership or claim approval; no refund/claim eligibility or timeline is inferred. The article directs readers only to official RBI channels and cautions against sharing personal identifiers or OTPs with intermediaries.
+- **Primary sources:** https://www.rbi.org.in/press-releases/reserve-bank-india-launches-four-key-digital-initiatives-645779 ; https://web.rbi.org.in/Scripts/FAQDisplay.aspx?Id=166 ; https://udgam.rbi.org.in/unclaimed-deposits/#/login .
+- **Dates:** RBI launch announcement 1 January 2027; independent check 2 January 2027.
+- **Feature branch:** research-watch/bobcard-mitc-recheck-20270102.
+- **Changed file:** app/data/research-watch.ts (existing data-driven article, homepage Research Watch, January bulletin, search-index and sitemap patterns).
+- **Publication evidence:** Included in PR #320. Pending exact-head unit tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY and public article/bulletin/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No ranking formula, card/fund valuation, payment, authentication, customer/financial record, infrastructure, secret, paid resource or automation schedule changed. Daily 10 AM research report preserved. No external messages or comments sent.
+
+## 2027-01-02 — BOBCARD revised MITC reconciliation (two variants on HOLD)
+
+- **Recheck:** BOBCARD’s issuer revision notice effective 5 January 2027 was rechecked against its Generic MITC updated 31 December 2026.
+- **Material discrepancy:** The 5 January revision notice lists Easy FD and Select FD among exceptions to the 2,000-point minimum for cashback-to-statement redemption. The later 31 December Generic MITC lists Easy and Select but omits Easy FD and Select FD. The two issuer documents conflict on those two FD-backed variants.
+- **Editorial treatment:** Easy FD and Select FD minimum-redemption exception status is marked HOLD pending issuer clarification. No assumption is made that the 2,000-point minimum either applies or is waived for those variants. Other product-specific exceptions remain separately scoped; no blanket fee/devaluation claim or ranking formula change.
+- **Primary sources:** https://media.bobcard.co.in/media/nkgjmmtc/bobcard_revision_product_features_benefits_charges-effective-050127.pdf ; https://media.bobcard.co.in/media/4wnez0dz/bobcard-generic_mitc_31-dec26-updated.pdf .
+- **Dates:** Issuer revision effective 5 January 2027; Generic MITC updated 31 December 2026; independent check 2 January 2027. The revision notice does not state a separate announcement date.
+- **Publication evidence:** Included in PR #320. The exact updated head still requires its own full Vercel build and public preview verification; no production deployment is claimed.
