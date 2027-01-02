@@ -150,3 +150,27 @@
 - **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven Research Watch, homepage, monthly bulletin, article, search-index and sitemap patterns are used. No ranking formula or normalized card/fund value is changed.
 - **Publication evidence:** Pending exact-head tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY and public-page/source-link verification. This preparation entry is not proof of live publication.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. No automation schedule changed; daily 10 AM research report preserved. No external messages or comments sent.
+
+
+## 2026-12-31 — RBI electronic-banking fraud customer-protection directions from 1 January 2027
+
+- **Editorial change:** Adds a consolidated, data-driven Research Watch guide to seven RBI entity-specific amendments on customer protection in fraudulent electronic banking transactions. This is a final-rule update, not the November draft consultation.
+- **Affected audience:** Customers of commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban co-operative banks and rural co-operative banks.
+- **Core distinctions:** Bank negligence/deficiency carries zero customer liability and reversal; third-party breach carries zero liability where the customer reports to the bank within five calendar days; customer-negligence cases may be eligible for a separate one-time compensation mechanism only after bank verification.
+- **Limited compensation:** For a bona fide individual (including sole proprietors) with gross loss up to ₹50,000 in the customer-negligence category, the directions provide 85% of net loss or ₹25,000, whichever is lower, once in a lifetime. Both the bank and the National Cyber Crime Reporting Portal/1930 must be notified within five calendar days, and the bank must establish the loss as bona fide. The mechanism applies to qualifying losses occurring during one year from commencement. No blanket refund or automatic entitlement is claimed.
+- **Other customer protections:** Complaint examination is capped at 45 calendar days for domestic and 60 calendar days for cross-border fraudulent EBTs; fraudulent credit-card EBTs require a shadow reversal within five calendar days after customer notification.
+- **Primary sources (all RBI entity-specific directions, issued 24 June 2026; applicable to transactions from 1 January 2027):**
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13544&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13545&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13546&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13547&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13548&Mode=0
+  - https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13549&Mode=0
+- **Dates:** RBI issuance/announcement: 24 June 2026; independent check: 31 December 2026; effective date for transactions: 1 January 2027.
+- **Exact base main SHA:** ba99058a8faee2e1a71a969ebbdfac27308a7eac.
+- **Rollback reference:** backup/pre-rbi-fraud-protection-20261231.
+- **Feature branch:** research-watch/rbi-fraud-protection-20261231.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven Research Watch, homepage, December bulletin, article, search-index and sitemap patterns are used; ranking formulas and card/fund normalized values are unchanged.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY and public-page/source-link verification. This preparation entry is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages or comments sent.

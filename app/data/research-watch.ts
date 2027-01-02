@@ -4535,7 +4535,46 @@ export const researchWatch: WatchItem[] = [
       'Use the stated escalation matrix for a rejection or delay and retain the service request, document-submission proof, fee schedule and responses. Check the applicable RBI complaint route separately if the issue remains unresolved.'
     ],
     limits: 'Circular date/announcement: 29 December 2026. Independent check: 30 December 2026. Website disclosure deadline: 15 January 2027. The circular applies to all Authorised Persons under FEMA, 1999; it is not a general direction to every fintech or unregulated provider. Required disclosures are service-specific and may differ by provider. The no-charge provision concerns customer charges for delays in adherence to regulatory guidelines prescribed under FEMA; it is not a blanket ban on all transaction, intermediary, correspondent-bank, exchange-rate or other disclosed charges, and does not establish automatic compensation for delay. The circular does not prescribe uniform fees, exchange rates, approvals or service timelines.'
-  }
+  },
+  {
+    slug: 'rbi-electronic-banking-fraud-liability-compensation-january-2027',
+    title: 'RBI fraud rules from 1 January: liability, five-day reporting and limited small-loss compensation',
+    summary: 'For electronic banking transactions from 1 January 2027, RBI’s revised customer-protection directions distinguish bank negligence, third-party breaches and customer negligence. A one-year compensation mechanism may cover qualifying bona fide individual victims with gross losses up to ₹50,000: 85% of net loss or ₹25,000, whichever is lower, subject to strict conditions including reporting to both the bank and cybercrime channel within five calendar days.',
+    category: 'Banking',
+    checkedAt: '2026-12-31',
+    publishedAt: '2026-12-31',
+    announcementDate: '2026-06-24',
+    eventDate: '2027-01-01',
+    dateLabel: 'Revised customer-protection directions apply to transactions from this date',
+    source: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0',
+    sourceLabel: 'RBI/2026-27/167: Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026',
+    sourceLocation: 'Paragraphs 3–4 and 76A–76U: commencement, definitions, reporting, liability, complaint examination, credit-card shadow reversal and small-value fraud compensation.',
+    additionalSources: [
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13544&Mode=0', label: 'RBI/2026-27/168: Small Finance Banks – Responsible Business Conduct Third Amendment Directions, 2026' },
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13545&Mode=0', label: 'RBI/2026-27/169: Payments Banks – Responsible Business Conduct Second Amendment Directions, 2026' },
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13546&Mode=0', label: 'RBI/2026-27/170: Local Area Banks – Responsible Business Conduct Third Amendment Directions, 2026' },
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13547&Mode=0', label: 'RBI/2026-27/171: Regional Rural Banks – Responsible Business Conduct Third Amendment Directions, 2026' },
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13548&Mode=0', label: 'RBI/2026-27/172: Urban Co-operative Banks – Responsible Business Conduct Third Amendment Directions, 2026' },
+      { url: 'https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13549&Mode=0', label: 'RBI/2026-27/173: Rural Co-operative Banks – Responsible Business Conduct Third Amendment Directions, 2026' }
+    ],
+    audience: 'Customers using electronic banking transactions at covered commercial banks, small finance banks, payments banks, local area banks, regional rural banks, urban co-operative banks and rural co-operative banks. The applicable entity-specific RBI direction and the bank’s policy must be checked.',
+    facts: [
+      'RBI issued seven entity-specific amendments on 24 June 2026. Independent recheck: 31 December 2026. They apply to electronic banking transactions undertaken by customers on or after 1 January 2027; they do not retrospectively change the treatment of earlier transactions.',
+      'The directions distinguish bank negligence, third-party breach and customer negligence. Bank negligence includes failures such as missing mandatory alerts, unavailable 24x7 reporting channels, failure to act diligently after notification, and bank-system malfunction or security breaches. Customer negligence can include sharing credentials, failing to notify the bank promptly, ignoring a specific and clear bank scam warning, downloading malicious apps, or not updating registered contact details.',
+      'Where the fraudulent transaction results from bank negligence or deficiency, the customer has zero liability and the transaction must be reversed, irrespective of whether the customer reported it. For a third-party breach, zero liability and reversal apply when the customer reports the unauthorised fraudulent transaction to the bank within five calendar days of occurrence; after that, liability is determined under the bank’s policy.',
+      'For customer-negligence cases, the directions provide a separate, limited compensation mechanism. A bona fide individual victim, including a sole proprietor, with gross loss up to ₹50,000 on fraudulent electronic banking transactions covered by the customer-negligence clause may receive 85% of net loss or ₹25,000, whichever is lower, once in a lifetime. Recoveries are deducted from gross loss.',
+      'That compensation is conditional: the loss must be established as bona fide under the bank’s internal policy, and the victim must report the transaction both to the bank and to the National Cyber Crime Reporting Portal or helpline 1930 within five calendar days of occurrence. For a joint account, only one account holder may claim; using the benefit as a joint holder prevents a later claim as an individual holder, and vice versa.',
+      'The bank must first examine the complaint and establish liability. Its response deadline under the policy cannot exceed 45 calendar days for domestic fraudulent transactions or 60 calendar days for cross-border fraudulent transactions. For fraudulent electronic transactions on a credit card, the bank must provide a shadow reversal equal to the amount involved within five calendar days after receiving the customer’s notification.',
+      'The compensation mechanism is limited to losses from fraudulent electronic banking transactions occurring during the one year from the directions’ effective date. It is not a general insurance policy or a universal reimbursement for every scam, authorised payment, disputed purchase or customer loss.'
+    ],
+    actions: [
+      'If you notice an unauthorised electronic transaction, immediately notify your bank through its official 24x7 fraud-reporting channel and also report it through cybercrime.gov.in or 1930. Keep both acknowledgement/reference numbers and the transaction details; the five-calendar-day condition is measured from the transaction’s occurrence for the specified third-party-breach and compensation provisions.',
+      'Ask the bank to classify the case under its RBI customer-protection policy and provide its written decision, reasons and any applicable reversal or compensation details. Do not assume that every scam or payment made under pressure automatically qualifies.',
+      'Keep your registered mobile number and email current, read specific bank scam warnings, and never share PINs, passwords or OTPs. These are among the factors expressly identified in the directions’ customer-negligence provisions.',
+      'For a fraudulent credit-card transaction, ask the issuer about the required shadow reversal while the complaint is examined; the directions specify five calendar days from the bank receiving the customer’s notification.'
+    ],
+    limits: 'Announcement/issuance date: 24 June 2026. Independent verification: 31 December 2026. Effective date: 1 January 2027, for transactions undertaken on or after that date. The seven RBI directions are entity-specific; clause numbering and some wording differ. The 85%/₹25,000 mechanism applies only to a bona fide individual (including a sole proprietor), once in a lifetime, for gross losses up to ₹50,000 in the customer-negligence category, after netting recoveries and only after the bank establishes bona fides. Reporting to both the bank and cybercrime channel within five calendar days is required. This is not a blanket refund, zero-liability or compensation promise; customer negligence and reporting delay can affect liability. The mechanism covers qualifying losses during one year from commencement.'
+  },
 ]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
