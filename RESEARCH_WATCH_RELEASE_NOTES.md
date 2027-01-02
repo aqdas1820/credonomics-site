@@ -217,3 +217,13 @@
 - **Primary sources:** https://media.bobcard.co.in/media/nkgjmmtc/bobcard_revision_product_features_benefits_charges-effective-050127.pdf ; https://media.bobcard.co.in/media/4wnez0dz/bobcard-generic_mitc_31-dec26-updated.pdf .
 - **Dates:** Issuer revision effective 5 January 2027; Generic MITC updated 31 December 2026; independent check 2 January 2027. The revision notice does not state a separate announcement date.
 - **Publication evidence:** Included in PR #320. The exact updated head still requires its own full Vercel build and public preview verification; no production deployment is claimed.
+
+## 2027-01-02 — production deployment evidence and public-page verification status
+
+- **PR:** #320, merged. https://github.com/aqdas1820/credonomics-site/pull/320
+- **Merge commit / deployed Git commit:** aa1eebb28b236b846a3fe54cccbd2876551c24af.
+- **Vercel production deployment:** dpl_25Eupm1A3jh3L7FPhAdBxxDJDDKD — READY. Production aliases reported by Vercel: https://www.credonomics.in and https://credonomics.in. Deployment inspector: https://vercel.com/aqdasshaikh1820-9566s-projects/credonomics-site/25Eupm1A3jh3L7FPhAdBxxDJDDKD .
+- **Checks:** Vercel prebuild completed the existing Vitest suite (29 files, 177 tests passed), `tsc --noEmit --pretty false`, IPO dashboard generation (41 records), and search-index generation (204 entries). Next.js production build compiled and generated all 430 static pages; deployment reached READY. Existing CSS/autoprefixer and lint warnings were non-fatal; no build errors were observed.
+- **Public-page verification limitation:** The web retrieval tool could not fetch the new RBI article URLs or January bulletin URL; it also returned the older BOBCARD page body despite the deployed commit containing the updated checked date and the Easy FD/Select FD HOLD. Therefore this record does **not** claim that the individual public article bodies or source links were independently verified over HTTP. Vercel reports the production deployment READY with the custom-domain aliases attached, but direct public-page content verification remains blocked by retrieval access/cache behaviour.
+- **Rollback reference:** backup/pre-bobcard-mitc-recheck-20270102, preserving pre-change main SHA 00a89fe6009a25331579cf012870324342a092d2.
+- **Scope:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages/comments sent.
