@@ -182,3 +182,17 @@
 - **Rollback reference:** backup/pre-january-bulletin-20270102.
 - **Feature branch:** research-watch/january-bulletin-20270102.
 - **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets or paid resources changed. No automation schedule changed; the daily 10 AM research task remains in its existing paused state. No external messages or comments sent.
+
+## 2027-01-02 — RBI agency-business and referral-services safeguards
+
+- **Editorial change:** Adds a separate data-driven Research Watch guide on the final RBI amendments governing how covered commercial banks sell or refer customers to third-party regulated financial products and services. This is distinct from the existing mis-selling/dark-pattern guide: it explains the agency-versus-referral distinction and the corresponding disclosures, platform boundaries and provider grievance arrangements.
+- **Consumer scope:** Commercial-bank customers offered third-party products such as insurance, mutual funds or pension products through bank branches, employees, websites or apps. The article states that agency business is fee-based and without risk participation, that the provider must have robust grievance arrangements, and that referral-only arrangements must be labelled, must not become bank sales, and require publication of the covered provider/product list.
+- **Limitations:** The article does not imply that the bank guarantees the third-party product, that every product is suitable, or that every bank/regulated-entity category has identical rules. Separate entity-specific directions apply to SFBs, Payments Banks, RRBs, Local Area Banks, co-operative banks and NBFCs. No refund entitlement, compensation route or universal grievance process is inferred.
+- **Primary sources:** https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13495 ; https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13162 ; https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62938 ; https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485 .
+- **Dates:** RBI announcement/notification 15 June 2026; effective date 1 January 2027; independent check 2 January 2027 against the current RBI Master Direction updated 1 January 2027.
+- **Exact base main SHA:** 00a89fe6009a25331579cf012870324342a092d2.
+- **Rollback reference:** backup/pre-bobcard-mitc-recheck-20270102.
+- **Feature branch:** research-watch/bobcard-mitc-recheck-20270102.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven article, homepage Research Watch, January bulletin, search-index and sitemap patterns are used. No ranking formula or card/fund valuation is changed.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY, and public article/bulletin/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages or comments sent.
