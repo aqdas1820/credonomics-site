@@ -1,3 +1,17 @@
+## 2027-01-02 — Axis ATLAS and MAGNUS effective-date correction (prepared; not yet published)
+
+- **Editorial correction:** Rechecked the issuer-hosted ATLAS and MAGNUS notices after their 1 January 2027 changes took effect. Updated the existing Research Watch records rather than creating duplicate findings.
+- **ATLAS:** Group A transfers are now 2 EDGE Miles = 1 partner mile/point and Group B transfers are 1:1. The 1 July 2027 annual-fee change to ₹10,000 plus applicable taxes remains upcoming; Axis's renewal-date examples retain ₹5,000 plus taxes for renewals before 1 July. The issuer notice does not list partner names, individual current ratios, transfer caps or a spend waiver.
+- **MAGNUS:** The January accelerated-reward rule is now effective: 12 EDGE REWARD Points per ₹200 up to ₹1.5 lakh eligible calendar-month spend, then 24 points per ₹200 subject to the lower of the 20,000-point cap or the assigned-credit-limit-plus-₹1.5-lakh spend ceiling; spend beyond that ceiling earns 12 points per ₹200. Travel EDGE bookings retain the stated 5X rate up to ₹50,000 cumulative monthly bookings. The 1 April 2027 point-pooling restriction and 1 July 2027 ₹15,000 plus tax fee/waiver conditions remain upcoming. This is the standard MAGNUS notice, not MAGNUS for Burgundy.
+- **Dates:** Independent recheck 2 January 2027. The notices separately state 1 January 2027 effective date for the ATLAS transfer ratios and MAGNUS accelerated-reward rules; 1 April 2027 (MAGNUS pooling restriction) and 1 July 2027 (annual-fee changes) remain future dates. Neither issuer PDF separately states its original announcement/publication date; none is inferred.
+- **Primary sources:** https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf ; https://cugrendrer.axisbank.com/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf .
+- **Exact base main SHA:** 17ea48b862583afd0206a30eaee655f6498171ff.
+- **Rollback reference:** backup/pre-axis-effective-recheck-20270102.
+- **Feature branch:** research-watch/axis-effective-status-20270102.
+- **Changed files:** app/data/research-watch.ts and this release note. The existing data-driven article, homepage, Research Watch, monthly bulletin, search index and sitemap patterns are retained. No normalized card values or ranking formulas are changed.
+- **Publication evidence:** Pending PR review, exact-head unit tests, TypeScript, generated search-index/sitemap, production build, merge, Vercel production READY and public-page/source-link verification. This preparation record is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. The separate daily 10 AM research report remains untouched. No external messages or comments sent.
+
 # Research Watch release notes
 
 ## 2026-12-23 — NPCI UPI P2M dispute-routing status recheck
