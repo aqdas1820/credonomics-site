@@ -1,4 +1,4 @@
-export const WATCH_CHECKED_AT = '2027-01-01'
+export const WATCH_CHECKED_AT = '2027-01-02'
 export type WatchItem = {
   slug: string; title: string; summary: string; category: 'Credit cards' | 'Debit cards' | 'Mutual funds' | 'Markets' | 'Bank deposits' | 'Banking' | 'Pensions'
   checkedAt: string; eventDate: string; dateLabel: string; source: string; sourceLabel: string
@@ -11,6 +11,40 @@ export type WatchItem = {
 
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
+  {
+    slug: 'npci-upi-30-percent-volume-cap-extended-december-2027',
+    title: 'NPCI extends UPI 30% app volume-cap deadline to 31 December 2027',
+    summary: 'NPCI operating circular OC 243 (FY 2026-27), dated 31 December 2026, extends by one year \u2014 to 31 December 2027 \u2014 the deadline for existing third-party UPI app providers (TPAPs) to comply with the 30% transaction-volume cap. The cap, first announced in November 2020, limits any single TPAP to 30% of total UPI transaction volume measured over the preceding three months on a rolling basis; the previous compliance deadline was 31 December 2026. NPCI cited ecosystem developments, operational continuity and customer convenience, and said it will conduct periodic reviews and communicate a phased approach based on market conditions and UPI growth. Nothing changes for people paying by UPI today: no app is being switched off and no new user charge is announced in this circular.',
+    category: 'Banking',
+    checkedAt: '2027-01-02',
+    publishedAt: '2027-01-02',
+    announcementDate: '2026-12-31',
+    eventDate: '2027-12-31',
+    dateLabel: 'Extended compliance deadline for existing TPAPs under the UPI 30% volume cap (NPCI OC 243 dated 31 December 2026)',
+    source: 'https://www.npci.org.in/circulars/upi',
+    sourceLabel: 'NPCI UPI operating circular OC 243 (FY 2026-27) \u2014 Guidelines on volume cap for Third Party App Providers (TPAPs) in UPI, dated 31 December 2026',
+    sourceLocation: 'NPCI UPI circulars page lists OC 243 (FY 2026-27) under that title; the circular text is quoted verbatim in Reuters reporting published 1 January 2027 and cross-checked against Business Today and Inc42 reports of the same circular. The exact reference period for the combined-share figures is not stated in the quoted circular text.',
+    audience: 'Anyone who pays by UPI through a third-party app, and readers tracking concentration in Indian digital payments.',
+    statusLabel: 'Directions extended',
+    facts: [
+      'New deadline: existing TPAPs now have until 31 December 2027 to comply with the volume-cap guidelines \u2014 a one-year extension from 31 December 2026. This is the third extension of a cap first announced in November 2020 (earlier deadlines were end-2022, end-2024 and end-2026).',
+      'What the cap is: no single third-party app provider should process more than 30% of total UPI transaction volume, measured over the preceding three months on a rolling basis. It is a share of transaction count, not of rupee value, and it applies per app, not to the top two apps combined.',
+      'Why NPCI extended it: the circular cites ecosystem developments and \u201cthe importance of ensuring operational continuity and customer convenience\u201d. NPCI said it will conduct periodic reviews and communicate a phased approach based on prevailing market conditions and UPI growth, rather than a single hard cut-off.',
+      'Concentration is falling but still above the cap: NPCI states the combined share of the two leading TPAPs declined from 86.45% to 76.81% over the past two and a half years, and that 25 new third-party providers joined the platform in that period. The circular does not state the exact reference months for those two figures, so they should not be read as an individual app\u2019s rolling three-month compliance measurement.',
+      'For users, this circular announces no change to UPI payments, limits or charges, and no app shutdown. Any future phased enforcement steps would need a further NPCI communication.'
+    ],
+    actions: [
+      'No action is needed: you can keep using your current UPI app; this extension is about app providers\u2019 market-share compliance, not customer accounts.',
+      'If you prefer not to depend on a single app, keeping a second UPI app or your bank\u2019s app set up remains a sensible backup for outages, independent of this circular.',
+      'Watch for NPCI\u2019s promised periodic reviews during 2027 for any phased enforcement timetable before the 31 December 2027 deadline.'
+    ],
+    limits: 'This is a summary of NPCI circular OC 243 as listed on NPCI\u2019s circulars page and quoted in Reuters, Business Today and Inc42 reporting dated 1 January 2027; the full circular PDF text was not directly readable at check time, so figures are limited to those quoted consistently across those reports. Individual apps\u2019 rolling three-month shares are not stated in the quoted text and are not estimated here. This is general information, not a recommendation of any payment app.',
+    additionalSources: [
+      { url: 'https://theprint.in/economy/india-extends-upi-market-share-cap-deadline-by-a-year-relief-for-phonepe-google-pay/3142237/', label: 'Reuters via ThePrint, 1 January 2027 \u2014 NPCI extends UPI market-share cap deadline to 31 December 2027' },
+      { url: 'https://www.businesstoday.in/amp/india/story/npci-defers-30-upi-market-share-deadline-cap-to-december-2027-relief-for-phonepe-google-pay-576715-2027-01-01', label: 'Business Today, 1 January 2027 \u2014 NPCI circular dated 31 December 2026' },
+      { url: 'https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/', label: 'Inc42, 1 January 2027 \u2014 combined share 86.45% to 76.81%' }
+    ]
+  },
   {
     slug: 'sebi-sme-ipo-rules-minimum-application-1-lakh-2027',
     title: 'SEBI notifies SME IPO overhaul: minimum application falls to ₹1 lakh, ₹3 crore profit test added',
