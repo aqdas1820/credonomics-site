@@ -4546,7 +4546,6 @@ export const researchWatch: WatchItem[] = [
     announcementDate: '2026-06-24',
     eventDate: '2027-01-01',
     dateLabel: 'Revised customer-protection directions apply to transactions from 1 January 2027',
-    statusLabel: 'Effective at check',
     source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0',
     sourceLabel: 'RBI/2026-27/167: Commercial Banks – Responsible Business Conduct Third Amendment Directions, 2026',
     sourceLocation: 'Paragraphs 76C–76T: transaction alerts, reporting, customer liability, complaint examination, credit-card shadow reversal and small-value fraud compensation. The Directions apply to electronic banking transactions undertaken on or after 1 January 2027.',
