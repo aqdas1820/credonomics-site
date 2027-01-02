@@ -171,9 +171,9 @@ export const researchWatch: WatchItem[] = [
   {
     slug: 'axis-atlas-miles-transfer-ratios-and-annual-fee-2027',
     title: 'Axis Bank ATLAS: miles-transfer ratios change from 1 January, annual fee rises for renewals from 1 July 2027',
-    summary: 'Axis Bank’s ATLAS notice sets one miles-transfer rate per partner group from 1 January 2027: 2 EDGE Miles = 1 partner mile/point for Group A and 1 EDGE Mile = 1 partner mile/point for Group B. For annual-fee renewals on or after 1 July 2027, the fee becomes ₹10,000 plus applicable taxes; renewals before that date stay at ₹5,000 plus taxes in the notice’s example.',
+    summary: 'Axis Bank’s ATLAS notice sets one miles-transfer rate per partner group, effective since 1 January 2027: 2 EDGE Miles = 1 partner mile/point for Group A and 1 EDGE Mile = 1 partner mile/point for Group B. For annual-fee renewals on or after 1 July 2027, the fee becomes ₹10,000 plus applicable taxes; renewals before that date stay at ₹5,000 plus taxes in the notice’s example.',
     category: 'Credit cards',
-    checkedAt: '2026-12-28',
+    checkedAt: '2027-01-02',
     publishedAt: '2026-12-28',
     eventDate: '2027-01-01',
     dateLabel: 'Revised miles-transfer ratios effective; annual-fee change for renewals from 1 July 2027',
@@ -182,18 +182,18 @@ export const researchWatch: WatchItem[] = [
     sourceLocation: 'Effective 01-01-2027: Group A conversion 2 EDGE Miles = 1 Partner Mile/Point; Group B conversion 1 EDGE Mile = 1 Partner Mile/Point. Effective 01-07-2027: annual fee revised to INR 10,000 plus applicable taxes, with renewal-date examples (5 June 2027: INR 5,000 plus taxes; 5 July 2027: INR 10,000 plus taxes). Closing note: bank reserves the right to change partners, conversion ratios, group limits and partner classification without prior intimation.',
     audience: 'Holders and prospective applicants of the Axis Bank ATLAS Credit Card who hold EDGE Miles or plan to transfer them to airline/hotel partners. This notice is for ATLAS only; do not apply it to MAGNUS, MAGNUS for Burgundy or other Axis cards.',
     facts: [
-      'The Axis Bank-hosted ATLAS notice was independently checked on 28 December 2026. The document does not separately state its original announcement/publication date; it states two effective dates, 1 January 2027 for miles-transfer ratios and 1 July 2027 for the annual fee.',
-      'From 1 January 2027, the Miles Transfer Program conversion ratio for Group A partners is 2 EDGE Miles = 1 partner mile/point, and for Group B partners it is 1 EDGE Mile = 1 partner mile/point. The notice sets one rate per group; it does not list individual partners or their current ratios in the notice itself.',
+      'The Axis Bank-hosted ATLAS notice was independently rechecked on 2 January 2027. Its 1 January 2027 miles-transfer revision is now effective; the 1 July 2027 annual-fee revision remains upcoming. The document does not separately state its original announcement/publication date; it states two effective dates, 1 January 2027 for miles-transfer ratios and 1 July 2027 for the annual fee.',
+      'Since 1 January 2027, the Miles Transfer Program conversion ratio is 2 EDGE Miles = 1 partner mile/point for Group A partners and 1 EDGE Mile = 1 partner mile/point for Group B partners. The notice sets one rate per group; it does not list individual partners or their current ratios in the notice itself.',
       'From 1 July 2027, the ATLAS annual fee is revised to ₹10,000 plus applicable taxes. Axis gives renewal-date examples: a renewal before 1 July 2027 (for example 5 June 2027) pays ₹5,000 plus applicable taxes, while a renewal on or after 1 July 2027 (for example 5 July 2027) pays ₹10,000 plus applicable taxes. The notice does not state a spend-based waiver for the revised fee.',
       'Axis reiterates that, under the prevalent rewards and miles-transfer terms, it reserves the right to add, edit, modify or remove partners, including changes to miles conversion ratios, group limits and classification of partners, without any prior intimation.'
     ],
     actions: [
-      'If you hold ATLAS EDGE Miles and were already planning a partner transfer, compare the ratio Travel EDGE shows for that partner today with the Group A (2:1) or Group B (1:1) rate that applies from 1 January 2027 before deciding when to transfer. Do not transfer speculatively: partner transfers are generally not reversible and partner miles/points can expire.',
-      'The notice does not say whether the transfer request date or the partner-credit date decides which ratio applies, so do not leave a planned transfer to 31 December 2026 if the current ratio matters to you.',
+      'If you hold ATLAS EDGE Miles, check the current partner group and conversion ratio shown in Travel EDGE before submitting a transfer. Do not transfer speculatively: partner transfers are generally not reversible and partner miles/points can expire.',
+      'The notice does not say whether the transfer-request date or partner-credit date controls. Confirm the ratio displayed by Travel EDGE before submitting a transfer.',
       'Check your ATLAS annual-fee renewal date: renewals before 1 July 2027 are shown at ₹5,000 plus taxes in the notice’s example, and renewals on or after 1 July 2027 at ₹10,000 plus taxes. Confirm the fee and any waiver on your own card statement/terms, as the notice states no spend waiver.',
       'Check the issuer’s latest ATLAS and Travel EDGE terms before making a card decision; partner groups, limits and ratios can change without prior intimation under the terms Axis cites.'
     ],
-    limits: 'Independent check: 28 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for the Group A 2:1 and Group B 1:1 miles-transfer ratios; 1 July 2027 for the ₹10,000 plus applicable taxes annual fee on renewals on or after that date (₹5,000 plus taxes for earlier renewals in the notice’s example). The notice is explicitly for ATLAS, not MAGNUS or MAGNUS for Burgundy. It does not list partner names, current partner-level ratios, transfer caps or a fee waiver, so none are stated here; verify those on Travel EDGE and your card terms. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
+    limits: 'Independent recheck: 2 January 2027. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for the Group A 2:1 and Group B 1:1 miles-transfer ratios; 1 July 2027 for the ₹10,000 plus applicable taxes annual fee on renewals on or after that date (₹5,000 plus taxes for earlier renewals in the notice’s example). The notice is explicitly for ATLAS, not MAGNUS or MAGNUS for Burgundy. It does not list partner names, current partner-level ratios, transfer caps or a fee waiver, so none are stated here; verify those on Travel EDGE and your card terms. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
   },
   {
     "slug": "bobcard-credit-card-rewards-fees-changes-january-2027",
@@ -4372,7 +4372,7 @@ export const researchWatch: WatchItem[] = [
     title: 'Axis Bank MAGNUS: revised rewards from January and new fee-waiver rules from July 2027',
     summary: 'Axis Bank’s current MAGNUS-only notice schedules three changes: from 1 January 2027, 24 EDGE REWARD Points per ₹200 on eligible monthly spend above ₹1.5 lakh, subject to a 20,000-point cap and a credit-limit-linked spend ceiling; from 1 April, MAGNUS points cannot be pooled with points from other Axis cards/products; from 1 July, the annual fee becomes ₹15,000 plus tax, with specified ₹30 lakh Total Relationship Value or Burgundy Salary Program waiver conditions.',
     category: 'Credit cards',
-    checkedAt: '2026-12-20',
+    checkedAt: '2027-01-02',
     publishedAt: '2026-12-20',
     eventDate: '2027-01-01',
     dateLabel: 'First change effective; further changes on 1 April and 1 July 2027',
@@ -4381,8 +4381,8 @@ export const researchWatch: WatchItem[] = [
     sourceLocation: 'Official Axis Bank-hosted notice: January 2027 accelerated-reward terms and Travel EDGE cap on page 1; April 2027 point-pooling restriction and July 2027 fee/waiver conditions on page 2.',
     audience: 'Holders and prospective applicants of the Axis Bank MAGNUS Credit Card. This notice is for MAGNUS only; do not apply it to MAGNUS for Burgundy or other Axis cards.',
     facts: [
-      'The current Axis Bank-hosted MAGNUS notice was independently checked on 20 December 2026. The document does not separately state its original announcement/publication date; the three effective dates are stated separately below.',
-      'From 1 January 2027, eligible MAGNUS spend up to ₹1.5 lakh per calendar month earns 12 EDGE REWARD Points per ₹200. Eligible spend above ₹1.5 lakh earns 24 points per ₹200, subject to a monthly accelerated-reward cap of 20,000 points or eligible spend up to the assigned credit limit plus an additional ₹1.5 lakh, whichever is lower. Spend beyond that applicable ceiling earns 12 points per ₹200.',
+      'The current Axis Bank-hosted MAGNUS notice was independently rechecked on 2 January 2027. Its January accelerated-reward terms are now effective; the April point-pooling restriction and July fee/waiver rules remain upcoming. The document does not separately state its original announcement/publication date; the three effective dates are stated separately below.',
+      'Since 1 January 2027, eligible MAGNUS spend up to ₹1.5 lakh per calendar month earns 12 EDGE REWARD Points per ₹200. Eligible spend above ₹1.5 lakh earns 24 points per ₹200, subject to a monthly accelerated-reward cap of 20,000 points or eligible spend up to the assigned credit limit plus an additional ₹1.5 lakh, whichever is lower. Spend beyond that applicable ceiling earns 12 points per ₹200.',
       'Travel EDGE bookings continue to earn 5X (60 EDGE REWARD Points per ₹200) up to ₹50,000 cumulatively in a calendar month; thereafter the rate is 12 points per ₹200.',
       'From 1 April 2027, EDGE REWARD Points earned on the MAGNUS card cannot be clubbed with points earned on any other Axis Bank card or product for redemption or miles transfer. Each card/product balance must use its respective conversion ratio.',
       'From 1 July 2027, the MAGNUS annual fee becomes ₹15,000 plus applicable taxes. The notice describes a waiver for customers maintaining at least ₹30 lakh Total Relationship Value with Axis Bank for at least 9 of the 12 months preceding the card-membership-year fee levy.',
@@ -4390,12 +4390,12 @@ export const researchWatch: WatchItem[] = [
       'The notice says TRV is aggregated at individual Customer ID level and includes specified liability and investment relationships; demat holdings are excluded, and investments must be through Axis Bank. The notice does not extend these changes to MAGNUS for Burgundy.'
     ],
     actions: [
-      'If you hold MAGNUS, review eligible calendar-month spend and the assigned credit-limit-linked ceiling before relying on the 24-points rate from 1 January 2027; the 20,000 accelerated-point cap is not an uncapped rate.',
+      'If you hold MAGNUS, review eligible calendar-month spend and the assigned credit-limit-linked ceiling when estimating rewards under the 24-points rate now in effect; the 20,000 accelerated-point cap is not an uncapped rate.',
       'If you combine points across multiple Axis cards today, plan for separate MAGNUS and other-card point balances from 1 April 2027 and check the applicable redemption or miles-transfer ratio for each balance.',
       'Before a fee-renewal date on or after 1 July 2027, check whether your individual Customer ID-level TRV meets the ₹30 lakh/9-of-12-month condition or whether the separate Burgundy Salary Program route applies to you.',
       'Check the issuer’s latest MAGNUS terms before making a card decision; do not assume these conditions apply to MAGNUS for Burgundy or other Axis variants.'
     ],
-    limits: 'Independent check: 20 December 2026. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
+    limits: 'Independent recheck: 2 January 2027. The issuer-hosted notice does not separately state its original announcement date. Effective dates: 1 January 2027 for accelerated rewards and Travel EDGE cap; 1 April 2027 for non-clubbing of MAGNUS points; 1 July 2027 for the ₹15,000 plus tax annual fee and stated waiver conditions. The notice is explicitly for MAGNUS, not MAGNUS for Burgundy. The 20,000-point accelerated cap and credit-limit-linked spend ceiling both matter; do not describe 24 points per ₹200 as applying to all spend. TRV components and salary-program eligibility are subject to the issuer’s stated conditions. Axis reserves rights under its existing rewards/miles terms to change partners, conversion ratios, group limits and classifications. No complete partner valuation or all-card comparison is established here, so no card ranking formula is changed.'
   },
   {
     slug: 'rbi-commercial-bank-mis-selling-dark-patterns-january-2027',
