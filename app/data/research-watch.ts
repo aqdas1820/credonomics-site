@@ -12,6 +12,43 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-bank-agency-referral-third-party-products-january-2027',
+    title: 'RBI updates how banks sell or refer third-party financial products from 1 January',
+    summary: 'RBI’s revised framework distinguishes agency sales from simple referrals for regulated third-party products such as insurance, mutual funds and pensions. Banks acting as agents must disclose upfront that the arrangement is fee-based and without risk participation; referral-only arrangements must be clearly labelled and redirect customers to the provider.',
+    category: 'Banking',
+    checkedAt: '2027-01-02',
+    publishedAt: '2027-01-02',
+    announcementDate: '2026-06-15',
+    eventDate: '2027-01-01',
+    dateLabel: 'Revised agency-business and referral-services directions effective',
+    source: 'https://web.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13162',
+    sourceLabel: 'RBI: Commercial Banks – Undertaking of Financial Services Directions, 2025, updated 1 January 2027',
+    sourceLocation: 'Chapter IV, paragraphs 58 and 62: agency-business scope, fee basis and no-risk-participation disclosure; permitted regulated products; provider grievance arrangements; referral-only role, disclaimer, product-list publication and platform restrictions. The current Master Direction records amendments effective 1 January 2027.',
+    additionalSources: [
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13495', label: 'RBI/DoR/2026-27/125: Commercial Banks – Undertaking of Financial Services Third Amendment Directions, 2026, dated 15 June 2026' },
+      { url: 'https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62938', label: 'RBI Press Release 2026-2027/460, 15 June 2026: final responsible-business-conduct and agency/referral amendments' },
+      { url: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485', label: 'RBI: Commercial Banks – Responsible Business Conduct Second Amendment Directions, 2026, dated 15 June 2026' }
+    ],
+    audience: 'Customers of commercial banks who are offered third-party regulated financial products or services—such as insurance, mutual funds or pension products—through a bank branch, employee, website or mobile app. Small Finance Banks, Payments Banks, Regional Rural Banks, Local Area Banks and co-operative banks have separate entity-specific directions; their wording should not be assumed identical.',
+    facts: [
+      'RBI issued the Commercial Banks – Undertaking of Financial Services Third Amendment Directions, 2026 on 15 June 2026. The amendments took effect on 1 January 2027. The current RBI Master Direction is marked updated as on 1 January 2027; this independent check was completed on 2 January 2027.',
+      'Under an agency-business arrangement, a bank or its group entity acts as an agent of a third-party product or service provider without risk participation. The framework covers only regulated financial products and services that the bank is permitted to deal in under the Banking Regulation Act, 1949. Examples in the definition include insurance, mutual-fund and pension products.',
+      'For agency business, the bank must disclose upfront that it is acting on a fee basis and without risk participation. The bank or group entity must have an agreement with the third-party provider for sale of regulated products or services. The provider must have robust customer grievance-redressal arrangements; the bank may facilitate grievance redressal.',
+      'Referral services are different: the bank may provide information and refer customers to a third-party provider only for regulated financial products and services, subject to the relevant product regulator’s instructions. The bank’s role must be purely referral; it may market and refer but must not sell under the referral arrangement. This limited role must be made clear upfront through a disclaimer.',
+      'For a referral arrangement, the bank’s name or brand must not appear in the product or service documents. The bank must publish the list of third-party products and providers covered by its referral arrangements on its website, mobile app and other digital banking channels. The bank must not integrate the third-party product process into its own platform or premises, or provide a microsite/micro-application, except for an access link redirecting the customer to the provider.',
+      'The bank must conduct due diligence on a referral provider to address reputational risk, and the provider must have robust customer grievance-redressal arrangements. The directions distinguish referral from agency distribution; they do not say that the bank guarantees the third-party product or assumes the provider’s product obligations.',
+      'The rules are product- and entity-specific. Commercial banks may handle only regulated financial products and services permitted under the Banking Regulation Act and applicable RBI and product-regulator instructions. Separate amendment directions were issued for other bank and regulated-entity categories.'
+    ],
+    actions: [
+      'When a bank offers a third-party product, ask whether it is an agency sale or a referral. The bank’s role and the applicable disclosure should be clear before you proceed.',
+      'For an agency sale, read the upfront disclosure about the bank’s fee-based role and absence of risk participation. Identify the actual product provider and read that provider’s product documents and risk disclosures.',
+      'For a referral, check the bank’s published list of third-party providers and the upfront referral disclaimer. Expect the bank’s link to redirect you to the provider; do not assume the bank is selling or administering the product.',
+      'Before sharing documents or making a payment, verify the provider, its relevant regulator registration or authorisation where applicable, the product terms, charges, and the provider’s grievance channel. Keep the bank’s disclosure and provider documents.',
+      'If a problem arises, use the grievance route stated in the product/provider documents. In an agency arrangement the bank may facilitate grievance redressal, but the third-party provider must have its own robust arrangement; a referral arrangement has a narrower bank role.'
+    ],
+    limits: 'RBI announcement/notification date: 15 June 2026. Effective date: 1 January 2027. Independent check: 2 January 2027 against the current RBI Master Direction and the final amendment. This entry describes the commercial-bank framework; Small Finance Banks, Payments Banks, Regional Rural Banks, Local Area Banks, Urban and Rural Co-operative Banks, NBFCs and other regulated entities have separate directions with entity-specific wording. Agency business is limited to regulated products/services in which the bank is permitted to deal under the Banking Regulation Act and applicable product-regulator instructions. The fee-based/no-risk-participation disclosure does not mean that the bank guarantees the third-party product or that every bank-sold product is suitable. Referral is not a sale by the bank and must be clearly disclosed as such. The directions do not establish a universal product fee, refund entitlement, compensation route or one grievance process for every product. This update does not recommend buying any third-party product or change any product ranking.'
+  },
+  {
     slug: 'rbi-digital-fraud-protection-and-small-value-compensation-january-2027',
     title: 'RBI’s digital-fraud protections take effect: five-day reporting, credit-card shadow reversal and limited small-loss compensation',
     summary: 'For commercial-bank electronic transactions from 1 January 2027, RBI’s revised directions set zero-liability cases, require provisional shadow reversal for reported credit-card fraud, set complaint-response ceilings of 45 days for domestic and 60 days for cross-border fraud complaints and provide a tightly conditioned one-time compensation mechanism for certain bona fide small-value fraud losses.',
