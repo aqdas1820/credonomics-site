@@ -208,3 +208,12 @@
 - **Changed file:** app/data/research-watch.ts (existing data-driven article, homepage Research Watch, January bulletin, search-index and sitemap patterns).
 - **Publication evidence:** Included in PR #320. Pending exact-head unit tests, TypeScript, generated search-index/sitemap, production build, PR review/merge, Vercel production READY and public article/bulletin/source-link verification. This preparation record is not proof of live publication.
 - **Safeguards:** No ranking formula, card/fund valuation, payment, authentication, customer/financial record, infrastructure, secret, paid resource or automation schedule changed. Daily 10 AM research report preserved. No external messages or comments sent.
+
+## 2027-01-02 — BOBCARD revised MITC reconciliation (two variants on HOLD)
+
+- **Recheck:** BOBCARD’s issuer revision notice effective 5 January 2027 was rechecked against its Generic MITC updated 31 December 2026.
+- **Material discrepancy:** The 5 January revision notice lists Easy FD and Select FD among exceptions to the 2,000-point minimum for cashback-to-statement redemption. The later 31 December Generic MITC lists Easy and Select but omits Easy FD and Select FD. The two issuer documents conflict on those two FD-backed variants.
+- **Editorial treatment:** Easy FD and Select FD minimum-redemption exception status is marked HOLD pending issuer clarification. No assumption is made that the 2,000-point minimum either applies or is waived for those variants. Other product-specific exceptions remain separately scoped; no blanket fee/devaluation claim or ranking formula change.
+- **Primary sources:** https://media.bobcard.co.in/media/nkgjmmtc/bobcard_revision_product_features_benefits_charges-effective-050127.pdf ; https://media.bobcard.co.in/media/4wnez0dz/bobcard-generic_mitc_31-dec26-updated.pdf .
+- **Dates:** Issuer revision effective 5 January 2027; Generic MITC updated 31 December 2026; independent check 2 January 2027. The revision notice does not state a separate announcement date.
+- **Publication evidence:** Included in PR #320. The exact updated head still requires its own full Vercel build and public preview verification; no production deployment is claimed.
