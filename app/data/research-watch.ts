@@ -12,6 +12,41 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-udgam-2-unclaimed-deposits-40-banks-january-2027',
+    title: 'RBI launches UDGAM 2.0: search unclaimed deposits across 40 banks',
+    summary: 'RBI says UDGAM 2.0 now provides a central search facility for unclaimed deposits across 40 banks, with broader bank coverage planned progressively. The portal helps locate eligible unclaimed accounts; it does not itself settle or pay a claim.',
+    category: 'Banking',
+    checkedAt: '2027-01-02',
+    publishedAt: '2027-01-02',
+    announcementDate: '2027-01-01',
+    eventDate: '2027-01-01',
+    dateLabel: 'RBI launched UDGAM 2.0',
+    source: 'https://www.rbi.org.in/press-releases/reserve-bank-india-launches-four-key-digital-initiatives-645779',
+    sourceLabel: 'RBI Press Release 2026-2027/1838: Reserve Bank of India Launches Four Key Digital Initiatives, 1 January 2027',
+    sourceLocation: 'RBI press release dated 1 January 2027: UDGAM 2.0 provides centralised search for unclaimed deposits of 40 banks, with a roadmap to onboard all banks progressively.',
+    additionalSources: [
+      { url: 'https://web.rbi.org.in/Scripts/FAQDisplay.aspx?Id=166', label: 'RBI UDGAM Portal FAQ, updated 1 January 2027: eligible records, search scope, access and claim limitations' },
+      { url: 'https://udgam.rbi.org.in/unclaimed-deposits/#/login', label: 'Official RBI UDGAM portal' }
+    ],
+    audience: 'Depositors, families, nominees and legal heirs checking whether an old bank deposit or account has been transferred to the RBI Depositor Education and Awareness (DEA) Fund. The portal covers participating banks and eligible records only; it is not a complete search of every bank account.',
+    facts: [
+      'RBI announced the launch of UDGAM 2.0 on 1 January 2027 in Press Release 2026-2027/1838. The release says the upgraded central search facility covers unclaimed deposits of 40 banks and that additional banks are planned to be onboarded progressively. Independent check: 2 January 2027.',
+      'UDGAM is an information-search portal developed by RBI. RBI’s FAQ, updated 1 January 2027, says it searches unclaimed deposits/accounts across banks that are onboarded to the portal.',
+      'The searchable records are limited to unclaimed deposits/accounts that form part of the RBI Depositor Education and Awareness (DEA) Fund and have been furnished by the respective banks for UDGAM. A missing search result does not prove that no deposit exists; the bank may not be onboarded or the record may not fall within the portal’s scope.',
+      'A successful search displays identifying information such as the account-holder/entity name, address without PIN code, bank name and a unique Unclaimed Deposit Reference Number (UDRN). The UDRN is designed to let the bank locate the record without exposing the account or branch identity to third parties.',
+      'UDGAM does not settle or pay unclaimed-deposit claims. RBI’s FAQ states that the claim must be made with the respective bank; the search result may provide a link to that bank’s claim-settlement information where available.',
+      'The portal does not mean the money belongs to RBI or that ownership is lost when a deposit is transferred to the DEA Fund. It is a discovery facility; the bank remains the institution that handles the customer’s claim under its applicable process.'
+    ],
+    actions: [
+      'Use only the official RBI UDGAM portal linked below when checking whether a deposit appears in the participating-bank search. Do not enter account-holder identity details into an unofficial website or a link received in an unsolicited message.',
+      'Check whether the relevant bank is listed in UDGAM’s participating-bank list. If it is not listed, contact that bank through its official website or branch to ask about its unclaimed-deposit search facility.',
+      'If a matching record appears, note the bank name and UDRN shown by the portal. Contact the bank through its official channel for the applicable claim requirements; the UDGAM portal itself does not release funds.',
+      'If you are checking an account belonging to a family member or someone who has died, involve the account holder or the appropriate nominee/legal heir and follow the bank’s identity and authority requirements. Do not share personal identifiers or OTPs with intermediaries.',
+      'If no record appears, do not assume that the deposit does not exist. Check other banks and the relevant bank’s own official unclaimed-deposit facility.'
+    ],
+    limits: 'RBI launch announcement: 1 January 2027. Independent check: 2 January 2027. The 40-bank coverage figure is the scope stated in the launch release; the RBI FAQ says only onboarded banks and eligible DEA Fund records can be searched. The release does not name all 40 banks or state a date for complete onboarding. UDGAM is a search facility, not a claim-settlement or payment portal. A search result is not proof of current balance, ownership or claim approval; the bank verifies the record and handles the claim under its applicable process. No claim/refund eligibility or timeline is inferred.'
+  },
+  {
     slug: 'rbi-bank-agency-referral-third-party-products-january-2027',
     title: 'RBI updates how banks sell or refer third-party financial products from 1 January',
     summary: 'RBI’s revised framework distinguishes agency sales from simple referrals for regulated third-party products such as insurance, mutual funds and pensions. Banks acting as agents must disclose upfront that the arrangement is fee-based and without risk participation; referral-only arrangements must be clearly labelled and redirect customers to the provider.',
