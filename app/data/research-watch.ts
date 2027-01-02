@@ -4535,9 +4535,7 @@ export const researchWatch: WatchItem[] = [
       'Use the stated escalation matrix for a rejection or delay and retain the service request, document-submission proof, fee schedule and responses. Check the applicable RBI complaint route separately if the issue remains unresolved.'
     ],
     limits: 'Circular date/announcement: 29 December 2026. Independent check: 30 December 2026. Website disclosure deadline: 15 January 2027. The circular applies to all Authorised Persons under FEMA, 1999; it is not a general direction to every fintech or unregulated provider. Required disclosures are service-specific and may differ by provider. The no-charge provision concerns customer charges for delays in adherence to regulatory guidelines prescribed under FEMA; it is not a blanket ban on all transaction, intermediary, correspondent-bank, exchange-rate or other disclosed charges, and does not establish automatic compensation for delay. The circular does not prescribe uniform fees, exchange rates, approvals or service timelines.'
-  }
-]
-
+  },
   {
     slug: 'rbi-digital-fraud-protection-and-small-value-compensation-january-2027',
     title: 'RBI’s digital-fraud protections take effect: five-day reporting, credit-card shadow reversal and limited small-loss compensation',
@@ -4575,6 +4573,7 @@ export const researchWatch: WatchItem[] = [
     ],
     limits: 'Announcement date: 24 June 2026. Independent check: 2 January 2027. Effective scope: electronic banking transactions undertaken on or after 1 January 2027. This entry is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; RBI issued separate category-specific directions for other bank types. The one-time ₹25,000 ceiling is available only in eligible bona fide cases described in paragraph 76T, including the specified gross-loss ceiling, net-loss calculation, lifetime limit and five-calendar-day reporting condition. It is not an automatic refund, a universal fraud guarantee or a blanket reversal rule. Third-party-breach zero liability depends on reporting to the bank within five calendar days; customer-negligence cases have separate liability and compensation treatment. Shadow reversal is provisional, not a final liability decision. The ₹500 SMS provision does not require banks to send SMS for every small-value transaction; email alerts remain required where an email address is provided. This guide does not determine individual eligibility or prescribe an unverified claim process.'
   },
+]
 
 export function watchStatus(item: WatchItem): 'Upcoming at check' | 'Effective at check' | 'Clarification checked' | 'Phased migration' | 'Investor advisory' | 'Subscription restrictions' | 'Availability checked' | 'Limited-time offer' | 'Directions extended' | 'Campaign underway' | 'Deadline passed' | 'Implementation date unconfirmed' {
   if (item.statusLabel) return item.statusLabel
