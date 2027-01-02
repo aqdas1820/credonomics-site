@@ -12,6 +12,33 @@ export type WatchItem = {
 /** Editorial snapshots. Future notices do not change the ranking engine before their effective dates. */
 export const researchWatch: WatchItem[] = [
   {
+    slug: 'rbi-credit-card-past-due-penal-charge-three-day-rule-april-2027',
+    title: 'RBI changes when banks can report credit-card past dues and levy late fees from April 2027',
+    summary: 'From 1 April 2027, commercial-bank card issuers may report a credit-card account as past due to credit bureaus or levy penal charges only when it remains past due for more than three days. The days-past-due count and late-payment charges are still computed from the statement due date, and late-payment charges apply only to the outstanding amount after the due date, not the total amount due.',
+    category: 'Credit cards',
+    checkedAt: '2027-01-01',
+    publishedAt: '2027-01-01',
+    announcementDate: '2026-04-27',
+    eventDate: '2027-04-01',
+    dateLabel: 'RBI credit-card past-due and penal-charge amendment takes effect',
+    source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388',
+    sourceLabel: 'RBI/2026-27/29 — Commercial Banks (Credit Cards and Debit Cards: Issuance and Conduct) Amendment Directions, 2026',
+    sourceLocation: 'RBI amendment dated 27 April 2026, paragraph 3 modifying paragraph 23(5) of the Commercial Banks (Credit Cards and Debit Cards: Issuance and Conduct) Directions, 2025; effective 1 April 2027.',
+    audience: 'Holders of credit cards issued by commercial banks in India. This amendment is specifically to the commercial-bank card directions and should not be assumed to apply identically to cards issued by NBFCs or other issuer categories.',
+    facts: [
+      'From 1 April 2027, a commercial-bank card issuer may report a credit-card account as “past due” to a credit information company or levy penal charges, including late-payment charges and related charges, only when the account remains past due for more than three days.',
+      'The three-day threshold does not move the payment due date. RBI says the number of days past due and late-payment charges are computed from the payment due date shown on the credit-card statement.',
+      'Late-payment charges must be levied only on the outstanding amount after the due date, not on the total amount due. The amendment does not state that every other interest, finance charge or contractual consequence is waived during the period.',
+      'The amendment is to the commercial-bank credit-card directions. It is not a universal rule for every card issuer, and card-specific MITC and statement terms remain relevant for charges and payment handling.'
+    ],
+    actions: [
+      'Continue to pay by the due date shown on your statement. Do not treat the three-day threshold as an extension of the payment deadline or as a reason to delay payment.',
+      'If a commercial-bank credit-card account is still unpaid after the due date, check how the issuer applies the revised more-than-three-day threshold from 1 April 2027 and whether any late charge is calculated only on the outstanding amount.',
+      'Keep the statement, payment confirmation and issuer communication if you need to query a past-due report or a late-payment charge.'
+    ],
+    limits: 'Announcement/notification date: 27 April 2026. Independent check: 1 January 2027. Effective date: 1 April 2027. The amendment applies to commercial-bank credit-card issuers under the cited RBI Directions; do not assume identical application to NBFC or other card issuers. It does not change the statement due date, create a general payment holiday, or establish that all interest/finance charges are waived during the three-day period. Check the current issuer MITC for your card and any product-specific terms. No card ranking formula is changed before the effective date.'
+  },
+  {
     slug: 'sebi-sme-ipo-rules-minimum-application-1-lakh-2027',
     title: 'SEBI notifies SME IPO overhaul: minimum application falls to ₹1 lakh, ₹3 crore profit test added',
     summary: 'SEBI\u2019s ICDR (Second Amendment) Regulations, 2026 (notification SEBI/LAD-DOP/2026/336 dated 29 December 2026, Gazette-published 30 December) cut the SME IPO minimum application from ₹2 lakh to ₹1 lakh \u2014 four lots of at least ₹25,000 each \u2014 and raise the minimum number of allottees from 200 to 500. Issuers need average operating profit of at least ₹3 crore over the preceding three financial years, or must use a book-built issue allotting at least 75% of the net offer to qualified institutional buyers, failing which subscription money is refunded. Most SME changes commence on the 90th day from Gazette publication (computed: 30 March 2027); monitoring-agency changes start on the 30th day (computed: 29 January 2027). Until then, the current ₹2 lakh minimum still applies.',
@@ -4402,17 +4429,17 @@ export const researchWatch: WatchItem[] = [
     title: "RBI’s new bank sales safeguards: consent, bundling and dark patterns from January",
     summary: "From 1 January 2027, covered commercial banks must use explicit product-specific consent, a default ‘No / I do not agree’ in digital flows, clearer disclosures and controls against mis-selling and dark patterns. The rules do not apply identically to excluded bank categories.",
     category: 'Banking',
-    checkedAt: '2026-12-21',
+    checkedAt: '2027-01-01',
     publishedAt: '2026-12-21',
     announcementDate: '2026-06-15',
     eventDate: '2027-01-01',
-    dateLabel: 'Directions take effect',
+    dateLabel: 'Directions effective from 1 January 2027',
     source: 'https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485',
     sourceLabel: 'RBI/2026-27/115 — Commercial Banks (Responsible Business Conduct) Second Amendment Directions, 2026',
     sourceLocation: 'Paragraphs 85A–85ZA and Annex IIA: policy, DSA/DMA engagement, consent, disclosures, marketing, suitability, mis-selling, feedback, complaints and conditional compensation.',
     audience: 'Customers of commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks, especially customers offered loans, deposits, insurance, investments or other financial products through a bank, its sales agents, website or app.',
     facts: [
-      'RBI issued these directions on 15 June 2026; they take effect on 1 January 2027. Independent source check: 21 December 2026.',
+      'RBI issued these directions on 15 June 2026. They are effective from 1 January 2027. Independent source recheck: 1 January 2027 against the final RBI notification.',
       'A bank must obtain explicit, recorded consent before offering or selling its own or a third-party financial product/service. Where one form covers multiple products, each must be listed separately and the customer must be able to select only the desired product(s). Consent records must be preserved until one year after the related contractual agreement ends.',
       'Before consent, the bank must prominently disclose key features such as fees/charges, interest rate, risks, financial commitment, lock-in and exit terms/penalties. Prescribed formats such as a Key Facts Statement or Most Important Terms and Conditions must be used where applicable.',
       'A digital consent flow must take the customer through applicable terms and conditions; the default consent choice must be “No” / “I do not agree”.',
@@ -4428,11 +4455,11 @@ export const researchWatch: WatchItem[] = [
     actions: [
       'When a bank offers an add-on with a loan, deposit or other service, ask whether it is optional and whether the main product can be taken separately. Do not assume every package is prohibited: the direction expressly preserves risk-mitigation, voluntary-package and genuinely complimentary exceptions.',
       'Before signing or tapping consent, check each product separately and review its fees, interest, risks, financial commitment, lock-in and exit penalties.',
-      'For a digital application from 1 January 2027, check that the consent default is “No / I do not agree” and actively select only the products you want.',
+      'For a digital application, check that the consent default is “No / I do not agree” and actively select only the products you want. These requirements are now effective for covered commercial banks.',
       'If a sales agent approaches you, check the bank’s published DSA/DMA list and ask the representative to identify themselves. Retain the product terms, consent record and application acknowledgement.',
       'If you believe a sale was mis-sold, use the bank’s current grievance channel and preserve the agreement and communications. The direction does not make every disputed sale automatically refundable; the remedy depends on mis-selling being established and the applicable regulatory complaint timeline.'
     ],
-    limits: 'Announcement date: 15 June 2026. Independent check: 21 December 2026. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
+    limits: 'Announcement date: 15 June 2026. Independent recheck: 1 January 2027. Effective date: 1 January 2027. Scope is limited to commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks; do not apply this direction verbatim to those excluded categories. The bundling prohibition has stated risk-mitigation, voluntary-package and no-additional-cost exceptions. A refund is conditional on mis-selling being established; this guide does not decide individual eligibility, prescribe a guaranteed outcome or infer an automatic refund process. The complaint window is product-regulator-specific, with the stated 30-day fallback only where the relevant regulator has not specified a timeline.',
   },
   {
     slug: 'sebi-ipo-grey-market-premium-investor-caution-december-2026',

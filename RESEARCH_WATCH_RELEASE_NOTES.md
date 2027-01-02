@@ -1,3 +1,31 @@
+## 2027-01-01 — RBI commercial-bank credit-card late-payment amendment: upcoming April change
+
+- **Change:** Added a new data-driven Research Watch item for RBI/2026-27/29. From 1 April 2027, commercial-bank card issuers may report an account as past due to credit information companies or levy penal charges only when it remains past due for more than three days. Late-payment charges must be calculated on the outstanding amount after the due date, not the total amount due.
+- **Affected audience:** Holders of credit cards issued by commercial banks. The entry explicitly does not generalise the amendment to NBFC or other issuer categories.
+- **Dates:** RBI notification 27 April 2026; independent check 1 January 2027; effective date 1 April 2027.
+- **Primary source:** https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13388 — RBI/2026-27/29, Commercial Banks (Credit Cards and Debit Cards: Issuance and Conduct) Amendment Directions, 2026.
+- **Important limitation:** The three-day threshold does not change the statement due date. The entry does not claim that all interest or finance charges are waived during the period. Card-specific MITC and statement terms remain relevant.
+- **Exact base main SHA:** 3fe5398f523ea54c2aed708be3cdf8559d7ba186.
+- **Rollback reference:** backup/pre-rbi-sales-safeguards-effective-20270101.
+- **Feature branch:** research-watch/rbi-sales-safeguards-effective-20270101.
+- **Changed files:** app/data/research-watch.ts and this release note. Existing data-driven Research Watch, homepage, monthly bulletin, article route, search-index and sitemap patterns are used; no card ranking formula is changed before the effective date.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search-index/sitemap and production build; PR review/merge; Vercel production READY; and public article, Research Watch, bulletin and official-source link verification. This preparation entry is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages or comments sent.
+
+## 2027-01-01 — RBI bank sales safeguards: effective-date recheck
+
+- **Change:** Rechecked the existing RBI commercial-bank mis-selling, consent, compulsory-bundling and dark-pattern guide on the announced commencement date. Updated the independent check date to 1 January 2027, clarified that the requirements are now effective for covered commercial banks, and removed future-tense wording from the practical digital-consent action. Original publication date remains 21 December 2026.
+- **Affected audience:** Customers of commercial banks other than Small Finance Banks, Payments Banks, Regional Rural Banks and Local Area Banks. The article does not apply the commercial-bank text verbatim to excluded categories; RBI issued separate entity-specific directions.
+- **Dates:** RBI notification issued 15 June 2026; independently rechecked 1 January 2027; effective 1 January 2027.
+- **Primary source:** https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485 — RBI/2026-27/115, Commercial Banks (Responsible Business Conduct) Second Amendment Directions, 2026. The final direction includes explicit recorded product-specific consent, default “No / I do not agree” in digital consent flows, disclosure requirements, anti-dark-pattern and anti-mis-selling provisions, plus stated exceptions for voluntary/complimentary packages and risk-mitigation products.
+- **Supporting RBI announcement:** https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63011 — RBI Press Release 2026-2027/533 listing the entity-specific Responsible Business Conduct amendment directions effective 1 January 2027.
+- **Exact base main SHA:** 3fe5398f523ea54c2aed708be3cdf8559d7ba186.
+- **Rollback reference:** backup/pre-rbi-sales-safeguards-effective-20270101 (created at the exact base SHA).
+- **Feature branch:** research-watch/rbi-sales-safeguards-effective-20270101.
+- **Changed files:** app/data/research-watch.ts and this release note. The existing article, Research Watch, homepage, monthly bulletin, search index and sitemap use the repository’s existing data-driven patterns. No card ranking formula or normalized card/fund valuation is changed.
+- **Publication evidence:** Pending exact-head unit tests, TypeScript, generated search-index/sitemap and production build; PR review/merge; Vercel production READY; and public article, Research Watch, bulletin and official-source link verification. This preparation entry is not proof of live publication.
+- **Safeguards:** No payments, authentication, customer/financial records, infrastructure, secrets, paid resources or automation schedules changed. Daily 10 AM research report preserved. No external messages or comments sent.
+
 # Research Watch release notes
 
 ## 2026-12-23 — NPCI UPI P2M dispute-routing status recheck
